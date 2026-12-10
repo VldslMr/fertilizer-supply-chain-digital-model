@@ -1,0 +1,511 @@
+{
+  "dataset": {
+    "windows": 5000,
+    "features": [
+      "T_reformer_out__last",
+      "T_reformer_out__mean",
+      "T_reformer_out__std",
+      "T_reformer_out__trend",
+      "T_bed1__last",
+      "T_bed1__mean",
+      "T_bed1__std",
+      "T_bed1__trend",
+      "T_bed2__last",
+      "T_bed2__mean",
+      "T_bed2__std",
+      "T_bed2__trend",
+      "T_bed3__last",
+      "T_bed3__mean",
+      "T_bed3__std",
+      "T_bed3__trend",
+      "Pressure__last",
+      "Pressure__mean",
+      "Pressure__std",
+      "Pressure__trend",
+      "NH3_outlet_frac__last",
+      "NH3_outlet_frac__mean",
+      "NH3_outlet_frac__std",
+      "NH3_outlet_frac__trend",
+      "CH4_slip__last",
+      "CH4_slip__mean",
+      "CH4_slip__std",
+      "CH4_slip__trend",
+      "Delta_P__last",
+      "Delta_P__mean",
+      "Delta_P__std",
+      "Delta_P__trend",
+      "Burner_load__last",
+      "Burner_load__mean",
+      "Burner_load__std",
+      "Burner_load__trend",
+      "CH4_feed__last",
+      "CH4_feed__mean",
+      "CH4_feed__std",
+      "CH4_feed__trend",
+      "Steam_feed__last",
+      "Steam_feed__mean",
+      "Steam_feed__std",
+      "Steam_feed__trend",
+      "Reformer_pressure__last",
+      "Reformer_pressure__mean",
+      "Reformer_pressure__std",
+      "Reformer_pressure__trend"
+    ],
+    "feature_count": 48,
+    "sensors": [
+      "T_reformer_out",
+      "T_bed1",
+      "T_bed2",
+      "T_bed3",
+      "Pressure",
+      "NH3_outlet_frac",
+      "CH4_slip",
+      "Delta_P",
+      "Burner_load",
+      "CH4_feed",
+      "Steam_feed",
+      "Reformer_pressure"
+    ],
+    "window_length": 30,
+    "runs": 100,
+    "train_runs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      15,
+      17,
+      18,
+      21,
+      22,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      43,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51,
+      52,
+      54,
+      55,
+      58,
+      60,
+      61,
+      62,
+      63,
+      64,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      85,
+      86,
+      88,
+      89,
+      90,
+      93,
+      95,
+      97,
+      98,
+      99
+    ],
+    "test_runs": [
+      6,
+      13,
+      14,
+      16,
+      19,
+      20,
+      23,
+      27,
+      31,
+      35,
+      42,
+      44,
+      49,
+      53,
+      56,
+      57,
+      59,
+      65,
+      66,
+      84,
+      87,
+      91,
+      92,
+      94,
+      96
+    ],
+    "train_windows": 3744,
+    "test_windows": 1256,
+    "class_names": [
+      "normal",
+      "catalyst_aging",
+      "heat_loss",
+      "pressure_drop"
+    ]
+  },
+  "selection": {
+    "metric": "macro_f1",
+    "folds": 3,
+    "split_seed": 123,
+    "model_seed": 42,
+    "Логистическая регрессия": {
+      "best_cv_macro_f1": 0.8647483682743268,
+      "best_params": {
+        "model__C": 0.1,
+        "model__class_weight": null
+      }
+    },
+    "Метод k ближайших соседей": {
+      "best_cv_macro_f1": 0.7928789994253416,
+      "best_params": {
+        "model__n_neighbors": 15,
+        "model__p": 1,
+        "model__weights": "uniform"
+      }
+    }
+  },
+  "metrics": {
+    "Тривиальная модель": {
+      "test_macro_f1": 0.18138001014713342,
+      "fault_runs": 18,
+      "detected": 0,
+      "median_lead_time": NaN,
+      "mean_lead_time": NaN,
+      "detection_rate": 0.0,
+      "normal_runs": 7,
+      "run_false_alarm_rate": 0.0,
+      "window_false_alarm_rate": 0.0,
+      "confusion_matrix": [
+        [
+          715,
+          0,
+          0,
+          0
+        ],
+        [
+          197,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          0,
+          0,
+          0
+        ],
+        [
+          146,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classification_report": {
+        "catalyst_aging": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 197.0
+        },
+        "heat_loss": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 198.0
+        },
+        "normal": {
+          "precision": 0.5692675159235668,
+          "recall": 1.0,
+          "f1-score": 0.7255200405885337,
+          "support": 715.0
+        },
+        "pressure_drop": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 146.0
+        },
+        "accuracy": 0.5692675159235668,
+        "macro avg": {
+          "precision": 0.1423168789808917,
+          "recall": 0.25,
+          "f1-score": 0.18138001014713342,
+          "support": 1256.0
+        },
+        "weighted avg": {
+          "precision": 0.32406550468578843,
+          "recall": 0.5692675159235668,
+          "f1-score": 0.4130149912586,
+          "support": 1256.0
+        }
+      }
+    },
+    "Пороговая сигнализация": {
+      "test_macro_f1": 0.3203894835954721,
+      "fault_runs": 18,
+      "detected": 18,
+      "median_lead_time": 2.0,
+      "mean_lead_time": 4.0,
+      "detection_rate": 1.0,
+      "normal_runs": 7,
+      "run_false_alarm_rate": 0.0,
+      "window_false_alarm_rate": 0.0,
+      "confusion_matrix": [
+        [
+          715,
+          0,
+          0,
+          0
+        ],
+        [
+          182,
+          15,
+          0,
+          0
+        ],
+        [
+          175,
+          0,
+          23,
+          0
+        ],
+        [
+          131,
+          0,
+          0,
+          15
+        ]
+      ],
+      "classification_report": {
+        "catalyst_aging": {
+          "precision": 1.0,
+          "recall": 0.07614213197969544,
+          "f1-score": 0.14150943396226415,
+          "support": 197.0
+        },
+        "heat_loss": {
+          "precision": 1.0,
+          "recall": 0.11616161616161616,
+          "f1-score": 0.2081447963800905,
+          "support": 198.0
+        },
+        "normal": {
+          "precision": 0.5943474646716542,
+          "recall": 1.0,
+          "f1-score": 0.7455683003128258,
+          "support": 715.0
+        },
+        "pressure_drop": {
+          "precision": 1.0,
+          "recall": 0.10273972602739725,
+          "f1-score": 0.18633540372670807,
+          "support": 146.0
+        },
+        "accuracy": 0.6114649681528662,
+        "macro avg": {
+          "precision": 0.8985868661679135,
+          "recall": 0.3237608685421772,
+          "f1-score": 0.3203894835954721,
+          "support": 1256.0
+        },
+        "weighted avg": {
+          "precision": 0.7690751888855357,
+          "recall": 0.6114649681528662,
+          "f1-score": 0.5010958056063645,
+          "support": 1256.0
+        }
+      }
+    },
+    "Логистическая регрессия": {
+      "test_macro_f1": 0.9064139913108418,
+      "fault_runs": 18,
+      "detected": 18,
+      "median_lead_time": 26.5,
+      "mean_lead_time": 27.27777777777778,
+      "detection_rate": 1.0,
+      "normal_runs": 7,
+      "run_false_alarm_rate": 0.5714285714285714,
+      "window_false_alarm_rate": 0.01340033500837521,
+      "confusion_matrix": [
+        [
+          705,
+          1,
+          0,
+          9
+        ],
+        [
+          34,
+          162,
+          0,
+          1
+        ],
+        [
+          24,
+          0,
+          174,
+          0
+        ],
+        [
+          24,
+          4,
+          0,
+          118
+        ]
+      ],
+      "classification_report": {
+        "catalyst_aging": {
+          "precision": 0.9700598802395209,
+          "recall": 0.8223350253807107,
+          "f1-score": 0.8901098901098901,
+          "support": 197.0
+        },
+        "heat_loss": {
+          "precision": 1.0,
+          "recall": 0.8787878787878788,
+          "f1-score": 0.9354838709677419,
+          "support": 198.0
+        },
+        "normal": {
+          "precision": 0.8958068614993647,
+          "recall": 0.986013986013986,
+          "f1-score": 0.9387483355525965,
+          "support": 715.0
+        },
+        "pressure_drop": {
+          "precision": 0.921875,
+          "recall": 0.8082191780821918,
+          "f1-score": 0.8613138686131386,
+          "support": 146.0
+        },
+        "accuracy": 0.9227707006369427,
+        "macro avg": {
+          "precision": 0.9469354354347214,
+          "recall": 0.8738390170661918,
+          "f1-score": 0.9064139913108418,
+          "support": 1256.0
+        },
+        "weighted avg": {
+          "precision": 0.9269087996649932,
+          "recall": 0.9227707006369427,
+          "f1-score": 0.9216037735198136,
+          "support": 1256.0
+        }
+      }
+    },
+    "Метод k ближайших соседей": {
+      "test_macro_f1": 0.7711713453080529,
+      "fault_runs": 18,
+      "detected": 18,
+      "median_lead_time": 22.0,
+      "mean_lead_time": 22.166666666666668,
+      "detection_rate": 1.0,
+      "normal_runs": 7,
+      "run_false_alarm_rate": 0.7142857142857143,
+      "window_false_alarm_rate": 0.10050251256281408,
+      "confusion_matrix": [
+        [
+          640,
+          8,
+          5,
+          62
+        ],
+        [
+          72,
+          124,
+          0,
+          1
+        ],
+        [
+          35,
+          0,
+          162,
+          1
+        ],
+        [
+          56,
+          0,
+          0,
+          90
+        ]
+      ],
+      "classification_report": {
+        "catalyst_aging": {
+          "precision": 0.9393939393939394,
+          "recall": 0.6294416243654822,
+          "f1-score": 0.7537993920972644,
+          "support": 197.0
+        },
+        "heat_loss": {
+          "precision": 0.9700598802395209,
+          "recall": 0.8181818181818182,
+          "f1-score": 0.8876712328767123,
+          "support": 198.0
+        },
+        "normal": {
+          "precision": 0.797011207970112,
+          "recall": 0.8951048951048951,
+          "f1-score": 0.8432147562582345,
+          "support": 715.0
+        },
+        "pressure_drop": {
+          "precision": 0.5844155844155844,
+          "recall": 0.6164383561643836,
+          "f1-score": 0.6,
+          "support": 146.0
+        },
+        "accuracy": 0.8089171974522293,
+        "macro avg": {
+          "precision": 0.8227201530047892,
+          "recall": 0.7397916734541448,
+          "f1-score": 0.7711713453080529,
+          "support": 1256.0
+        },
+        "weighted avg": {
+          "precision": 0.8219109485440578,
+          "recall": 0.8089171974522293,
+          "f1-score": 0.8079266999023789,
+          "support": 1256.0
+        }
+      }
+    }
+  }
+}
