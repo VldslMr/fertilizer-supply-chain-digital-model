@@ -13,6 +13,7 @@ from sklearn.preprocessing import StandardScaler      # приводит при�
 from sklearn.pipeline import make_pipeline            # склеивает масштабирование и модель
 from sklearn.model_selection import TimeSeriesSplit   # деление трейна по времени для подбора настроек
 
+START = "2010-01"                        # все модели учатся на истории с января 2010 года
 VAL_START = pd.Timestamp("2018-01-01")    # первый месяц валидации; всё раньше является трейном
 TEST_START = pd.Timestamp("2023-10-01")   # с этого месяца тест, его не трогаем до конца проекта
 SEVEN = ["gas_europe", "dap", "coal_aus", "aluminum", "brent", "gas_us", "copper"]  # 7 признаков из EDA
@@ -35,7 +36,7 @@ def model_list():
     поэтому оно каждый раз обучается только на тех данных, на которых учится модель."""
     return {
         "Линейная регрессия": (lambda p: make_pipeline(StandardScaler(), LinearRegression()), [None]),
-        "Ridge": (lambda a: make_pipeline(StandardScaler(), Ridge(alpha=a)), [0.1, 1, 3, 10, 30, 100, 300, 1000]),
+        "Ridge": (lambda a: make_pipeline(StandardScaler(), Ridge(alpha=a)), [0.1, 1, 3, 10, 30, 100, 300, 1000, 3000, 10000]),
         "Lasso": (lambda a: make_pipeline(StandardScaler(), Lasso(alpha=a, max_iter=50000)),
                   [0.0001, 0.0003, 0.001, 0.002, 0.005, 0.01, 0.03]),
         "kNN регрессия": (lambda k: make_pipeline(StandardScaler(), KNeighborsRegressor(n_neighbors=k)),
@@ -54,11 +55,11 @@ def tune(make, grid, train, h, cols, gap_rows=None):
     for p in grid:
         errors = []
         for fit_idx, check_idx in cv.split(X):
-            if isinstance(p, int) and p > len(fit_idx):      # соседей не может быть больше, чем строк
+            try:
+                m = make(p).fit(X[fit_idx], y[fit_idx])
+                errors.append(np.mean((m.predict(X[check_idx]) - y[check_idx]) ** 2))
+            except ValueError:                               # например, у kNN соседей больше, чем строк в обучении
                 errors.append(np.inf)
-                continue
-            m = make(p).fit(X[fit_idx], y[fit_idx])
-            errors.append(np.mean((m.predict(X[check_idx]) - y[check_idx]) ** 2))
         if np.mean(errors) < best_err:
             best_param, best_err = p, np.mean(errors)
     return best_param
@@ -109,9 +110,10 @@ def vs_naive_p(res, h):
     return dm_pvalue(res["fact"] - res["forecast"], res["fact"], h)
 
 
-def check_new_features(prices, extra, h, start="2015-04"):
+def check_new_features(prices, extra, h, start=START):
     """Для ребят: даёт ли новый признак выигрыш. extra: таблица, у которой индекс равен дате (первое число месяца),
-    и колонками признаков, которые известны рынку в этом месяце. Сравниваем Ridge на 7 признаках
+    и колонками признаков, которые известны рынку в этом месяце.
+    Если ряд начинается позже 2010 года, месяцы до его начала заполняются нулём. Сравниваем Ridge на 7 признаках
     и Ridge на 7 признаках + новые, обе с настройкой, подобранной на трейне."""
     make, grid = model_list()["Ridge"]
     _, base = run(prices, h, start, make, grid)
