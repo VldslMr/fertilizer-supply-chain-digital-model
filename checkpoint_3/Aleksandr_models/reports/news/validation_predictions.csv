@@ -1,0 +1,177 @@
+﻿task,model,article_id,published_date,text,reference_label,prediction,correct
+relevance_target,majority_baseline,499e37f937d7d892,2023-01-12,Russia introduced export duties on mineral fertilizers,relevant,irrelevant,False
+relevance_target,majority_baseline,68ee37a15a00d499,2023-01-27,Dorogobuzh will increase the production of nitric acid,irrelevant,irrelevant,True
+relevance_target,majority_baseline,d1179132fce036d1,2023-02-07,Russia has extended export quotas for ammonium nitrate,irrelevant,irrelevant,True
+relevance_target,majority_baseline,5539dc665252752f,2023-02-16,Fasco+ launched the new organomineral fertilizers production line,irrelevant,irrelevant,True
+relevance_target,majority_baseline,83ae0b99ceb7ab03,2023-02-16,Achema postpones restart of its ammonia production,relevant,irrelevant,False
+relevance_target,majority_baseline,b1a6fa8469398232,2023-02-24,Latvia prepares to release Russian fertilizers from its port,relevant,irrelevant,False
+relevance_target,majority_baseline,71e2551f7ef4ecb4,2023-02-27,HZPC testing potato varieties for the salty soils in Egypt,irrelevant,irrelevant,True
+relevance_target,majority_baseline,47d09a116a1ef016,2023-03-07,New phosphorus fertilizer producer from South Africa appears on the market,irrelevant,irrelevant,True
+relevance_target,majority_baseline,ee4c45a3dfab1080,2023-03-08,Farmers of the Tambov region exceeded the fertilizers purchase plan,irrelevant,irrelevant,True
+relevance_target,majority_baseline,70d0bbd05016f60d,2023-03-15,EuroChem’s plant in Lithuania has suspended production again,irrelevant,irrelevant,True
+relevance_target,majority_baseline,b95c075b14685622,2023-03-24,EuroChem is at the top of the ESG rating,irrelevant,irrelevant,True
+relevance_target,majority_baseline,4e327afa37d1a456,2023-04-12,Russia increased export quotas for mineral fertilizers,relevant,irrelevant,False
+relevance_target,majority_baseline,e23ddf36d5b22a76,2023-04-14,TogliattiAzot reported on the construction of the third carbamide unit,relevant,irrelevant,False
+relevance_target,majority_baseline,0d44c5a2624f6409,2023-04-27,EuroChem suspended the construction of a methanol plant in Kingisepp,irrelevant,irrelevant,True
+relevance_target,majority_baseline,e51f67d72185a981,2023-04-28,Stamicarbon Licenses Largest Ultra-Low Energy Urea Plant in China,relevant,irrelevant,False
+relevance_target,majority_baseline,d116a8263e20fd3b,2023-05-03,Export quotas for Russian fertilizers may be expanded to 18 million tons,relevant,irrelevant,False
+relevance_target,majority_baseline,3878d08b4526b2c8,2023-05-05,PhosAgro estimated the construction of the new carbamide complex at $1.5 billion,relevant,irrelevant,False
+relevance_target,majority_baseline,50954e8523156a80,2023-05-09,Almaz Fertilizers increased its net profit by 27 times,irrelevant,irrelevant,True
+relevance_target,majority_baseline,ba12fac37142518a,2023-05-12,Avgust will invest $3.9 million in the production of home farms products,irrelevant,irrelevant,True
+relevance_target,majority_baseline,7de22cffc388e103,2023-05-29,Voskresensk Mineral Fertilizers presented a new liquid fertilizer,irrelevant,irrelevant,True
+relevance_target,majority_baseline,2213679873bbb4b7,2023-05-30,Direct Enterprises Revolutionizes Soil Health Solutions for American Farmers,irrelevant,irrelevant,True
+relevance_target,majority_baseline,bea41a14e4c5445c,2023-05-30,Lifosa plant suspends for renovations for uncertain period of time,irrelevant,irrelevant,True
+relevance_target,majority_baseline,f40f8b58029a1213,2023-06-05,Russia extended the export quota for mineral fertilizers,relevant,irrelevant,False
+relevance_target,majority_baseline,de35315dbd5bc3d6,2023-06-12,Uralchem and Uralkali took part in the CIPR-2023 conference,irrelevant,irrelevant,True
+relevance_target,majority_baseline,3de116d8d6856e81,2023-06-22,Russian government may cancel the fertilizer export duty,relevant,irrelevant,False
+relevance_target,majority_baseline,150d4a8e59236af9,2023-06-27,Brazil continues to purchase Russian fertilizers,relevant,irrelevant,False
+relevance_target,majority_baseline,a1389bd558faf4f9,2023-07-03,Yara Clean Ammonia and Cepsa agreed on strategic partnership,irrelevant,irrelevant,True
+relevance_target,majority_baseline,50d1527c60e28774,2023-07-04,Chinese Ambassador in Belarus visited Belaruskali facilities,irrelevant,irrelevant,True
+relevance_target,majority_baseline,9fb8779ef087a89b,2023-07-04,PhosAgro and the Franco-Russian Chamber of Commerce and Industry signed a memorandum of cooperation,irrelevant,irrelevant,True
+relevance_target,majority_baseline,dc3705cc1ec27c86,2023-07-10,Russian fertilizer producers appealed for export quotas cancelation,relevant,irrelevant,False
+relevance_target,majority_baseline,69bc539d3158f758,2023-07-14,The EU Court canceled the extension of the duty on the Russian ammonium nitrate,irrelevant,irrelevant,True
+relevance_target,majority_baseline,864d18dfa26f86f4,2023-07-18,Kirovo-Chepetsk Chemical Plant completed shutdown repairs at two units,irrelevant,irrelevant,True
+relevance_target,majority_baseline,5d349a3c53252b2b,2023-07-19,Voskresensk Mineral Fertilizers published the air quality report for June,irrelevant,irrelevant,True
+relevance_target,majority_baseline,4f78ba2d06bc1ca2,2023-07-24,PhosAgro acted as a general partner of the All-Russian Field Day 2023,irrelevant,irrelevant,True
+relevance_target,majority_baseline,595b46d9e5b71150,2023-07-31,Russian Fertilizer Producers Association aims to support African agriculture,irrelevant,irrelevant,True
+relevance_target,majority_baseline,886268b8b5817552,2023-08-02,Voskresensk Mineral Fertilizers launched the production of monopotassium phosphate,irrelevant,irrelevant,True
+relevance_target,majority_baseline,754d04442016d958,2023-08-07,Russia temporarily banned the exports of rice,irrelevant,irrelevant,True
+relevance_target,majority_baseline,61fca5cef53a64a8,2023-08-08,Russia is going to introduce an 8% duty on the export of fertilizers,relevant,irrelevant,False
+relevance_target,majority_baseline,7bae5692209a361a,2023-08-10,UK Startup Matter Raises $10 Million to Revolutionize Pollution Cleanup by Filtering Microplastic,irrelevant,irrelevant,True
+relevance_target,majority_baseline,fb548bd00a392529,2023-08-10,PhosAgro summed up the results of the 10-year investments,irrelevant,irrelevant,True
+relevance_target,majority_baseline,78d065294c1c0fee,2023-08-14,Ammoni is testing smart helmets on its production site,irrelevant,irrelevant,True
+relevance_target,majority_baseline,1b0e01ac7a89a7c2,2023-08-18,PhosAgro calls to change the approach for calculating Russian export duties,relevant,irrelevant,False
+relevance_target,majority_baseline,99bd4ba510f126aa,2023-08-21,Russian fertilizer producers supplied 80% of the projected annual demand,irrelevant,irrelevant,True
+relevance_target,majority_baseline,5d65ffc7a0f91e9b,2023-08-25,Advanced Ionics Secured $12.5 Million to Propel Green Hydrogen Innovation,irrelevant,irrelevant,True
+relevance_target,majority_baseline,92e7a6d3a76b273e,2023-08-31,PhosAgro is building a fertilizer distribution center in Saratov region,irrelevant,irrelevant,True
+relevance_target,majority_baseline,84ad76f054852b3b,2023-09-01,EuroChem’s project in Kingisepp still remains suspended,irrelevant,irrelevant,True
+relevance_target,majority_baseline,340b3acd34ffe818,2023-09-06,"Russia banned rapeseed exports from September 1, 2023",irrelevant,irrelevant,True
+relevance_target,majority_baseline,68c6d35034d47ff8,2023-09-08,Decades-Long German Study Reveals That Balanced Mineral Fertilizer Essential for Sustainable Agriculture,irrelevant,irrelevant,True
+relevance_target,majority_baseline,56e728a8a757de32,2023-09-11,Top-8 Innovative Approaches to Sustainable Waste Management,irrelevant,irrelevant,True
+relevance_target,majority_baseline,0d64fcacdda0e00e,2023-09-12,Russia Introduced 7% Export Duty on Mineral Fertilizers Effective From September 2023,relevant,irrelevant,False
+relevance_target,majority_baseline,741f50d5f488746f,2023-09-14,Kirovo-Chepetsk Chemical Plant Began the Production of a New Product,irrelevant,irrelevant,True
+relevance_target,majority_baseline,59502975f74a9f11,2023-09-15,Next Hydrogen Collaborates with Casale on Green Ammonia and Methanol Systems,irrelevant,irrelevant,True
+relevance_target,majority_baseline,0db2d9018f1d6e43,2023-09-21,Exports of fertilizers from Russia to the United States reached a record high,relevant,irrelevant,False
+relevance_target,majority_baseline,f93e9e48502c8066,2023-09-25,Artificial Intelligence Bolsters Agricultural Efficiency in Southeast Asia,irrelevant,irrelevant,True
+relevance_target,majority_baseline,e28ce71d06cf7e63,2023-09-28,Togliattiazot Start The Repairs Of Its Ammonia Production Unit,relevant,irrelevant,False
+relevance_target,majority_baseline,90477963ae83fbdf,2023-09-29,Metafrax took part in the international conference “Methanol”,irrelevant,irrelevant,True
+relevance_target,majority_baseline,a82db0c75b38b42a,2023-09-29,Fake Fertilizer Factory Raided in Pakistan,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,499e37f937d7d892,2023-01-12,Russia introduced export duties on mineral fertilizers,relevant,relevant,True
+relevance_target,tfidf_logreg,68ee37a15a00d499,2023-01-27,Dorogobuzh will increase the production of nitric acid,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,d1179132fce036d1,2023-02-07,Russia has extended export quotas for ammonium nitrate,irrelevant,relevant,False
+relevance_target,tfidf_logreg,5539dc665252752f,2023-02-16,Fasco+ launched the new organomineral fertilizers production line,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,83ae0b99ceb7ab03,2023-02-16,Achema postpones restart of its ammonia production,relevant,relevant,True
+relevance_target,tfidf_logreg,b1a6fa8469398232,2023-02-24,Latvia prepares to release Russian fertilizers from its port,relevant,relevant,True
+relevance_target,tfidf_logreg,71e2551f7ef4ecb4,2023-02-27,HZPC testing potato varieties for the salty soils in Egypt,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,47d09a116a1ef016,2023-03-07,New phosphorus fertilizer producer from South Africa appears on the market,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,ee4c45a3dfab1080,2023-03-08,Farmers of the Tambov region exceeded the fertilizers purchase plan,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,70d0bbd05016f60d,2023-03-15,EuroChem’s plant in Lithuania has suspended production again,irrelevant,relevant,False
+relevance_target,tfidf_logreg,b95c075b14685622,2023-03-24,EuroChem is at the top of the ESG rating,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,4e327afa37d1a456,2023-04-12,Russia increased export quotas for mineral fertilizers,relevant,relevant,True
+relevance_target,tfidf_logreg,e23ddf36d5b22a76,2023-04-14,TogliattiAzot reported on the construction of the third carbamide unit,relevant,relevant,True
+relevance_target,tfidf_logreg,0d44c5a2624f6409,2023-04-27,EuroChem suspended the construction of a methanol plant in Kingisepp,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,e51f67d72185a981,2023-04-28,Stamicarbon Licenses Largest Ultra-Low Energy Urea Plant in China,relevant,relevant,True
+relevance_target,tfidf_logreg,d116a8263e20fd3b,2023-05-03,Export quotas for Russian fertilizers may be expanded to 18 million tons,relevant,relevant,True
+relevance_target,tfidf_logreg,3878d08b4526b2c8,2023-05-05,PhosAgro estimated the construction of the new carbamide complex at $1.5 billion,relevant,irrelevant,False
+relevance_target,tfidf_logreg,50954e8523156a80,2023-05-09,Almaz Fertilizers increased its net profit by 27 times,irrelevant,relevant,False
+relevance_target,tfidf_logreg,ba12fac37142518a,2023-05-12,Avgust will invest $3.9 million in the production of home farms products,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,7de22cffc388e103,2023-05-29,Voskresensk Mineral Fertilizers presented a new liquid fertilizer,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,2213679873bbb4b7,2023-05-30,Direct Enterprises Revolutionizes Soil Health Solutions for American Farmers,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,bea41a14e4c5445c,2023-05-30,Lifosa plant suspends for renovations for uncertain period of time,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,f40f8b58029a1213,2023-06-05,Russia extended the export quota for mineral fertilizers,relevant,relevant,True
+relevance_target,tfidf_logreg,de35315dbd5bc3d6,2023-06-12,Uralchem and Uralkali took part in the CIPR-2023 conference,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,3de116d8d6856e81,2023-06-22,Russian government may cancel the fertilizer export duty,relevant,relevant,True
+relevance_target,tfidf_logreg,150d4a8e59236af9,2023-06-27,Brazil continues to purchase Russian fertilizers,relevant,irrelevant,False
+relevance_target,tfidf_logreg,a1389bd558faf4f9,2023-07-03,Yara Clean Ammonia and Cepsa agreed on strategic partnership,irrelevant,relevant,False
+relevance_target,tfidf_logreg,50d1527c60e28774,2023-07-04,Chinese Ambassador in Belarus visited Belaruskali facilities,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,9fb8779ef087a89b,2023-07-04,PhosAgro and the Franco-Russian Chamber of Commerce and Industry signed a memorandum of cooperation,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,dc3705cc1ec27c86,2023-07-10,Russian fertilizer producers appealed for export quotas cancelation,relevant,relevant,True
+relevance_target,tfidf_logreg,69bc539d3158f758,2023-07-14,The EU Court canceled the extension of the duty on the Russian ammonium nitrate,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,864d18dfa26f86f4,2023-07-18,Kirovo-Chepetsk Chemical Plant completed shutdown repairs at two units,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,5d349a3c53252b2b,2023-07-19,Voskresensk Mineral Fertilizers published the air quality report for June,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,4f78ba2d06bc1ca2,2023-07-24,PhosAgro acted as a general partner of the All-Russian Field Day 2023,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,595b46d9e5b71150,2023-07-31,Russian Fertilizer Producers Association aims to support African agriculture,irrelevant,relevant,False
+relevance_target,tfidf_logreg,886268b8b5817552,2023-08-02,Voskresensk Mineral Fertilizers launched the production of monopotassium phosphate,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,754d04442016d958,2023-08-07,Russia temporarily banned the exports of rice,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,61fca5cef53a64a8,2023-08-08,Russia is going to introduce an 8% duty on the export of fertilizers,relevant,relevant,True
+relevance_target,tfidf_logreg,7bae5692209a361a,2023-08-10,UK Startup Matter Raises $10 Million to Revolutionize Pollution Cleanup by Filtering Microplastic,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,fb548bd00a392529,2023-08-10,PhosAgro summed up the results of the 10-year investments,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,78d065294c1c0fee,2023-08-14,Ammoni is testing smart helmets on its production site,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,1b0e01ac7a89a7c2,2023-08-18,PhosAgro calls to change the approach for calculating Russian export duties,relevant,irrelevant,False
+relevance_target,tfidf_logreg,99bd4ba510f126aa,2023-08-21,Russian fertilizer producers supplied 80% of the projected annual demand,irrelevant,relevant,False
+relevance_target,tfidf_logreg,5d65ffc7a0f91e9b,2023-08-25,Advanced Ionics Secured $12.5 Million to Propel Green Hydrogen Innovation,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,92e7a6d3a76b273e,2023-08-31,PhosAgro is building a fertilizer distribution center in Saratov region,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,84ad76f054852b3b,2023-09-01,EuroChem’s project in Kingisepp still remains suspended,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,340b3acd34ffe818,2023-09-06,"Russia banned rapeseed exports from September 1, 2023",irrelevant,relevant,False
+relevance_target,tfidf_logreg,68c6d35034d47ff8,2023-09-08,Decades-Long German Study Reveals That Balanced Mineral Fertilizer Essential for Sustainable Agriculture,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,56e728a8a757de32,2023-09-11,Top-8 Innovative Approaches to Sustainable Waste Management,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,0d64fcacdda0e00e,2023-09-12,Russia Introduced 7% Export Duty on Mineral Fertilizers Effective From September 2023,relevant,relevant,True
+relevance_target,tfidf_logreg,741f50d5f488746f,2023-09-14,Kirovo-Chepetsk Chemical Plant Began the Production of a New Product,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,59502975f74a9f11,2023-09-15,Next Hydrogen Collaborates with Casale on Green Ammonia and Methanol Systems,irrelevant,relevant,False
+relevance_target,tfidf_logreg,0db2d9018f1d6e43,2023-09-21,Exports of fertilizers from Russia to the United States reached a record high,relevant,relevant,True
+relevance_target,tfidf_logreg,f93e9e48502c8066,2023-09-25,Artificial Intelligence Bolsters Agricultural Efficiency in Southeast Asia,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,e28ce71d06cf7e63,2023-09-28,Togliattiazot Start The Repairs Of Its Ammonia Production Unit,relevant,relevant,True
+relevance_target,tfidf_logreg,90477963ae83fbdf,2023-09-29,Metafrax took part in the international conference “Methanol”,irrelevant,irrelevant,True
+relevance_target,tfidf_logreg,a82db0c75b38b42a,2023-09-29,Fake Fertilizer Factory Raided in Pakistan,irrelevant,relevant,False
+risk_target,majority_baseline,499e37f937d7d892,2023-01-12,Russia introduced export duties on mineral fertilizers,risk,not_risk,False
+risk_target,majority_baseline,83ae0b99ceb7ab03,2023-02-16,Achema postpones restart of its ammonia production,risk,not_risk,False
+risk_target,majority_baseline,4e327afa37d1a456,2023-04-12,Russia increased export quotas for mineral fertilizers,not_risk,not_risk,True
+risk_target,majority_baseline,e23ddf36d5b22a76,2023-04-14,TogliattiAzot reported on the construction of the third carbamide unit,not_risk,not_risk,True
+risk_target,majority_baseline,e51f67d72185a981,2023-04-28,Stamicarbon Licenses Largest Ultra-Low Energy Urea Plant in China,not_risk,not_risk,True
+risk_target,majority_baseline,d116a8263e20fd3b,2023-05-03,Export quotas for Russian fertilizers may be expanded to 18 million tons,not_risk,not_risk,True
+risk_target,majority_baseline,3878d08b4526b2c8,2023-05-05,PhosAgro estimated the construction of the new carbamide complex at $1.5 billion,not_risk,not_risk,True
+risk_target,majority_baseline,f40f8b58029a1213,2023-06-05,Russia extended the export quota for mineral fertilizers,risk,not_risk,False
+risk_target,majority_baseline,3de116d8d6856e81,2023-06-22,Russian government may cancel the fertilizer export duty,not_risk,not_risk,True
+risk_target,majority_baseline,150d4a8e59236af9,2023-06-27,Brazil continues to purchase Russian fertilizers,not_risk,not_risk,True
+risk_target,majority_baseline,61fca5cef53a64a8,2023-08-08,Russia is going to introduce an 8% duty on the export of fertilizers,risk,not_risk,False
+risk_target,majority_baseline,0d64fcacdda0e00e,2023-09-12,Russia Introduced 7% Export Duty on Mineral Fertilizers Effective From September 2023,risk,not_risk,False
+risk_target,majority_baseline,0db2d9018f1d6e43,2023-09-21,Exports of fertilizers from Russia to the United States reached a record high,not_risk,not_risk,True
+risk_target,majority_baseline,e28ce71d06cf7e63,2023-09-28,Togliattiazot Start The Repairs Of Its Ammonia Production Unit,risk,not_risk,False
+risk_target,tfidf_logreg,499e37f937d7d892,2023-01-12,Russia introduced export duties on mineral fertilizers,risk,risk,True
+risk_target,tfidf_logreg,83ae0b99ceb7ab03,2023-02-16,Achema postpones restart of its ammonia production,risk,not_risk,False
+risk_target,tfidf_logreg,4e327afa37d1a456,2023-04-12,Russia increased export quotas for mineral fertilizers,not_risk,risk,False
+risk_target,tfidf_logreg,e23ddf36d5b22a76,2023-04-14,TogliattiAzot reported on the construction of the third carbamide unit,not_risk,not_risk,True
+risk_target,tfidf_logreg,e51f67d72185a981,2023-04-28,Stamicarbon Licenses Largest Ultra-Low Energy Urea Plant in China,not_risk,not_risk,True
+risk_target,tfidf_logreg,d116a8263e20fd3b,2023-05-03,Export quotas for Russian fertilizers may be expanded to 18 million tons,not_risk,risk,False
+risk_target,tfidf_logreg,3878d08b4526b2c8,2023-05-05,PhosAgro estimated the construction of the new carbamide complex at $1.5 billion,not_risk,not_risk,True
+risk_target,tfidf_logreg,f40f8b58029a1213,2023-06-05,Russia extended the export quota for mineral fertilizers,risk,risk,True
+risk_target,tfidf_logreg,3de116d8d6856e81,2023-06-22,Russian government may cancel the fertilizer export duty,not_risk,not_risk,True
+risk_target,tfidf_logreg,150d4a8e59236af9,2023-06-27,Brazil continues to purchase Russian fertilizers,not_risk,not_risk,True
+risk_target,tfidf_logreg,61fca5cef53a64a8,2023-08-08,Russia is going to introduce an 8% duty on the export of fertilizers,risk,risk,True
+risk_target,tfidf_logreg,0d64fcacdda0e00e,2023-09-12,Russia Introduced 7% Export Duty on Mineral Fertilizers Effective From September 2023,risk,risk,True
+risk_target,tfidf_logreg,0db2d9018f1d6e43,2023-09-21,Exports of fertilizers from Russia to the United States reached a record high,not_risk,risk,False
+risk_target,tfidf_logreg,e28ce71d06cf7e63,2023-09-28,Togliattiazot Start The Repairs Of Its Ammonia Production Unit,risk,not_risk,False
+event_family,majority_baseline,499e37f937d7d892,2023-01-12,Russia introduced export duties on mineral fertilizers,export_policy,market_trade,False
+event_family,majority_baseline,83ae0b99ceb7ab03,2023-02-16,Achema postpones restart of its ammonia production,production,market_trade,False
+event_family,majority_baseline,b1a6fa8469398232,2023-02-24,Latvia prepares to release Russian fertilizers from its port,logistics,market_trade,False
+event_family,majority_baseline,4e327afa37d1a456,2023-04-12,Russia increased export quotas for mineral fertilizers,export_policy,market_trade,False
+event_family,majority_baseline,e23ddf36d5b22a76,2023-04-14,TogliattiAzot reported on the construction of the third carbamide unit,market_trade,market_trade,True
+event_family,majority_baseline,e51f67d72185a981,2023-04-28,Stamicarbon Licenses Largest Ultra-Low Energy Urea Plant in China,market_trade,market_trade,True
+event_family,majority_baseline,d116a8263e20fd3b,2023-05-03,Export quotas for Russian fertilizers may be expanded to 18 million tons,export_policy,market_trade,False
+event_family,majority_baseline,3878d08b4526b2c8,2023-05-05,PhosAgro estimated the construction of the new carbamide complex at $1.5 billion,market_trade,market_trade,True
+event_family,majority_baseline,f40f8b58029a1213,2023-06-05,Russia extended the export quota for mineral fertilizers,export_policy,market_trade,False
+event_family,majority_baseline,3de116d8d6856e81,2023-06-22,Russian government may cancel the fertilizer export duty,export_policy,market_trade,False
+event_family,majority_baseline,150d4a8e59236af9,2023-06-27,Brazil continues to purchase Russian fertilizers,market_trade,market_trade,True
+event_family,majority_baseline,dc3705cc1ec27c86,2023-07-10,Russian fertilizer producers appealed for export quotas cancelation,export_policy,market_trade,False
+event_family,majority_baseline,61fca5cef53a64a8,2023-08-08,Russia is going to introduce an 8% duty on the export of fertilizers,export_policy,market_trade,False
+event_family,majority_baseline,1b0e01ac7a89a7c2,2023-08-18,PhosAgro calls to change the approach for calculating Russian export duties,market_trade,market_trade,True
+event_family,majority_baseline,0d64fcacdda0e00e,2023-09-12,Russia Introduced 7% Export Duty on Mineral Fertilizers Effective From September 2023,export_policy,market_trade,False
+event_family,majority_baseline,0db2d9018f1d6e43,2023-09-21,Exports of fertilizers from Russia to the United States reached a record high,market_trade,market_trade,True
+event_family,majority_baseline,e28ce71d06cf7e63,2023-09-28,Togliattiazot Start The Repairs Of Its Ammonia Production Unit,production,market_trade,False
+event_family,tfidf_logreg,499e37f937d7d892,2023-01-12,Russia introduced export duties on mineral fertilizers,export_policy,export_policy,True
+event_family,tfidf_logreg,83ae0b99ceb7ab03,2023-02-16,Achema postpones restart of its ammonia production,production,production,True
+event_family,tfidf_logreg,b1a6fa8469398232,2023-02-24,Latvia prepares to release Russian fertilizers from its port,logistics,market_trade,False
+event_family,tfidf_logreg,4e327afa37d1a456,2023-04-12,Russia increased export quotas for mineral fertilizers,export_policy,export_policy,True
+event_family,tfidf_logreg,e23ddf36d5b22a76,2023-04-14,TogliattiAzot reported on the construction of the third carbamide unit,market_trade,market_trade,True
+event_family,tfidf_logreg,e51f67d72185a981,2023-04-28,Stamicarbon Licenses Largest Ultra-Low Energy Urea Plant in China,market_trade,market_trade,True
+event_family,tfidf_logreg,d116a8263e20fd3b,2023-05-03,Export quotas for Russian fertilizers may be expanded to 18 million tons,export_policy,export_policy,True
+event_family,tfidf_logreg,3878d08b4526b2c8,2023-05-05,PhosAgro estimated the construction of the new carbamide complex at $1.5 billion,market_trade,market_trade,True
+event_family,tfidf_logreg,f40f8b58029a1213,2023-06-05,Russia extended the export quota for mineral fertilizers,export_policy,export_policy,True
+event_family,tfidf_logreg,3de116d8d6856e81,2023-06-22,Russian government may cancel the fertilizer export duty,export_policy,export_policy,True
+event_family,tfidf_logreg,150d4a8e59236af9,2023-06-27,Brazil continues to purchase Russian fertilizers,market_trade,market_trade,True
+event_family,tfidf_logreg,dc3705cc1ec27c86,2023-07-10,Russian fertilizer producers appealed for export quotas cancelation,export_policy,export_policy,True
+event_family,tfidf_logreg,61fca5cef53a64a8,2023-08-08,Russia is going to introduce an 8% duty on the export of fertilizers,export_policy,export_policy,True
+event_family,tfidf_logreg,1b0e01ac7a89a7c2,2023-08-18,PhosAgro calls to change the approach for calculating Russian export duties,market_trade,market_trade,True
+event_family,tfidf_logreg,0d64fcacdda0e00e,2023-09-12,Russia Introduced 7% Export Duty on Mineral Fertilizers Effective From September 2023,export_policy,export_policy,True
+event_family,tfidf_logreg,0db2d9018f1d6e43,2023-09-21,Exports of fertilizers from Russia to the United States reached a record high,market_trade,export_policy,False
+event_family,tfidf_logreg,e28ce71d06cf7e63,2023-09-28,Togliattiazot Start The Repairs Of Its Ammonia Production Unit,production,production,True

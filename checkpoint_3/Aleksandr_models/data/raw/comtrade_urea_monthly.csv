@@ -1,0 +1,1321 @@
+date,country,reporter_code,flow,tonnes,weight_basis,estimated,reported
+2010-01-01,Bahrain,48,X,,,,False
+2010-01-01,Kuwait,414,X,,,,False
+2010-01-01,Oman,512,X,,,,False
+2010-01-01,Qatar,634,X,,,,False
+2010-01-01,Saudi Arabia,682,X,,,,False
+2010-01-01,United Arab Emirates,784,X,,,,False
+2010-01-01,China,156,X,402827.388,netWgt,False,True
+2010-01-01,India,699,M,,,,False
+2010-02-01,Bahrain,48,X,,,,False
+2010-02-01,Kuwait,414,X,,,,False
+2010-02-01,Oman,512,X,,,,False
+2010-02-01,Qatar,634,X,,,,False
+2010-02-01,Saudi Arabia,682,X,,,,False
+2010-02-01,United Arab Emirates,784,X,,,,False
+2010-02-01,China,156,X,559164.493,netWgt,False,True
+2010-02-01,India,699,M,,,,False
+2010-03-01,Bahrain,48,X,,,,False
+2010-03-01,Kuwait,414,X,,,,False
+2010-03-01,Oman,512,X,,,,False
+2010-03-01,Qatar,634,X,,,,False
+2010-03-01,Saudi Arabia,682,X,,,,False
+2010-03-01,United Arab Emirates,784,X,,,,False
+2010-03-01,China,156,X,240201.524,netWgt,False,True
+2010-03-01,India,699,M,,,,False
+2010-04-01,Bahrain,48,X,,,,False
+2010-04-01,Kuwait,414,X,,,,False
+2010-04-01,Oman,512,X,,,,False
+2010-04-01,Qatar,634,X,,,,False
+2010-04-01,Saudi Arabia,682,X,,,,False
+2010-04-01,United Arab Emirates,784,X,,,,False
+2010-04-01,China,156,X,170269.121,netWgt,False,True
+2010-04-01,India,699,M,,,,False
+2010-05-01,Bahrain,48,X,,,,False
+2010-05-01,Kuwait,414,X,,,,False
+2010-05-01,Oman,512,X,,,,False
+2010-05-01,Qatar,634,X,,,,False
+2010-05-01,Saudi Arabia,682,X,,,,False
+2010-05-01,United Arab Emirates,784,X,,,,False
+2010-05-01,China,156,X,83641.761,netWgt,False,True
+2010-05-01,India,699,M,,,,False
+2010-06-01,Bahrain,48,X,,,,False
+2010-06-01,Kuwait,414,X,,,,False
+2010-06-01,Oman,512,X,,,,False
+2010-06-01,Qatar,634,X,,,,False
+2010-06-01,Saudi Arabia,682,X,,,,False
+2010-06-01,United Arab Emirates,784,X,,,,False
+2010-06-01,China,156,X,84149.37,netWgt,False,True
+2010-06-01,India,699,M,,,,False
+2010-07-01,Bahrain,48,X,,,,False
+2010-07-01,Kuwait,414,X,,,,False
+2010-07-01,Oman,512,X,,,,False
+2010-07-01,Qatar,634,X,,,,False
+2010-07-01,Saudi Arabia,682,X,,,,False
+2010-07-01,United Arab Emirates,784,X,,,,False
+2010-07-01,China,156,X,309492.98,netWgt,False,True
+2010-07-01,India,699,M,,,,False
+2010-08-01,Bahrain,48,X,,,,False
+2010-08-01,Kuwait,414,X,,,,False
+2010-08-01,Oman,512,X,,,,False
+2010-08-01,Qatar,634,X,,,,False
+2010-08-01,Saudi Arabia,682,X,,,,False
+2010-08-01,United Arab Emirates,784,X,,,,False
+2010-08-01,China,156,X,644942.468,netWgt,False,True
+2010-08-01,India,699,M,,,,False
+2010-09-01,Bahrain,48,X,,,,False
+2010-09-01,Kuwait,414,X,,,,False
+2010-09-01,Oman,512,X,,,,False
+2010-09-01,Qatar,634,X,,,,False
+2010-09-01,Saudi Arabia,682,X,,,,False
+2010-09-01,United Arab Emirates,784,X,,,,False
+2010-09-01,China,156,X,1197066.294,netWgt,False,True
+2010-09-01,India,699,M,,,,False
+2010-10-01,Bahrain,48,X,,,,False
+2010-10-01,Kuwait,414,X,,,,False
+2010-10-01,Oman,512,X,,,,False
+2010-10-01,Qatar,634,X,,,,False
+2010-10-01,Saudi Arabia,682,X,,,,False
+2010-10-01,United Arab Emirates,784,X,,,,False
+2010-10-01,China,156,X,384775.85,netWgt,False,True
+2010-10-01,India,699,M,,,,False
+2010-11-01,Bahrain,48,X,,,,False
+2010-11-01,Kuwait,414,X,,,,False
+2010-11-01,Oman,512,X,,,,False
+2010-11-01,Qatar,634,X,,,,False
+2010-11-01,Saudi Arabia,682,X,,,,False
+2010-11-01,United Arab Emirates,784,X,,,,False
+2010-11-01,China,156,X,1444015.942,netWgt,False,True
+2010-11-01,India,699,M,,,,False
+2010-12-01,Bahrain,48,X,,,,False
+2010-12-01,Kuwait,414,X,,,,False
+2010-12-01,Oman,512,X,,,,False
+2010-12-01,Qatar,634,X,,,,False
+2010-12-01,Saudi Arabia,682,X,,,,False
+2010-12-01,United Arab Emirates,784,X,,,,False
+2010-12-01,China,156,X,1506496.647,netWgt,False,True
+2010-12-01,India,699,M,,,,False
+2011-01-01,Bahrain,48,X,,,,False
+2011-01-01,Kuwait,414,X,,,,False
+2011-01-01,Oman,512,X,,,,False
+2011-01-01,Qatar,634,X,,,,False
+2011-01-01,Saudi Arabia,682,X,,,,False
+2011-01-01,United Arab Emirates,784,X,,,,False
+2011-01-01,China,156,X,346147.558,netWgt,False,True
+2011-01-01,India,699,M,556291.853,netWgt,False,True
+2011-02-01,Bahrain,48,X,,,,False
+2011-02-01,Kuwait,414,X,,,,False
+2011-02-01,Oman,512,X,,,,False
+2011-02-01,Qatar,634,X,,,,False
+2011-02-01,Saudi Arabia,682,X,,,,False
+2011-02-01,United Arab Emirates,784,X,,,,False
+2011-02-01,China,156,X,196390.95,netWgt,False,True
+2011-02-01,India,699,M,147049.0,netWgt,False,True
+2011-03-01,Bahrain,48,X,,,,False
+2011-03-01,Kuwait,414,X,,,,False
+2011-03-01,Oman,512,X,,,,False
+2011-03-01,Qatar,634,X,,,,False
+2011-03-01,Saudi Arabia,682,X,,,,False
+2011-03-01,United Arab Emirates,784,X,,,,False
+2011-03-01,China,156,X,53604.0,netWgt,False,True
+2011-03-01,India,699,M,46954.0,netWgt,False,True
+2011-04-01,Bahrain,48,X,,,,False
+2011-04-01,Kuwait,414,X,,,,False
+2011-04-01,Oman,512,X,,,,False
+2011-04-01,Qatar,634,X,,,,False
+2011-04-01,Saudi Arabia,682,X,,,,False
+2011-04-01,United Arab Emirates,784,X,,,,False
+2011-04-01,China,156,X,42100.27,netWgt,False,True
+2011-04-01,India,699,M,222217.0,netWgt,False,True
+2011-05-01,Bahrain,48,X,,,,False
+2011-05-01,Kuwait,414,X,,,,False
+2011-05-01,Oman,512,X,,,,False
+2011-05-01,Qatar,634,X,,,,False
+2011-05-01,Saudi Arabia,682,X,,,,False
+2011-05-01,United Arab Emirates,784,X,,,,False
+2011-05-01,China,156,X,19272.3,netWgt,False,True
+2011-05-01,India,699,M,498245.591,netWgt,False,True
+2011-06-01,Bahrain,48,X,,,,False
+2011-06-01,Kuwait,414,X,,,,False
+2011-06-01,Oman,512,X,,,,False
+2011-06-01,Qatar,634,X,,,,False
+2011-06-01,Saudi Arabia,682,X,,,,False
+2011-06-01,United Arab Emirates,784,X,,,,False
+2011-06-01,China,156,X,23015.65,netWgt,False,True
+2011-06-01,India,699,M,308666.944,netWgt,False,True
+2011-07-01,Bahrain,48,X,,,,False
+2011-07-01,Kuwait,414,X,,,,False
+2011-07-01,Oman,512,X,,,,False
+2011-07-01,Qatar,634,X,,,,False
+2011-07-01,Saudi Arabia,682,X,,,,False
+2011-07-01,United Arab Emirates,784,X,,,,False
+2011-07-01,China,156,X,279757.094,netWgt,False,True
+2011-07-01,India,699,M,222187.97,netWgt,False,True
+2011-08-01,Bahrain,48,X,,,,False
+2011-08-01,Kuwait,414,X,,,,False
+2011-08-01,Oman,512,X,,,,False
+2011-08-01,Qatar,634,X,,,,False
+2011-08-01,Saudi Arabia,682,X,,,,False
+2011-08-01,United Arab Emirates,784,X,,,,False
+2011-08-01,China,156,X,492041.659,netWgt,False,True
+2011-08-01,India,699,M,287218.05,netWgt,False,True
+2011-09-01,Bahrain,48,X,,,,False
+2011-09-01,Kuwait,414,X,,,,False
+2011-09-01,Oman,512,X,,,,False
+2011-09-01,Qatar,634,X,,,,False
+2011-09-01,Saudi Arabia,682,X,,,,False
+2011-09-01,United Arab Emirates,784,X,,,,False
+2011-09-01,China,156,X,457729.495,netWgt,False,True
+2011-09-01,India,699,M,486603.599,netWgt,False,True
+2011-10-01,Bahrain,48,X,,,,False
+2011-10-01,Kuwait,414,X,,,,False
+2011-10-01,Oman,512,X,,,,False
+2011-10-01,Qatar,634,X,,,,False
+2011-10-01,Saudi Arabia,682,X,,,,False
+2011-10-01,United Arab Emirates,784,X,,,,False
+2011-10-01,China,156,X,487533.16,netWgt,False,True
+2011-10-01,India,699,M,286877.341,netWgt,False,True
+2011-11-01,Bahrain,48,X,,,,False
+2011-11-01,Kuwait,414,X,,,,False
+2011-11-01,Oman,512,X,,,,False
+2011-11-01,Qatar,634,X,,,,False
+2011-11-01,Saudi Arabia,682,X,,,,False
+2011-11-01,United Arab Emirates,784,X,,,,False
+2011-11-01,China,156,X,896142.544,netWgt,False,True
+2011-11-01,India,699,M,685753.574,netWgt,False,True
+2011-12-01,Bahrain,48,X,,,,False
+2011-12-01,Kuwait,414,X,,,,False
+2011-12-01,Oman,512,X,,,,False
+2011-12-01,Qatar,634,X,,,,False
+2011-12-01,Saudi Arabia,682,X,,,,False
+2011-12-01,United Arab Emirates,784,X,,,,False
+2011-12-01,China,156,X,265085.097,netWgt,False,True
+2011-12-01,India,699,M,660149.538,netWgt,False,True
+2012-01-01,Bahrain,48,X,60.0,netWgt,False,True
+2012-01-01,Kuwait,414,X,,,,False
+2012-01-01,Oman,512,X,,,,False
+2012-01-01,Qatar,634,X,379908.071,netWgt,False,True
+2012-01-01,Saudi Arabia,682,X,,,,False
+2012-01-01,United Arab Emirates,784,X,,,,False
+2012-01-01,China,156,X,115609.0,netWgt,False,True
+2012-01-01,India,699,M,834472.776,netWgt,False,True
+2012-02-01,Bahrain,48,X,45.0,netWgt,False,True
+2012-02-01,Kuwait,414,X,,,,False
+2012-02-01,Oman,512,X,,,,False
+2012-02-01,Qatar,634,X,233040.71,netWgt,False,True
+2012-02-01,Saudi Arabia,682,X,,,,False
+2012-02-01,United Arab Emirates,784,X,,,,False
+2012-02-01,China,156,X,623.986,netWgt,False,True
+2012-02-01,India,699,M,56270.0,netWgt,False,True
+2012-03-01,Bahrain,48,X,120.0,netWgt,False,True
+2012-03-01,Kuwait,414,X,,,,False
+2012-03-01,Oman,512,X,,,,False
+2012-03-01,Qatar,634,X,338258.838,netWgt,False,True
+2012-03-01,Saudi Arabia,682,X,,,,False
+2012-03-01,United Arab Emirates,784,X,,,,False
+2012-03-01,China,156,X,790.1,netWgt,False,True
+2012-03-01,India,699,M,218559.0,netWgt,False,True
+2012-04-01,Bahrain,48,X,,,,False
+2012-04-01,Kuwait,414,X,,,,False
+2012-04-01,Oman,512,X,,,,False
+2012-04-01,Qatar,634,X,349579.5875,netWgt,False,True
+2012-04-01,Saudi Arabia,682,X,,,,False
+2012-04-01,United Arab Emirates,784,X,,,,False
+2012-04-01,China,156,X,2947.6,netWgt,False,True
+2012-04-01,India,699,M,92118.6,netWgt,False,True
+2012-05-01,Bahrain,48,X,,,,False
+2012-05-01,Kuwait,414,X,,,,False
+2012-05-01,Oman,512,X,,,,False
+2012-05-01,Qatar,634,X,269431.5875,netWgt,False,True
+2012-05-01,Saudi Arabia,682,X,,,,False
+2012-05-01,United Arab Emirates,784,X,,,,False
+2012-05-01,China,156,X,100020.5,netWgt,False,True
+2012-05-01,India,699,M,148795.983,netWgt,False,True
+2012-06-01,Bahrain,48,X,,,,False
+2012-06-01,Kuwait,414,X,,,,False
+2012-06-01,Oman,512,X,,,,False
+2012-06-01,Qatar,634,X,,qty_kg,False,True
+2012-06-01,Saudi Arabia,682,X,,,,False
+2012-06-01,United Arab Emirates,784,X,,,,False
+2012-06-01,China,156,X,91338.096,netWgt,False,True
+2012-06-01,India,699,M,291585.032,netWgt,False,True
+2012-07-01,Bahrain,48,X,,,,False
+2012-07-01,Kuwait,414,X,,,,False
+2012-07-01,Oman,512,X,,,,False
+2012-07-01,Qatar,634,X,354101.981,netWgt,False,True
+2012-07-01,Saudi Arabia,682,X,,,,False
+2012-07-01,United Arab Emirates,784,X,,,,False
+2012-07-01,China,156,X,353205.142,netWgt,False,True
+2012-07-01,India,699,M,436402.6,netWgt,False,True
+2012-08-01,Bahrain,48,X,,,,False
+2012-08-01,Kuwait,414,X,,,,False
+2012-08-01,Oman,512,X,,,,False
+2012-08-01,Qatar,634,X,393806.971,netWgt,False,True
+2012-08-01,Saudi Arabia,682,X,,,,False
+2012-08-01,United Arab Emirates,784,X,,,,False
+2012-08-01,China,156,X,677694.148,netWgt,False,True
+2012-08-01,India,699,M,274991.0,netWgt,False,True
+2012-09-01,Bahrain,48,X,,,,False
+2012-09-01,Kuwait,414,X,,,,False
+2012-09-01,Oman,512,X,,,,False
+2012-09-01,Qatar,634,X,779632.508,netWgt,False,True
+2012-09-01,Saudi Arabia,682,X,,,,False
+2012-09-01,United Arab Emirates,784,X,,,,False
+2012-09-01,China,156,X,1255864.054,netWgt,False,True
+2012-09-01,India,699,M,1166800.55,netWgt,False,True
+2012-10-01,Bahrain,48,X,,,,False
+2012-10-01,Kuwait,414,X,,,,False
+2012-10-01,Oman,512,X,,,,False
+2012-10-01,Qatar,634,X,351673.341,netWgt,False,True
+2012-10-01,Saudi Arabia,682,X,,,,False
+2012-10-01,United Arab Emirates,784,X,,,,False
+2012-10-01,China,156,X,,,,False
+2012-10-01,India,699,M,980967.078,netWgt,False,True
+2012-11-01,Bahrain,48,X,,,,False
+2012-11-01,Kuwait,414,X,,,,False
+2012-11-01,Oman,512,X,,,,False
+2012-11-01,Qatar,634,X,,qty_kg,False,True
+2012-11-01,Saudi Arabia,682,X,,,,False
+2012-11-01,United Arab Emirates,784,X,,,,False
+2012-11-01,China,156,X,,,,False
+2012-11-01,India,699,M,1176862.0,netWgt,False,True
+2012-12-01,Bahrain,48,X,,,,False
+2012-12-01,Kuwait,414,X,,,,False
+2012-12-01,Oman,512,X,,,,False
+2012-12-01,Qatar,634,X,664763.8522999999,netWgt,False,True
+2012-12-01,Saudi Arabia,682,X,,,,False
+2012-12-01,United Arab Emirates,784,X,,,,False
+2012-12-01,China,156,X,,,,False
+2012-12-01,India,699,M,1113861.0,netWgt,False,True
+2013-01-01,Bahrain,48,X,,,,False
+2013-01-01,Kuwait,414,X,,,,False
+2013-01-01,Oman,512,X,,,,False
+2013-01-01,Qatar,634,X,421109.442,netWgt,False,True
+2013-01-01,Saudi Arabia,682,X,,,,False
+2013-01-01,United Arab Emirates,784,X,,,,False
+2013-01-01,China,156,X,,,,False
+2013-01-01,India,699,M,1247870.498,netWgt,False,True
+2013-02-01,Bahrain,48,X,,,,False
+2013-02-01,Kuwait,414,X,,,,False
+2013-02-01,Oman,512,X,,,,False
+2013-02-01,Qatar,634,X,523955.992,netWgt,False,True
+2013-02-01,Saudi Arabia,682,X,,,,False
+2013-02-01,United Arab Emirates,784,X,,,,False
+2013-02-01,China,156,X,,,,False
+2013-02-01,India,699,M,406442.15,netWgt,False,True
+2013-03-01,Bahrain,48,X,,,,False
+2013-03-01,Kuwait,414,X,,,,False
+2013-03-01,Oman,512,X,,,,False
+2013-03-01,Qatar,634,X,636348.802,netWgt,False,True
+2013-03-01,Saudi Arabia,682,X,,,,False
+2013-03-01,United Arab Emirates,784,X,,,,False
+2013-03-01,China,156,X,,,,False
+2013-03-01,India,699,M,372663.309,netWgt,False,True
+2013-04-01,Bahrain,48,X,,,,False
+2013-04-01,Kuwait,414,X,,,,False
+2013-04-01,Oman,512,X,,,,False
+2013-04-01,Qatar,634,X,,qty_kg,False,True
+2013-04-01,Saudi Arabia,682,X,,,,False
+2013-04-01,United Arab Emirates,784,X,,,,False
+2013-04-01,China,156,X,,,,False
+2013-04-01,India,699,M,194314.716,netWgt,False,True
+2013-05-01,Bahrain,48,X,,,,False
+2013-05-01,Kuwait,414,X,,,,False
+2013-05-01,Oman,512,X,,,,False
+2013-05-01,Qatar,634,X,456407.195,netWgt,False,True
+2013-05-01,Saudi Arabia,682,X,,,,False
+2013-05-01,United Arab Emirates,784,X,,,,False
+2013-05-01,China,156,X,,,,False
+2013-05-01,India,699,M,416989.0,netWgt,False,True
+2013-06-01,Bahrain,48,X,,,,False
+2013-06-01,Kuwait,414,X,,,,False
+2013-06-01,Oman,512,X,,,,False
+2013-06-01,Qatar,634,X,459760.6785,netWgt,False,True
+2013-06-01,Saudi Arabia,682,X,,,,False
+2013-06-01,United Arab Emirates,784,X,,,,False
+2013-06-01,China,156,X,,,,False
+2013-06-01,India,699,M,638224.283,netWgt,False,True
+2013-07-01,Bahrain,48,X,,,,False
+2013-07-01,Kuwait,414,X,,,,False
+2013-07-01,Oman,512,X,,,,False
+2013-07-01,Qatar,634,X,445273.462,netWgt,False,True
+2013-07-01,Saudi Arabia,682,X,,,,False
+2013-07-01,United Arab Emirates,784,X,,,,False
+2013-07-01,China,156,X,,,,False
+2013-07-01,India,699,M,713956.484,netWgt,False,True
+2013-08-01,Bahrain,48,X,,,,False
+2013-08-01,Kuwait,414,X,,,,False
+2013-08-01,Oman,512,X,,,,False
+2013-08-01,Qatar,634,X,424388.412,netWgt,False,True
+2013-08-01,Saudi Arabia,682,X,,,,False
+2013-08-01,United Arab Emirates,784,X,,,,False
+2013-08-01,China,156,X,,,,False
+2013-08-01,India,699,M,1205849.924,netWgt,False,True
+2013-09-01,Bahrain,48,X,,,,False
+2013-09-01,Kuwait,414,X,,,,False
+2013-09-01,Oman,512,X,,,,False
+2013-09-01,Qatar,634,X,334708.558,netWgt,False,True
+2013-09-01,Saudi Arabia,682,X,,,,False
+2013-09-01,United Arab Emirates,784,X,,,,False
+2013-09-01,China,156,X,,,,False
+2013-09-01,India,699,M,971916.112,netWgt,False,True
+2013-10-01,Bahrain,48,X,,,,False
+2013-10-01,Kuwait,414,X,,,,False
+2013-10-01,Oman,512,X,,,,False
+2013-10-01,Qatar,634,X,442936.947,netWgt,False,True
+2013-10-01,Saudi Arabia,682,X,,,,False
+2013-10-01,United Arab Emirates,784,X,,,,False
+2013-10-01,China,156,X,,,,False
+2013-10-01,India,699,M,916007.72,netWgt,False,True
+2013-11-01,Bahrain,48,X,,,,False
+2013-11-01,Kuwait,414,X,,,,False
+2013-11-01,Oman,512,X,,,,False
+2013-11-01,Qatar,634,X,402077.910575,netWgt,True,True
+2013-11-01,Saudi Arabia,682,X,,,,False
+2013-11-01,United Arab Emirates,784,X,,,,False
+2013-11-01,China,156,X,,,,False
+2013-11-01,India,699,M,620559.941,netWgt,False,True
+2013-12-01,Bahrain,48,X,,,,False
+2013-12-01,Kuwait,414,X,,,,False
+2013-12-01,Oman,512,X,,,,False
+2013-12-01,Qatar,634,X,533088.76,netWgt,False,True
+2013-12-01,Saudi Arabia,682,X,,,,False
+2013-12-01,United Arab Emirates,784,X,,,,False
+2013-12-01,China,156,X,,,,False
+2013-12-01,India,699,M,939446.0,netWgt,False,True
+2014-01-01,Bahrain,48,X,,,,False
+2014-01-01,Kuwait,414,X,,,,False
+2014-01-01,Oman,512,X,,,,False
+2014-01-01,Qatar,634,X,,,,False
+2014-01-01,Saudi Arabia,682,X,,,,False
+2014-01-01,United Arab Emirates,784,X,,,,False
+2014-01-01,China,156,X,,,,False
+2014-01-01,India,699,M,591346.023,netWgt,False,True
+2014-02-01,Bahrain,48,X,,,,False
+2014-02-01,Kuwait,414,X,,,,False
+2014-02-01,Oman,512,X,,,,False
+2014-02-01,Qatar,634,X,,,,False
+2014-02-01,Saudi Arabia,682,X,,,,False
+2014-02-01,United Arab Emirates,784,X,,,,False
+2014-02-01,China,156,X,,,,False
+2014-02-01,India,699,M,160901.0,netWgt,False,True
+2014-03-01,Bahrain,48,X,,,,False
+2014-03-01,Kuwait,414,X,,,,False
+2014-03-01,Oman,512,X,,,,False
+2014-03-01,Qatar,634,X,,,,False
+2014-03-01,Saudi Arabia,682,X,,,,False
+2014-03-01,United Arab Emirates,784,X,,,,False
+2014-03-01,China,156,X,,,,False
+2014-03-01,India,699,M,209382.012,netWgt,False,True
+2014-04-01,Bahrain,48,X,,,,False
+2014-04-01,Kuwait,414,X,,,,False
+2014-04-01,Oman,512,X,,,,False
+2014-04-01,Qatar,634,X,,,,False
+2014-04-01,Saudi Arabia,682,X,,,,False
+2014-04-01,United Arab Emirates,784,X,,,,False
+2014-04-01,China,156,X,,,,False
+2014-04-01,India,699,M,736318.212,netWgt,False,True
+2014-05-01,Bahrain,48,X,,,,False
+2014-05-01,Kuwait,414,X,,,,False
+2014-05-01,Oman,512,X,,,,False
+2014-05-01,Qatar,634,X,,,,False
+2014-05-01,Saudi Arabia,682,X,,,,False
+2014-05-01,United Arab Emirates,784,X,,,,False
+2014-05-01,China,156,X,,,,False
+2014-05-01,India,699,M,713742.0,netWgt,False,True
+2014-06-01,Bahrain,48,X,,,,False
+2014-06-01,Kuwait,414,X,,,,False
+2014-06-01,Oman,512,X,,,,False
+2014-06-01,Qatar,634,X,,,,False
+2014-06-01,Saudi Arabia,682,X,,,,False
+2014-06-01,United Arab Emirates,784,X,,,,False
+2014-06-01,China,156,X,,,,False
+2014-06-01,India,699,M,152957.705,netWgt,False,True
+2014-07-01,Bahrain,48,X,,,,False
+2014-07-01,Kuwait,414,X,,,,False
+2014-07-01,Oman,512,X,,,,False
+2014-07-01,Qatar,634,X,,,,False
+2014-07-01,Saudi Arabia,682,X,,,,False
+2014-07-01,United Arab Emirates,784,X,,,,False
+2014-07-01,China,156,X,,,,False
+2014-07-01,India,699,M,102555.826,netWgt,False,True
+2014-08-01,Bahrain,48,X,,,,False
+2014-08-01,Kuwait,414,X,,,,False
+2014-08-01,Oman,512,X,,,,False
+2014-08-01,Qatar,634,X,,,,False
+2014-08-01,Saudi Arabia,682,X,,,,False
+2014-08-01,United Arab Emirates,784,X,,,,False
+2014-08-01,China,156,X,,,,False
+2014-08-01,India,699,M,386166.0,netWgt,False,True
+2014-09-01,Bahrain,48,X,,,,False
+2014-09-01,Kuwait,414,X,,,,False
+2014-09-01,Oman,512,X,,,,False
+2014-09-01,Qatar,634,X,,,,False
+2014-09-01,Saudi Arabia,682,X,,,,False
+2014-09-01,United Arab Emirates,784,X,,,,False
+2014-09-01,China,156,X,,,,False
+2014-09-01,India,699,M,576725.0,netWgt,False,True
+2014-10-01,Bahrain,48,X,,,,False
+2014-10-01,Kuwait,414,X,,,,False
+2014-10-01,Oman,512,X,,,,False
+2014-10-01,Qatar,634,X,,,,False
+2014-10-01,Saudi Arabia,682,X,,,,False
+2014-10-01,United Arab Emirates,784,X,,,,False
+2014-10-01,China,156,X,,,,False
+2014-10-01,India,699,M,549048.528,netWgt,False,True
+2014-11-01,Bahrain,48,X,,,,False
+2014-11-01,Kuwait,414,X,,,,False
+2014-11-01,Oman,512,X,,,,False
+2014-11-01,Qatar,634,X,,,,False
+2014-11-01,Saudi Arabia,682,X,,,,False
+2014-11-01,United Arab Emirates,784,X,,,,False
+2014-11-01,China,156,X,,,,False
+2014-11-01,India,699,M,1277922.0,netWgt,False,True
+2014-12-01,Bahrain,48,X,,,,False
+2014-12-01,Kuwait,414,X,,,,False
+2014-12-01,Oman,512,X,,,,False
+2014-12-01,Qatar,634,X,,,,False
+2014-12-01,Saudi Arabia,682,X,,,,False
+2014-12-01,United Arab Emirates,784,X,,,,False
+2014-12-01,China,156,X,,,,False
+2014-12-01,India,699,M,1839019.323,netWgt,False,True
+2015-01-01,Bahrain,48,X,83999.3,netWgt,False,True
+2015-01-01,Kuwait,414,X,75000.0,netWgt,False,True
+2015-01-01,Oman,512,X,181681.2,netWgt,False,True
+2015-01-01,Qatar,634,X,,,,False
+2015-01-01,Saudi Arabia,682,X,366978.703,netWgt,False,True
+2015-01-01,United Arab Emirates,784,X,,,,False
+2015-01-01,China,156,X,,,,False
+2015-01-01,India,699,M,781378.0,netWgt,False,True
+2015-02-01,Bahrain,48,X,35000.0,netWgt,False,True
+2015-02-01,Kuwait,414,X,70000.0,netWgt,False,True
+2015-02-01,Oman,512,X,168322.9,netWgt,False,True
+2015-02-01,Qatar,634,X,,,,False
+2015-02-01,Saudi Arabia,682,X,86654.5,netWgt,False,True
+2015-02-01,United Arab Emirates,784,X,,,,False
+2015-02-01,China,156,X,,,,False
+2015-02-01,India,699,M,832481.214,netWgt,False,True
+2015-03-01,Bahrain,48,X,66000.0,netWgt,False,True
+2015-03-01,Kuwait,414,X,81800.0,netWgt,False,True
+2015-03-01,Oman,512,X,236025.9,netWgt,False,True
+2015-03-01,Qatar,634,X,,,,False
+2015-03-01,Saudi Arabia,682,X,311955.965,netWgt,False,True
+2015-03-01,United Arab Emirates,784,X,,,,False
+2015-03-01,China,156,X,,,,False
+2015-03-01,India,699,M,729148.281,netWgt,False,True
+2015-04-01,Bahrain,48,X,45000.0,netWgt,False,True
+2015-04-01,Kuwait,414,X,60500.0,netWgt,False,True
+2015-04-01,Oman,512,X,332653.0,netWgt,False,True
+2015-04-01,Qatar,634,X,,,,False
+2015-04-01,Saudi Arabia,682,X,349647.5,netWgt,False,True
+2015-04-01,United Arab Emirates,784,X,,,,False
+2015-04-01,China,156,X,,,,False
+2015-04-01,India,699,M,823067.541,netWgt,False,True
+2015-05-01,Bahrain,48,X,44000.0,netWgt,False,True
+2015-05-01,Kuwait,414,X,90500.0,netWgt,False,True
+2015-05-01,Oman,512,X,63354.9,netWgt,False,True
+2015-05-01,Qatar,634,X,,,,False
+2015-05-01,Saudi Arabia,682,X,218380.0,netWgt,False,True
+2015-05-01,United Arab Emirates,784,X,,,,False
+2015-05-01,China,156,X,,,,False
+2015-05-01,India,699,M,514274.8,netWgt,False,True
+2015-06-01,Bahrain,48,X,40000.0,netWgt,False,True
+2015-06-01,Kuwait,414,X,47070.84,netWgt,False,True
+2015-06-01,Oman,512,X,24955.0,netWgt,False,True
+2015-06-01,Qatar,634,X,,,,False
+2015-06-01,Saudi Arabia,682,X,354083.0,netWgt,False,True
+2015-06-01,United Arab Emirates,784,X,,,,False
+2015-06-01,China,156,X,,,,False
+2015-06-01,India,699,M,342421.666,netWgt,False,True
+2015-07-01,Bahrain,48,X,80000.0,netWgt,False,True
+2015-07-01,Kuwait,414,X,80000.0,netWgt,False,True
+2015-07-01,Oman,512,X,435931.2,netWgt,False,True
+2015-07-01,Qatar,634,X,,,,False
+2015-07-01,Saudi Arabia,682,X,322425.0,netWgt,False,True
+2015-07-01,United Arab Emirates,784,X,,,,False
+2015-07-01,China,156,X,,,,False
+2015-07-01,India,699,M,979431.205,netWgt,False,True
+2015-08-01,Bahrain,48,X,22000.0,netWgt,False,True
+2015-08-01,Kuwait,414,X,75360.0,netWgt,False,True
+2015-08-01,Oman,512,X,204346.3,netWgt,False,True
+2015-08-01,Qatar,634,X,,,,False
+2015-08-01,Saudi Arabia,682,X,308365.8,netWgt,False,True
+2015-08-01,United Arab Emirates,784,X,,,,False
+2015-08-01,China,156,X,,,,False
+2015-08-01,India,699,M,925548.823,netWgt,False,True
+2015-09-01,Bahrain,48,X,38498.2,netWgt,False,True
+2015-09-01,Kuwait,414,X,49240.0,netWgt,False,True
+2015-09-01,Oman,512,X,307930.3,netWgt,False,True
+2015-09-01,Qatar,634,X,,,,False
+2015-09-01,Saudi Arabia,682,X,287110.6,netWgt,False,True
+2015-09-01,United Arab Emirates,784,X,,,,False
+2015-09-01,China,156,X,,,,False
+2015-09-01,India,699,M,924370.706,netWgt,False,True
+2015-10-01,Bahrain,48,X,80000.0,netWgt,False,True
+2015-10-01,Kuwait,414,X,100000.0,netWgt,False,True
+2015-10-01,Oman,512,X,231663.5,netWgt,False,True
+2015-10-01,Qatar,634,X,,,,False
+2015-10-01,Saudi Arabia,682,X,290091.5,netWgt,False,True
+2015-10-01,United Arab Emirates,784,X,,,,False
+2015-10-01,China,156,X,,,,False
+2015-10-01,India,699,M,1199452.061,netWgt,False,True
+2015-11-01,Bahrain,48,X,73496.7,netWgt,False,True
+2015-11-01,Kuwait,414,X,80000.0,netWgt,False,True
+2015-11-01,Oman,512,X,149162.495123,qty_kg,True,True
+2015-11-01,Qatar,634,X,,,,False
+2015-11-01,Saudi Arabia,682,X,458491.0,netWgt,False,True
+2015-11-01,United Arab Emirates,784,X,,,,False
+2015-11-01,China,156,X,,,,False
+2015-11-01,India,699,M,619740.55,netWgt,False,True
+2015-12-01,Bahrain,48,X,71497.9,netWgt,False,True
+2015-12-01,Kuwait,414,X,115480.0,netWgt,False,True
+2015-12-01,Oman,512,X,292820.02,netWgt,False,True
+2015-12-01,Qatar,634,X,,,,False
+2015-12-01,Saudi Arabia,682,X,326011.3,netWgt,False,True
+2015-12-01,United Arab Emirates,784,X,,,,False
+2015-12-01,China,156,X,,,,False
+2015-12-01,India,699,M,1243834.918,netWgt,False,True
+2016-01-01,Bahrain,48,X,80000.0,netWgt,False,True
+2016-01-01,Kuwait,414,X,80000.0,netWgt,False,True
+2016-01-01,Oman,512,X,230536.0,netWgt,False,True
+2016-01-01,Qatar,634,X,,,,False
+2016-01-01,Saudi Arabia,682,X,238459.0,netWgt,False,True
+2016-01-01,United Arab Emirates,784,X,,,,False
+2016-01-01,China,156,X,1447826.793138,netWgt,True,True
+2016-01-01,India,699,M,1476808.753,netWgt,False,True
+2016-02-01,Bahrain,48,X,27500.0,netWgt,False,True
+2016-02-01,Kuwait,414,X,120000.0,netWgt,False,True
+2016-02-01,Oman,512,X,217947.0,netWgt,False,True
+2016-02-01,Qatar,634,X,,,,False
+2016-02-01,Saudi Arabia,682,X,390818.0,netWgt,False,True
+2016-02-01,United Arab Emirates,784,X,,,,False
+2016-02-01,China,156,X,615203.976379,netWgt,True,True
+2016-02-01,India,699,M,151552.01,netWgt,False,True
+2016-03-01,Bahrain,48,X,67999.5,netWgt,False,True
+2016-03-01,Kuwait,414,X,78500.0,netWgt,False,True
+2016-03-01,Oman,512,X,146074.7,netWgt,False,True
+2016-03-01,Qatar,634,X,,,,False
+2016-03-01,Saudi Arabia,682,X,363994.0,netWgt,False,True
+2016-03-01,United Arab Emirates,784,X,,,,False
+2016-03-01,China,156,X,851648.612183,netWgt,True,True
+2016-03-01,India,699,M,245261.279,netWgt,False,True
+2016-04-01,Bahrain,48,X,52071.6,netWgt,False,True
+2016-04-01,Kuwait,414,X,40000.0,netWgt,False,True
+2016-04-01,Oman,512,X,127350.0,netWgt,False,True
+2016-04-01,Qatar,634,X,,,,False
+2016-04-01,Saudi Arabia,682,X,305396.0,netWgt,False,True
+2016-04-01,United Arab Emirates,784,X,,,,False
+2016-04-01,China,156,X,660396.429685,netWgt,True,True
+2016-04-01,India,699,M,205533.198,netWgt,False,True
+2016-05-01,Bahrain,48,X,57000.0,netWgt,False,True
+2016-05-01,Kuwait,414,X,79000.0,netWgt,False,True
+2016-05-01,Oman,512,X,318796.0,netWgt,False,True
+2016-05-01,Qatar,634,X,,,,False
+2016-05-01,Saudi Arabia,682,X,324406.0,netWgt,False,True
+2016-05-01,United Arab Emirates,784,X,,,,False
+2016-05-01,China,156,X,625892.740594,netWgt,True,True
+2016-05-01,India,699,M,576438.236,netWgt,False,True
+2016-06-01,Bahrain,48,X,83997.1,netWgt,False,True
+2016-06-01,Kuwait,414,X,146000.0,netWgt,False,True
+2016-06-01,Oman,512,X,285515.0,netWgt,False,True
+2016-06-01,Qatar,634,X,,,,False
+2016-06-01,Saudi Arabia,682,X,333110.0,netWgt,False,True
+2016-06-01,United Arab Emirates,784,X,,,,False
+2016-06-01,China,156,X,630642.061719,netWgt,True,True
+2016-06-01,India,699,M,880694.152,netWgt,False,True
+2016-07-01,Bahrain,48,X,64000.0,netWgt,False,True
+2016-07-01,Kuwait,414,X,68000.0,netWgt,False,True
+2016-07-01,Oman,512,X,298193.0,netWgt,False,True
+2016-07-01,Qatar,634,X,,,,False
+2016-07-01,Saudi Arabia,682,X,342336.0,netWgt,False,True
+2016-07-01,United Arab Emirates,784,X,,,,False
+2016-07-01,China,156,X,642868.864507,netWgt,True,True
+2016-07-01,India,699,M,1039264.364,netWgt,False,True
+2016-08-01,Bahrain,48,X,74000.0,netWgt,False,True
+2016-08-01,Kuwait,414,X,86000.0,netWgt,False,True
+2016-08-01,Oman,512,X,326002.0,netWgt,False,True
+2016-08-01,Qatar,634,X,,,,False
+2016-08-01,Saudi Arabia,682,X,338045.0,netWgt,False,True
+2016-08-01,United Arab Emirates,784,X,,,,False
+2016-08-01,China,156,X,843665.564777,netWgt,True,True
+2016-08-01,India,699,M,653446.15,netWgt,False,True
+2016-09-01,Bahrain,48,X,116999.8,netWgt,False,True
+2016-09-01,Kuwait,414,X,70000.0,netWgt,False,True
+2016-09-01,Oman,512,X,207016.0,netWgt,False,True
+2016-09-01,Qatar,634,X,,,,False
+2016-09-01,Saudi Arabia,682,X,357408.0,netWgt,False,True
+2016-09-01,United Arab Emirates,784,X,,,,False
+2016-09-01,China,156,X,563898.140051,netWgt,True,True
+2016-09-01,India,699,M,306395.472,netWgt,False,True
+2016-10-01,Bahrain,48,X,35000.0,netWgt,False,True
+2016-10-01,Kuwait,414,X,77000.0,netWgt,False,True
+2016-10-01,Oman,512,X,280061.0,netWgt,False,True
+2016-10-01,Qatar,634,X,,,,False
+2016-10-01,Saudi Arabia,682,X,480380.0,netWgt,False,True
+2016-10-01,United Arab Emirates,784,X,,,,False
+2016-10-01,China,156,X,277171.930026,netWgt,True,True
+2016-10-01,India,699,M,533794.216,netWgt,False,True
+2016-11-01,Bahrain,48,X,35000.0,netWgt,False,True
+2016-11-01,Kuwait,414,X,110000.0,netWgt,False,True
+2016-11-01,Oman,512,X,267988.0,netWgt,False,True
+2016-11-01,Qatar,634,X,,,,False
+2016-11-01,Saudi Arabia,682,X,288811.0,netWgt,False,True
+2016-11-01,United Arab Emirates,784,X,,,,False
+2016-11-01,China,156,X,281417.07359600003,netWgt,True,True
+2016-11-01,India,699,M,660230.009,netWgt,False,True
+2016-12-01,Bahrain,48,X,84999.7,netWgt,False,True
+2016-12-01,Kuwait,414,X,75000.0,netWgt,False,True
+2016-12-01,Oman,512,X,87881.0,netWgt,False,True
+2016-12-01,Qatar,634,X,,,,False
+2016-12-01,Saudi Arabia,682,X,373960.0,netWgt,False,True
+2016-12-01,United Arab Emirates,784,X,,,,False
+2016-12-01,China,156,X,642507.025195,netWgt,True,True
+2016-12-01,India,699,M,262269.119,netWgt,False,True
+2017-01-01,Bahrain,48,X,103399.1,netWgt,False,True
+2017-01-01,Kuwait,414,X,70000.0,netWgt,False,True
+2017-01-01,Oman,512,X,,,,False
+2017-01-01,Qatar,634,X,,,,False
+2017-01-01,Saudi Arabia,682,X,357129.0,netWgt,False,True
+2017-01-01,United Arab Emirates,784,X,248.49424,netWgt,False,True
+2017-01-01,China,156,X,209543.387835,netWgt,True,True
+2017-01-01,India,699,M,177235.553,netWgt,False,True
+2017-02-01,Bahrain,48,X,23099.5,netWgt,False,True
+2017-02-01,Kuwait,414,X,115000.0,netWgt,False,True
+2017-02-01,Oman,512,X,,,,False
+2017-02-01,Qatar,634,X,,,,False
+2017-02-01,Saudi Arabia,682,X,365167.0,netWgt,False,True
+2017-02-01,United Arab Emirates,784,X,558.4591700000001,netWgt,False,True
+2017-02-01,China,156,X,526409.574932,netWgt,True,True
+2017-02-01,India,699,M,184986.8,netWgt,False,True
+2017-03-01,Bahrain,48,X,99500.8,netWgt,False,True
+2017-03-01,Kuwait,414,X,87000.0,netWgt,False,True
+2017-03-01,Oman,512,X,,,,False
+2017-03-01,Qatar,634,X,,,,False
+2017-03-01,Saudi Arabia,682,X,253790.0,netWgt,False,True
+2017-03-01,United Arab Emirates,784,X,81.68345,netWgt,False,True
+2017-03-01,China,156,X,425085.246695,netWgt,True,True
+2017-03-01,India,699,M,221582.558507,netWgt,True,True
+2017-04-01,Bahrain,48,X,66194.9,netWgt,False,True
+2017-04-01,Kuwait,414,X,40000.0,netWgt,False,True
+2017-04-01,Oman,512,X,,,,False
+2017-04-01,Qatar,634,X,,,,False
+2017-04-01,Saudi Arabia,682,X,454863.0,netWgt,False,True
+2017-04-01,United Arab Emirates,784,X,65.53038,netWgt,False,True
+2017-04-01,China,156,X,359818.030771,netWgt,True,True
+2017-04-01,India,699,M,450470.3,netWgt,False,True
+2017-05-01,Bahrain,48,X,66177.2,netWgt,False,True
+2017-05-01,Kuwait,414,X,57000.0,netWgt,False,True
+2017-05-01,Oman,512,X,,,,False
+2017-05-01,Qatar,634,X,,,,False
+2017-05-01,Saudi Arabia,682,X,327798.0,netWgt,False,True
+2017-05-01,United Arab Emirates,784,X,312.00036,netWgt,False,True
+2017-05-01,China,156,X,443940.28811900003,netWgt,True,True
+2017-05-01,India,699,M,915788.3,netWgt,False,True
+2017-06-01,Bahrain,48,X,74662.3,netWgt,False,True
+2017-06-01,Kuwait,414,X,122000.0,netWgt,False,True
+2017-06-01,Oman,512,X,,,,False
+2017-06-01,Qatar,634,X,,,,False
+2017-06-01,Saudi Arabia,682,X,324762.0,netWgt,False,True
+2017-06-01,United Arab Emirates,784,X,839.6348399999999,netWgt,False,True
+2017-06-01,China,156,X,519278.979023,netWgt,True,True
+2017-06-01,India,699,M,390427.0,netWgt,False,True
+2017-07-01,Bahrain,48,X,72998.8,netWgt,False,True
+2017-07-01,Kuwait,414,X,63000.0,netWgt,False,True
+2017-07-01,Oman,512,X,,,,False
+2017-07-01,Qatar,634,X,,,,False
+2017-07-01,Saudi Arabia,682,X,311809.0,netWgt,False,True
+2017-07-01,United Arab Emirates,784,X,106.78788,netWgt,False,True
+2017-07-01,China,156,X,305563.471166,netWgt,True,True
+2017-07-01,India,699,M,626018.0,netWgt,False,True
+2017-08-01,Bahrain,48,X,43999.5,netWgt,False,True
+2017-08-01,Kuwait,414,X,80000.0,netWgt,False,True
+2017-08-01,Oman,512,X,,,,False
+2017-08-01,Qatar,634,X,,,,False
+2017-08-01,Saudi Arabia,682,X,389244.792219,qty_kg,True,True
+2017-08-01,United Arab Emirates,784,X,54.392720000000004,netWgt,False,True
+2017-08-01,China,156,X,204312.631153,netWgt,True,True
+2017-08-01,India,699,M,385738.62,netWgt,False,True
+2017-09-01,Bahrain,48,X,,,,False
+2017-09-01,Kuwait,414,X,115000.0,netWgt,False,True
+2017-09-01,Oman,512,X,,,,False
+2017-09-01,Qatar,634,X,,,,False
+2017-09-01,Saudi Arabia,682,X,309007.0,netWgt,False,True
+2017-09-01,United Arab Emirates,784,X,161.62569,netWgt,False,True
+2017-09-01,China,156,X,168898.06336,netWgt,True,True
+2017-09-01,India,699,M,660667.0,netWgt,False,True
+2017-10-01,Bahrain,48,X,21206.3,netWgt,False,True
+2017-10-01,Kuwait,414,X,70000.0,netWgt,False,True
+2017-10-01,Oman,512,X,,,,False
+2017-10-01,Qatar,634,X,,,,False
+2017-10-01,Saudi Arabia,682,X,,,,False
+2017-10-01,United Arab Emirates,784,X,145.4696,netWgt,False,True
+2017-10-01,China,156,X,142166.437592,netWgt,True,True
+2017-10-01,India,699,M,525664.041,netWgt,False,True
+2017-11-01,Bahrain,48,X,31914.1,netWgt,False,True
+2017-11-01,Kuwait,414,X,40000.0,netWgt,False,True
+2017-11-01,Oman,512,X,,,,False
+2017-11-01,Qatar,634,X,,,,False
+2017-11-01,Saudi Arabia,682,X,,,,False
+2017-11-01,United Arab Emirates,784,X,157.90558,netWgt,False,True
+2017-11-01,China,156,X,362904.978874,netWgt,True,True
+2017-11-01,India,699,M,692927.4982810001,netWgt,True,True
+2017-12-01,Bahrain,48,X,43999.4,netWgt,False,True
+2017-12-01,Kuwait,414,X,150000.0,netWgt,False,True
+2017-12-01,Oman,512,X,,,,False
+2017-12-01,Qatar,634,X,,,,False
+2017-12-01,Saudi Arabia,682,X,,,,False
+2017-12-01,United Arab Emirates,784,X,151.12904,netWgt,False,True
+2017-12-01,China,156,X,554409.319671,netWgt,True,True
+2017-12-01,India,699,M,712608.0,netWgt,False,True
+2018-01-01,Bahrain,48,X,73711.7,netWgt,False,True
+2018-01-01,Kuwait,414,X,,,,False
+2018-01-01,Oman,512,X,472958.907,netWgt,False,True
+2018-01-01,Qatar,634,X,,,,False
+2018-01-01,Saudi Arabia,682,X,305437.26357099996,netWgt,True,True
+2018-01-01,United Arab Emirates,784,X,135.72006,netWgt,False,True
+2018-01-01,China,156,X,142791.175,netWgt,False,True
+2018-01-01,India,699,M,662559.96,netWgt,False,True
+2018-02-01,Bahrain,48,X,90961.9,netWgt,False,True
+2018-02-01,Kuwait,414,X,,,,False
+2018-02-01,Oman,512,X,207778.0,netWgt,False,True
+2018-02-01,Qatar,634,X,,,,False
+2018-02-01,Saudi Arabia,682,X,230843.539838,netWgt,True,True
+2018-02-01,United Arab Emirates,784,X,949.98609,netWgt,False,True
+2018-02-01,China,156,X,,qty_kg,False,True
+2018-02-01,India,699,M,85019.250976,netWgt,True,True
+2018-03-01,Bahrain,48,X,65151.2,netWgt,False,True
+2018-03-01,Kuwait,414,X,,,,False
+2018-03-01,Oman,512,X,376013.0,netWgt,False,True
+2018-03-01,Qatar,634,X,,,,False
+2018-03-01,Saudi Arabia,682,X,392091.15035799996,netWgt,True,True
+2018-03-01,United Arab Emirates,784,X,663.1874300000001,netWgt,False,True
+2018-03-01,China,156,X,86645.451,netWgt,False,True
+2018-03-01,India,699,M,347096.57550599996,netWgt,True,True
+2018-04-01,Bahrain,48,X,27499.7,netWgt,False,True
+2018-04-01,Kuwait,414,X,,,,False
+2018-04-01,Oman,512,X,283958.0,netWgt,False,True
+2018-04-01,Qatar,634,X,,,,False
+2018-04-01,Saudi Arabia,682,X,336843.300469,netWgt,True,True
+2018-04-01,United Arab Emirates,784,X,633.07223,netWgt,False,True
+2018-04-01,China,156,X,117136.313,netWgt,False,True
+2018-04-01,India,699,M,678318.0,netWgt,False,True
+2018-05-01,Bahrain,48,X,43999.1,netWgt,False,True
+2018-05-01,Kuwait,414,X,,,,False
+2018-05-01,Oman,512,X,302871.0,netWgt,False,True
+2018-05-01,Qatar,634,X,,,,False
+2018-05-01,Saudi Arabia,682,X,305590.850675,netWgt,True,True
+2018-05-01,United Arab Emirates,784,X,276.25675,netWgt,False,True
+2018-05-01,China,156,X,162462.095,netWgt,False,True
+2018-05-01,India,699,M,691533.462,netWgt,False,True
+2018-06-01,Bahrain,48,X,54251.7,netWgt,False,True
+2018-06-01,Kuwait,414,X,,,,False
+2018-06-01,Oman,512,X,179243.0,netWgt,False,True
+2018-06-01,Qatar,634,X,,,,False
+2018-06-01,Saudi Arabia,682,X,381126.07451099996,netWgt,True,True
+2018-06-01,United Arab Emirates,784,X,111.28186,netWgt,False,True
+2018-06-01,China,156,X,143169.974,netWgt,False,True
+2018-06-01,India,699,M,908024.538,netWgt,False,True
+2018-07-01,Bahrain,48,X,126497.4,netWgt,False,True
+2018-07-01,Kuwait,414,X,,,,False
+2018-07-01,Oman,512,X,265177.0,netWgt,False,True
+2018-07-01,Qatar,634,X,,,,False
+2018-07-01,Saudi Arabia,682,X,386485.486143,netWgt,True,True
+2018-07-01,United Arab Emirates,784,X,1317.51828,netWgt,False,True
+2018-07-01,China,156,X,104366.959,netWgt,False,True
+2018-07-01,India,699,M,212536.415,netWgt,False,True
+2018-08-01,Bahrain,48,X,27498.8,netWgt,False,True
+2018-08-01,Kuwait,414,X,,,,False
+2018-08-01,Oman,512,X,224381.0,netWgt,False,True
+2018-08-01,Qatar,634,X,,,,False
+2018-08-01,Saudi Arabia,682,X,365899.504431,netWgt,True,True
+2018-08-01,United Arab Emirates,784,X,1160.10014,netWgt,False,True
+2018-08-01,China,156,X,124885.867,netWgt,False,True
+2018-08-01,India,699,M,158306.762,netWgt,False,True
+2018-09-01,Bahrain,48,X,83998.1,netWgt,False,True
+2018-09-01,Kuwait,414,X,,,,False
+2018-09-01,Oman,512,X,289849.0,netWgt,False,True
+2018-09-01,Qatar,634,X,,,,False
+2018-09-01,Saudi Arabia,682,X,360463.45002499997,netWgt,True,True
+2018-09-01,United Arab Emirates,784,X,715.60113,netWgt,False,True
+2018-09-01,China,156,X,190750.387,netWgt,False,True
+2018-09-01,India,699,M,89271.16767,netWgt,True,True
+2018-10-01,Bahrain,48,X,42429.4,netWgt,False,True
+2018-10-01,Kuwait,414,X,,,,False
+2018-10-01,Oman,512,X,216664.0,netWgt,False,True
+2018-10-01,Qatar,634,X,,,,False
+2018-10-01,Saudi Arabia,682,X,494319.917645,netWgt,True,True
+2018-10-01,United Arab Emirates,784,X,1195.40231,netWgt,False,True
+2018-10-01,China,156,X,234107.105,netWgt,False,True
+2018-10-01,India,699,M,39161.098,netWgt,False,True
+2018-11-01,Bahrain,48,X,43994.8,netWgt,False,True
+2018-11-01,Kuwait,414,X,,,,False
+2018-11-01,Oman,512,X,354906.0,netWgt,False,True
+2018-11-01,Qatar,634,X,,,,False
+2018-11-01,Saudi Arabia,682,X,306834.63865499996,netWgt,True,True
+2018-11-01,United Arab Emirates,784,X,2306.79802,netWgt,False,True
+2018-11-01,China,156,X,,qty_kg,False,True
+2018-11-01,India,699,M,404912.535,netWgt,False,True
+2018-12-01,Bahrain,48,X,71727.8,netWgt,False,True
+2018-12-01,Kuwait,414,X,,,,False
+2018-12-01,Oman,512,X,260923.0,netWgt,False,True
+2018-12-01,Qatar,634,X,,,,False
+2018-12-01,Saudi Arabia,682,X,630858.095839,netWgt,True,True
+2018-12-01,United Arab Emirates,784,X,786.73405,netWgt,False,True
+2018-12-01,China,156,X,640920.121,netWgt,False,True
+2018-12-01,India,699,M,1188949.4399040001,netWgt,True,True
+2019-01-01,Bahrain,48,X,,,,False
+2019-01-01,Kuwait,414,X,,,,False
+2019-01-01,Oman,512,X,,,,False
+2019-01-01,Qatar,634,X,,,,False
+2019-01-01,Saudi Arabia,682,X,421800.925819,netWgt,True,True
+2019-01-01,United Arab Emirates,784,X,198.88395,netWgt,False,True
+2019-01-01,China,156,X,589478.356,netWgt,False,True
+2019-01-01,India,699,M,1420965.225,netWgt,False,True
+2019-02-01,Bahrain,48,X,,,,False
+2019-02-01,Kuwait,414,X,,,,False
+2019-02-01,Oman,512,X,,,,False
+2019-02-01,Qatar,634,X,,,,False
+2019-02-01,Saudi Arabia,682,X,289586.854306,netWgt,True,True
+2019-02-01,United Arab Emirates,784,X,238.8441,netWgt,False,True
+2019-02-01,China,156,X,393879.572,netWgt,False,True
+2019-02-01,India,699,M,358671.525,netWgt,False,True
+2019-03-01,Bahrain,48,X,,,,False
+2019-03-01,Kuwait,414,X,,,,False
+2019-03-01,Oman,512,X,,,,False
+2019-03-01,Qatar,634,X,,,,False
+2019-03-01,Saudi Arabia,682,X,289573.395937,netWgt,True,True
+2019-03-01,United Arab Emirates,784,X,188.253,netWgt,False,True
+2019-03-01,China,156,X,325227.588,netWgt,False,True
+2019-03-01,India,699,M,482867.635397,netWgt,True,True
+2019-04-01,Bahrain,48,X,,,,False
+2019-04-01,Kuwait,414,X,,,,False
+2019-04-01,Oman,512,X,,,,False
+2019-04-01,Qatar,634,X,,,,False
+2019-04-01,Saudi Arabia,682,X,256125.294577,netWgt,True,True
+2019-04-01,United Arab Emirates,784,X,185.73242000000002,netWgt,False,True
+2019-04-01,China,156,X,97832.184,netWgt,False,True
+2019-04-01,India,699,M,228938.988,netWgt,False,True
+2019-05-01,Bahrain,48,X,,,,False
+2019-05-01,Kuwait,414,X,,,,False
+2019-05-01,Oman,512,X,,,,False
+2019-05-01,Qatar,634,X,,,,False
+2019-05-01,Saudi Arabia,682,X,348660.019071,netWgt,True,True
+2019-05-01,United Arab Emirates,784,X,756.49242,netWgt,False,True
+2019-05-01,China,156,X,215488.107,netWgt,False,True
+2019-05-01,India,699,M,431616.2,netWgt,False,True
+2019-06-01,Bahrain,48,X,,,,False
+2019-06-01,Kuwait,414,X,,,,False
+2019-06-01,Oman,512,X,,,,False
+2019-06-01,Qatar,634,X,,,,False
+2019-06-01,Saudi Arabia,682,X,350351.968699,netWgt,True,True
+2019-06-01,United Arab Emirates,784,X,225.32582,netWgt,False,True
+2019-06-01,China,156,X,144655.739,netWgt,False,True
+2019-06-01,India,699,M,694354.5176619999,netWgt,True,True
+2019-07-01,Bahrain,48,X,,,,False
+2019-07-01,Kuwait,414,X,,,,False
+2019-07-01,Oman,512,X,,,,False
+2019-07-01,Qatar,634,X,,,,False
+2019-07-01,Saudi Arabia,682,X,367453.912473,netWgt,True,True
+2019-07-01,United Arab Emirates,784,X,1569.9579199999998,netWgt,False,True
+2019-07-01,China,156,X,268962.799,netWgt,False,True
+2019-07-01,India,699,M,384318.995,netWgt,False,True
+2019-08-01,Bahrain,48,X,,,,False
+2019-08-01,Kuwait,414,X,,,,False
+2019-08-01,Oman,512,X,,,,False
+2019-08-01,Qatar,634,X,,,,False
+2019-08-01,Saudi Arabia,682,X,346466.316787,netWgt,True,True
+2019-08-01,United Arab Emirates,784,X,120.5885,netWgt,False,True
+2019-08-01,China,156,X,657762.227,netWgt,False,True
+2019-08-01,India,699,M,865641.821,netWgt,False,True
+2019-09-01,Bahrain,48,X,,,,False
+2019-09-01,Kuwait,414,X,,,,False
+2019-09-01,Oman,512,X,,,,False
+2019-09-01,Qatar,634,X,,,,False
+2019-09-01,Saudi Arabia,682,X,255754.095193,netWgt,True,True
+2019-09-01,United Arab Emirates,784,X,153.92452,netWgt,False,True
+2019-09-01,China,156,X,,qty_kg,False,True
+2019-09-01,India,699,M,2137414.345456,netWgt,True,True
+2019-10-01,Bahrain,48,X,,,,False
+2019-10-01,Kuwait,414,X,,,,False
+2019-10-01,Oman,512,X,,,,False
+2019-10-01,Qatar,634,X,,,,False
+2019-10-01,Saudi Arabia,682,X,309678.82174800005,netWgt,True,True
+2019-10-01,United Arab Emirates,784,X,77.17031,netWgt,False,True
+2019-10-01,China,156,X,651849.798,netWgt,False,True
+2019-10-01,India,699,M,1332994.186,netWgt,False,True
+2019-11-01,Bahrain,48,X,,,,False
+2019-11-01,Kuwait,414,X,,,,False
+2019-11-01,Oman,512,X,,,,False
+2019-11-01,Qatar,634,X,,,,False
+2019-11-01,Saudi Arabia,682,X,359287.25860500004,netWgt,True,True
+2019-11-01,United Arab Emirates,784,X,0.45538,netWgt,False,True
+2019-11-01,China,156,X,457021.406,netWgt,False,True
+2019-11-01,India,699,M,1351076.427,netWgt,False,True
+2019-12-01,Bahrain,48,X,,,,False
+2019-12-01,Kuwait,414,X,,,,False
+2019-12-01,Oman,512,X,,,,False
+2019-12-01,Qatar,634,X,,,,False
+2019-12-01,Saudi Arabia,682,X,270371.406336,netWgt,True,True
+2019-12-01,United Arab Emirates,784,X,113.90258,netWgt,False,True
+2019-12-01,China,156,X,596642.059,netWgt,False,True
+2019-12-01,India,699,M,1507531.5,netWgt,False,True
+2020-01-01,Bahrain,48,X,,,,False
+2020-01-01,Kuwait,414,X,,,,False
+2020-01-01,Oman,512,X,,,,False
+2020-01-01,Qatar,634,X,,,,False
+2020-01-01,Saudi Arabia,682,X,426267.97,netWgt,False,True
+2020-01-01,United Arab Emirates,784,X,,,,False
+2020-01-01,China,156,X,366065.225,netWgt,False,True
+2020-01-01,India,699,M,1219925.04,netWgt,False,True
+2020-02-01,Bahrain,48,X,,,,False
+2020-02-01,Kuwait,414,X,,,,False
+2020-02-01,Oman,512,X,,,,False
+2020-02-01,Qatar,634,X,,,,False
+2020-02-01,Saudi Arabia,682,X,335116.52,netWgt,False,True
+2020-02-01,United Arab Emirates,784,X,,,,False
+2020-02-01,China,156,X,148849.203,netWgt,False,True
+2020-02-01,India,699,M,706699.54,netWgt,False,True
+2020-03-01,Bahrain,48,X,,,,False
+2020-03-01,Kuwait,414,X,,,,False
+2020-03-01,Oman,512,X,,,,False
+2020-03-01,Qatar,634,X,,,,False
+2020-03-01,Saudi Arabia,682,X,286279.35,netWgt,False,True
+2020-03-01,United Arab Emirates,784,X,,,,False
+2020-03-01,China,156,X,271349.905,netWgt,False,True
+2020-03-01,India,699,M,,qty_kg,True,True
+2020-04-01,Bahrain,48,X,,,,False
+2020-04-01,Kuwait,414,X,,,,False
+2020-04-01,Oman,512,X,,,,False
+2020-04-01,Qatar,634,X,,,,False
+2020-04-01,Saudi Arabia,682,X,359100.84,netWgt,False,True
+2020-04-01,United Arab Emirates,784,X,,,,False
+2020-04-01,China,156,X,111683.992,netWgt,False,True
+2020-04-01,India,699,M,295136.0,netWgt,False,True
+2020-05-01,Bahrain,48,X,,,,False
+2020-05-01,Kuwait,414,X,,,,False
+2020-05-01,Oman,512,X,,,,False
+2020-05-01,Qatar,634,X,,,,False
+2020-05-01,Saudi Arabia,682,X,364251.1,netWgt,False,True
+2020-05-01,United Arab Emirates,784,X,,,,False
+2020-05-01,China,156,X,599817.935,netWgt,False,True
+2020-05-01,India,699,M,,qty_kg,True,True
+2020-06-01,Bahrain,48,X,,,,False
+2020-06-01,Kuwait,414,X,,,,False
+2020-06-01,Oman,512,X,,,,False
+2020-06-01,Qatar,634,X,,,,False
+2020-06-01,Saudi Arabia,682,X,628653.7,netWgt,False,True
+2020-06-01,United Arab Emirates,784,X,,,,False
+2020-06-01,China,156,X,222580.905,netWgt,False,True
+2020-06-01,India,699,M,535112.99,netWgt,False,True
+2020-07-01,Bahrain,48,X,,,,False
+2020-07-01,Kuwait,414,X,,,,False
+2020-07-01,Oman,512,X,,,,False
+2020-07-01,Qatar,634,X,,,,False
+2020-07-01,Saudi Arabia,682,X,368767.94,netWgt,False,True
+2020-07-01,United Arab Emirates,784,X,,,,False
+2020-07-01,China,156,X,181186.884,netWgt,False,True
+2020-07-01,India,699,M,,qty_kg,True,True
+2020-08-01,Bahrain,48,X,,,,False
+2020-08-01,Kuwait,414,X,,,,False
+2020-08-01,Oman,512,X,,,,False
+2020-08-01,Qatar,634,X,,,,False
+2020-08-01,Saudi Arabia,682,X,383169.6,netWgt,False,True
+2020-08-01,United Arab Emirates,784,X,,,,False
+2020-08-01,China,156,X,200529.102,netWgt,False,True
+2020-08-01,India,699,M,,qty_kg,True,True
+2020-09-01,Bahrain,48,X,,,,False
+2020-09-01,Kuwait,414,X,,,,False
+2020-09-01,Oman,512,X,,,,False
+2020-09-01,Qatar,634,X,,,,False
+2020-09-01,Saudi Arabia,682,X,368519.8,netWgt,False,True
+2020-09-01,United Arab Emirates,784,X,,,,False
+2020-09-01,China,156,X,827933.948872,netWgt,True,True
+2020-09-01,India,699,M,1364463.061,netWgt,False,True
+2020-10-01,Bahrain,48,X,,,,False
+2020-10-01,Kuwait,414,X,,,,False
+2020-10-01,Oman,512,X,,,,False
+2020-10-01,Qatar,634,X,,,,False
+2020-10-01,Saudi Arabia,682,X,371312.72,netWgt,False,True
+2020-10-01,United Arab Emirates,784,X,,,,False
+2020-10-01,China,156,X,1092047.268,netWgt,False,True
+2020-10-01,India,699,M,2148845.27,netWgt,False,True
+2020-11-01,Bahrain,48,X,,,,False
+2020-11-01,Kuwait,414,X,,,,False
+2020-11-01,Oman,512,X,,,,False
+2020-11-01,Qatar,634,X,,,,False
+2020-11-01,Saudi Arabia,682,X,344964.78,netWgt,False,True
+2020-11-01,United Arab Emirates,784,X,,,,False
+2020-11-01,China,156,X,846030.091,netWgt,False,True
+2020-11-01,India,699,M,,qty_kg,True,True
+2020-12-01,Bahrain,48,X,,,,False
+2020-12-01,Kuwait,414,X,,,,False
+2020-12-01,Oman,512,X,,,,False
+2020-12-01,Qatar,634,X,,,,False
+2020-12-01,Saudi Arabia,682,X,192483.025,netWgt,False,True
+2020-12-01,United Arab Emirates,784,X,,,,False
+2020-12-01,China,156,X,582013.241,netWgt,False,True
+2020-12-01,India,699,M,1096645.12,netWgt,False,True
+2021-01-01,Bahrain,48,X,68366.1,netWgt,False,True
+2021-01-01,Kuwait,414,X,,,,False
+2021-01-01,Oman,512,X,,,,False
+2021-01-01,Qatar,634,X,,,,False
+2021-01-01,Saudi Arabia,682,X,332152.6,netWgt,False,True
+2021-01-01,United Arab Emirates,784,X,,,,False
+2021-01-01,China,156,X,291768.393,netWgt,False,True
+2021-01-01,India,699,M,997206.978,netWgt,False,True
+2021-02-01,Bahrain,48,X,43999.5,netWgt,False,True
+2021-02-01,Kuwait,414,X,,,,False
+2021-02-01,Oman,512,X,,,,False
+2021-02-01,Qatar,634,X,,,,False
+2021-02-01,Saudi Arabia,682,X,230969.89,netWgt,False,True
+2021-02-01,United Arab Emirates,784,X,,,,False
+2021-02-01,China,156,X,142735.919245,netWgt,True,True
+2021-02-01,India,699,M,118439.852067,netWgt,True,True
+2021-03-01,Bahrain,48,X,67527.0,netWgt,False,True
+2021-03-01,Kuwait,414,X,,,,False
+2021-03-01,Oman,512,X,,,,False
+2021-03-01,Qatar,634,X,,,,False
+2021-03-01,Saudi Arabia,682,X,426214.561,netWgt,False,True
+2021-03-01,United Arab Emirates,784,X,,,,False
+2021-03-01,China,156,X,354914.873,netWgt,False,True
+2021-03-01,India,699,M,69459.719,netWgt,False,True
+2021-04-01,Bahrain,48,X,43995.7,netWgt,False,True
+2021-04-01,Kuwait,414,X,,,,False
+2021-04-01,Oman,512,X,,,,False
+2021-04-01,Qatar,634,X,,,,False
+2021-04-01,Saudi Arabia,682,X,207843.0,netWgt,False,True
+2021-04-01,United Arab Emirates,784,X,,,,False
+2021-04-01,China,156,X,537077.396,netWgt,False,True
+2021-04-01,India,699,M,177011.273,netWgt,False,True
+2021-05-01,Bahrain,48,X,90194.7,netWgt,False,True
+2021-05-01,Kuwait,414,X,,,,False
+2021-05-01,Oman,512,X,,,,False
+2021-05-01,Qatar,634,X,,,,False
+2021-05-01,Saudi Arabia,682,X,381293.6,netWgt,False,True
+2021-05-01,United Arab Emirates,784,X,,,,False
+2021-05-01,China,156,X,600288.242,netWgt,False,True
+2021-05-01,India,699,M,674251.418,netWgt,False,True
+2021-06-01,Bahrain,48,X,47248.5,netWgt,False,True
+2021-06-01,Kuwait,414,X,,,,False
+2021-06-01,Oman,512,X,,,,False
+2021-06-01,Qatar,634,X,,,,False
+2021-06-01,Saudi Arabia,682,X,331309.3,netWgt,False,True
+2021-06-01,United Arab Emirates,784,X,,,,False
+2021-06-01,China,156,X,481887.677,netWgt,False,True
+2021-06-01,India,699,M,,qty_kg,True,True
+2021-07-01,Bahrain,48,X,43999.8,netWgt,False,True
+2021-07-01,Kuwait,414,X,,,,False
+2021-07-01,Oman,512,X,,,,False
+2021-07-01,Qatar,634,X,,,,False
+2021-07-01,Saudi Arabia,682,X,383221.3,netWgt,False,True
+2021-07-01,United Arab Emirates,784,X,,,,False
+2021-07-01,China,156,X,242081.778,netWgt,False,True
+2021-07-01,India,699,M,,qty_kg,True,True
+2021-08-01,Bahrain,48,X,75660.9,netWgt,False,True
+2021-08-01,Kuwait,414,X,,,,False
+2021-08-01,Oman,512,X,,,,False
+2021-08-01,Qatar,634,X,,,,False
+2021-08-01,Saudi Arabia,682,X,317099.22,netWgt,False,True
+2021-08-01,United Arab Emirates,784,X,,,,False
+2021-08-01,China,156,X,261138.22,netWgt,False,True
+2021-08-01,India,699,M,,qty_kg,True,True
+2021-09-01,Bahrain,48,X,76942.8,netWgt,False,True
+2021-09-01,Kuwait,414,X,,,,False
+2021-09-01,Oman,512,X,,,,False
+2021-09-01,Qatar,634,X,,,,False
+2021-09-01,Saudi Arabia,682,X,353272.04,netWgt,False,True
+2021-09-01,United Arab Emirates,784,X,,,,False
+2021-09-01,China,156,X,1091328.825,netWgt,False,True
+2021-09-01,India,699,M,1315749.938011,netWgt,True,True
+2021-10-01,Bahrain,48,X,69556.4,netWgt,False,True
+2021-10-01,Kuwait,414,X,,,,False
+2021-10-01,Oman,512,X,,,,False
+2021-10-01,Qatar,634,X,,,,False
+2021-10-01,Saudi Arabia,682,X,384818.48,netWgt,False,True
+2021-10-01,United Arab Emirates,784,X,,,,False
+2021-10-01,China,156,X,739790.277,netWgt,False,True
+2021-10-01,India,699,M,209809.266809,netWgt,True,True
+2021-11-01,Bahrain,48,X,44005.9,netWgt,False,True
+2021-11-01,Kuwait,414,X,,,,False
+2021-11-01,Oman,512,X,,,,False
+2021-11-01,Qatar,634,X,,,,False
+2021-11-01,Saudi Arabia,682,X,266527.059,netWgt,False,True
+2021-11-01,United Arab Emirates,784,X,,,,False
+2021-11-01,China,156,X,499821.726,netWgt,False,True
+2021-11-01,India,699,M,824110.853,netWgt,False,True
+2021-12-01,Bahrain,48,X,79578.4,netWgt,False,True
+2021-12-01,Kuwait,414,X,,,,False
+2021-12-01,Oman,512,X,,,,False
+2021-12-01,Qatar,634,X,,,,False
+2021-12-01,Saudi Arabia,682,X,338011.2,netWgt,False,True
+2021-12-01,United Arab Emirates,784,X,,,,False
+2021-12-01,China,156,X,35419.042,netWgt,False,True
+2021-12-01,India,699,M,1110199.816,netWgt,False,True
+2022-01-01,Bahrain,48,X,4260.96,netWgt,False,True
+2022-01-01,Kuwait,414,X,,,,False
+2022-01-01,Oman,512,X,224042.044544,netWgt,True,True
+2022-01-01,Qatar,634,X,,,,False
+2022-01-01,Saudi Arabia,682,X,332377.6,netWgt,False,True
+2022-01-01,United Arab Emirates,784,X,,,,False
+2022-01-01,China,156,X,85085.209,netWgt,False,True
+2022-01-01,India,699,M,965630.861,netWgt,False,True
+2022-02-01,Bahrain,48,X,104146.9,netWgt,False,True
+2022-02-01,Kuwait,414,X,,,,False
+2022-02-01,Oman,512,X,174151.255298,netWgt,True,True
+2022-02-01,Qatar,634,X,,,,False
+2022-02-01,Saudi Arabia,682,X,369625.2,netWgt,False,True
+2022-02-01,United Arab Emirates,784,X,,,,False
+2022-02-01,China,156,X,151999.377,netWgt,False,True
+2022-02-01,India,699,M,1132362.925,netWgt,False,True
+2022-03-01,Bahrain,48,X,38500.3,netWgt,False,True
+2022-03-01,Kuwait,414,X,,,,False
+2022-03-01,Oman,512,X,220964.030611,netWgt,True,True
+2022-03-01,Qatar,634,X,,,,False
+2022-03-01,Saudi Arabia,682,X,394234.4,netWgt,False,True
+2022-03-01,United Arab Emirates,784,X,,,,False
+2022-03-01,China,156,X,65609.426,netWgt,False,True
+2022-03-01,India,699,M,1138123.281,netWgt,False,True
+2022-04-01,Bahrain,48,X,35998.3,netWgt,False,True
+2022-04-01,Kuwait,414,X,,,,False
+2022-04-01,Oman,512,X,119655.734154,netWgt,True,True
+2022-04-01,Qatar,634,X,,,,False
+2022-04-01,Saudi Arabia,682,X,406358.0,netWgt,False,True
+2022-04-01,United Arab Emirates,784,X,,,,False
+2022-04-01,China,156,X,149707.853,netWgt,False,True
+2022-04-01,India,699,M,352640.729,netWgt,False,True
+2022-05-01,Bahrain,48,X,36000.2,netWgt,False,True
+2022-05-01,Kuwait,414,X,,,,False
+2022-05-01,Oman,512,X,280526.234616,netWgt,True,True
+2022-05-01,Qatar,634,X,,,,False
+2022-05-01,Saudi Arabia,682,X,353580.6,netWgt,False,True
+2022-05-01,United Arab Emirates,784,X,,,,False
+2022-05-01,China,156,X,85634.038,netWgt,False,True
+2022-05-01,India,699,M,,qty_kg,False,True
+2022-06-01,Bahrain,48,X,66804.1,netWgt,False,True
+2022-06-01,Kuwait,414,X,,,,False
+2022-06-01,Oman,512,X,180859.172517,netWgt,True,True
+2022-06-01,Qatar,634,X,,,,False
+2022-06-01,Saudi Arabia,682,X,419261.0,netWgt,False,True
+2022-06-01,United Arab Emirates,784,X,,,,False
+2022-06-01,China,156,X,186143.168,netWgt,False,True
+2022-06-01,India,699,M,751146.146,netWgt,False,True
+2022-07-01,Bahrain,48,X,48397.2,netWgt,False,True
+2022-07-01,Kuwait,414,X,,,,False
+2022-07-01,Oman,512,X,175466.95656,netWgt,True,True
+2022-07-01,Qatar,634,X,,,,False
+2022-07-01,Saudi Arabia,682,X,265281.0,netWgt,False,True
+2022-07-01,United Arab Emirates,784,X,,,,False
+2022-07-01,China,156,X,150693.864,netWgt,False,True
+2022-07-01,India,699,M,1136697.22,netWgt,False,True
+2022-08-01,Bahrain,48,X,47246.1,netWgt,False,True
+2022-08-01,Kuwait,414,X,,,,False
+2022-08-01,Oman,512,X,155019.65079800002,netWgt,True,True
+2022-08-01,Qatar,634,X,,,,False
+2022-08-01,Saudi Arabia,682,X,351299.6,netWgt,False,True
+2022-08-01,United Arab Emirates,784,X,,,,False
+2022-08-01,China,156,X,351232.24,netWgt,False,True
+2022-08-01,India,699,M,492239.823,netWgt,False,True
+2022-09-01,Bahrain,48,X,77073.6,netWgt,False,True
+2022-09-01,Kuwait,414,X,,,,False
+2022-09-01,Oman,512,X,282683.588129,netWgt,True,True
+2022-09-01,Qatar,634,X,,,,False
+2022-09-01,Saudi Arabia,682,X,367275.0,netWgt,False,True
+2022-09-01,United Arab Emirates,784,X,,,,False
+2022-09-01,China,156,X,347382.409,netWgt,False,True
+2022-09-01,India,699,M,567344.4,netWgt,False,True
+2022-10-01,Bahrain,48,X,27580.3,netWgt,False,True
+2022-10-01,Kuwait,414,X,,,,False
+2022-10-01,Oman,512,X,144935.043393,netWgt,True,True
+2022-10-01,Qatar,634,X,,,,False
+2022-10-01,Saudi Arabia,682,X,330858.09,netWgt,False,True
+2022-10-01,United Arab Emirates,784,X,,,,False
+2022-10-01,China,156,X,350852.197,netWgt,False,True
+2022-10-01,India,699,M,573378.679,netWgt,False,True
+2022-11-01,Bahrain,48,X,117949.1,netWgt,False,True
+2022-11-01,Kuwait,414,X,,,,False
+2022-11-01,Oman,512,X,242558.384612,netWgt,True,True
+2022-11-01,Qatar,634,X,,,,False
+2022-11-01,Saudi Arabia,682,X,358947.6,netWgt,False,True
+2022-11-01,United Arab Emirates,784,X,,,,False
+2022-11-01,China,156,X,372576.1,netWgt,False,True
+2022-11-01,India,699,M,1055753.793,netWgt,False,True
+2022-12-01,Bahrain,48,X,46921.1,netWgt,False,True
+2022-12-01,Kuwait,414,X,,,,False
+2022-12-01,Oman,512,X,188804.057427,netWgt,True,True
+2022-12-01,Qatar,634,X,,,,False
+2022-12-01,Saudi Arabia,682,X,350080.4,netWgt,False,True
+2022-12-01,United Arab Emirates,784,X,,,,False
+2022-12-01,China,156,X,532305.923,netWgt,False,True
+2022-12-01,India,699,M,1658189.719964,netWgt,True,True
+2023-01-01,Bahrain,48,X,39758.413917000005,netWgt,True,True
+2023-01-01,Kuwait,414,X,,,,False
+2023-01-01,Oman,512,X,235758.363,netWgt,False,True
+2023-01-01,Qatar,634,X,,,,False
+2023-01-01,Saudi Arabia,682,X,307175.0,netWgt,False,True
+2023-01-01,United Arab Emirates,784,X,,,,False
+2023-01-01,China,156,X,240839.931,netWgt,False,True
+2023-01-01,India,699,M,1305477.946,netWgt,False,True
+2023-02-01,Bahrain,48,X,40505.485968,netWgt,True,True
+2023-02-01,Kuwait,414,X,,,,False
+2023-02-01,Oman,512,X,295142.0,netWgt,False,True
+2023-02-01,Qatar,634,X,,,,False
+2023-02-01,Saudi Arabia,682,X,230976.908,netWgt,False,True
+2023-02-01,United Arab Emirates,784,X,,,,False
+2023-02-01,China,156,X,165431.328,netWgt,False,True
+2023-02-01,India,699,M,141050.572,netWgt,False,True
+2023-03-01,Bahrain,48,X,54657.591062,netWgt,True,True
+2023-03-01,Kuwait,414,X,,,,False
+2023-03-01,Oman,512,X,188429.0,netWgt,False,True
+2023-03-01,Qatar,634,X,,,,False
+2023-03-01,Saudi Arabia,682,X,372000.5,netWgt,False,True
+2023-03-01,United Arab Emirates,784,X,,,,False
+2023-03-01,China,156,X,119717.954,netWgt,False,True
+2023-03-01,India,699,M,234608.737,netWgt,False,True
+2023-04-01,Bahrain,48,X,48014.992401,netWgt,True,True
+2023-04-01,Kuwait,414,X,,,,False
+2023-04-01,Oman,512,X,253292.0,netWgt,False,True
+2023-04-01,Qatar,634,X,,,,False
+2023-04-01,Saudi Arabia,682,X,369481.404,netWgt,False,True
+2023-04-01,United Arab Emirates,784,X,,,,False
+2023-04-01,China,156,X,75798.673,netWgt,False,True
+2023-04-01,India,699,M,279335.462,netWgt,False,True
+2023-05-01,Bahrain,48,X,28011.679410999997,netWgt,True,True
+2023-05-01,Kuwait,414,X,,,,False
+2023-05-01,Oman,512,X,428827.8,netWgt,False,True
+2023-05-01,Qatar,634,X,,,,False
+2023-05-01,Saudi Arabia,682,X,368902.615,netWgt,False,True
+2023-05-01,United Arab Emirates,784,X,,,,False
+2023-05-01,China,156,X,182817.369,netWgt,False,True
+2023-05-01,India,699,M,,qty_kg,False,True
+2023-06-01,Bahrain,48,X,44950.539113,netWgt,True,True
+2023-06-01,Kuwait,414,X,,,,False
+2023-06-01,Oman,512,X,196565.0,netWgt,False,True
+2023-06-01,Qatar,634,X,,,,False
+2023-06-01,Saudi Arabia,682,X,283551.5,netWgt,False,True
+2023-06-01,United Arab Emirates,784,X,,,,False
+2023-06-01,China,156,X,223916.427,netWgt,False,True
+2023-06-01,India,699,M,476602.168,netWgt,False,True
+2023-07-01,Bahrain,48,X,59325.784187,netWgt,True,True
+2023-07-01,Kuwait,414,X,,,,False
+2023-07-01,Oman,512,X,232054.0,netWgt,False,True
+2023-07-01,Qatar,634,X,,,,False
+2023-07-01,Saudi Arabia,682,X,360290.512,netWgt,False,True
+2023-07-01,United Arab Emirates,784,X,,,,False
+2023-07-01,China,156,X,323359.3,netWgt,False,True
+2023-07-01,India,699,M,447279.9,netWgt,False,True
+2023-08-01,Bahrain,48,X,16817.135169,netWgt,True,True
+2023-08-01,Kuwait,414,X,,,,False
+2023-08-01,Oman,512,X,342066.5,netWgt,False,True
+2023-08-01,Qatar,634,X,,,,False
+2023-08-01,Saudi Arabia,682,X,373693.4,netWgt,False,True
+2023-08-01,United Arab Emirates,784,X,,,,False
+2023-08-01,China,156,X,314014.58,netWgt,False,True
+2023-08-01,India,699,M,360292.14813,netWgt,True,True
+2023-09-01,Bahrain,48,X,64665.376729999996,netWgt,True,True
+2023-09-01,Kuwait,414,X,,,,False
+2023-09-01,Oman,512,X,257429.0,netWgt,False,True
+2023-09-01,Qatar,634,X,,,,False
+2023-09-01,Saudi Arabia,682,X,331490.0,netWgt,False,True
+2023-09-01,United Arab Emirates,784,X,,,,False
+2023-09-01,China,156,X,1187001.332,netWgt,False,True
+2023-09-01,India,699,M,567020.758,netWgt,False,True

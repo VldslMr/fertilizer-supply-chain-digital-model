@@ -1,0 +1,17 @@
+﻿task,model,class,precision,recall,f1-score,support
+relevance_target,majority_baseline,irrelevant,0.7017543859649122,1.0,0.8247422680412371,40.0
+relevance_target,majority_baseline,relevant,0.0,0.0,0.0,17.0
+relevance_target,tfidf_logreg,irrelevant,0.9117647058823529,0.775,0.8378378378378378,40.0
+relevance_target,tfidf_logreg,relevant,0.6086956521739131,0.8235294117647058,0.7,17.0
+risk_target,majority_baseline,not_risk,0.5714285714285714,1.0,0.7272727272727273,8.0
+risk_target,majority_baseline,risk,0.0,0.0,0.0,6.0
+risk_target,tfidf_logreg,not_risk,0.7142857142857143,0.625,0.6666666666666666,8.0
+risk_target,tfidf_logreg,risk,0.5714285714285714,0.6666666666666666,0.6153846153846154,6.0
+event_family,majority_baseline,export_policy,0.0,0.0,0.0,8.0
+event_family,majority_baseline,logistics,0.0,0.0,0.0,1.0
+event_family,majority_baseline,market_trade,0.35294117647058826,1.0,0.5217391304347826,6.0
+event_family,majority_baseline,production,0.0,0.0,0.0,2.0
+event_family,tfidf_logreg,export_policy,0.8888888888888888,1.0,0.9411764705882353,8.0
+event_family,tfidf_logreg,logistics,0.0,0.0,0.0,1.0
+event_family,tfidf_logreg,market_trade,0.8333333333333334,0.8333333333333334,0.8333333333333334,6.0
+event_family,tfidf_logreg,production,1.0,1.0,1.0,2.0
