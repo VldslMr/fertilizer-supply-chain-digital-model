@@ -1,0 +1,10 @@
+region,kind,series,usd_per_mmbtu,valid_from,note
+europe,series,gas_europe,,2010-01-01,TTF; до апреля 2015 года другая методика Pink Sheet
+usa,series,gas_us,,2010-01-01,Henry Hub
+asia_lng,series,lng_japan,,2010-01-01,импортный СПГ Японии
+china,series,coal_aus,,2010-01-01,уголь Newcastle 6000 ккал/кг; делится на 23.81 MMBtu на тонну
+middle_east,fixed,,1.25,2016-01-01,Saudi Aramco метан (AGBI)
+middle_east,fixed,,1.75,2024-01-01,Saudi Aramco метан (S&P Global)
+middle_east,fixed,,2.15,2025-01-01,Saudi Aramco метан (S&P Global)
+russia,fixed,,2.67,2025-07-01,оценка: 8500 / 1.096 (до индексации 1 октября 2026 года) при том же курсе
+russia,fixed,,2.93,2026-10-01,Газпром оптовая Московский регион 8500 рублей за 1000 м3 = 103.5 долларов (The Moscow Times)

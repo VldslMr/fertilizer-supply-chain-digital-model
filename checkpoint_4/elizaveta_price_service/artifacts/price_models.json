@@ -1,0 +1,71 @@
+{
+ "1": {
+  "model_version": "ridge_h1",
+  "model": "ridge",
+  "setting": 100,
+  "features": [
+   "gas_europe",
+   "dap",
+   "coal_aus",
+   "aluminum",
+   "brent",
+   "gas_us",
+   "copper"
+  ],
+  "history_start": "2010-01",
+  "trained_until": "2026-08-01",
+  "metric": 0.795,
+  "p_value": 0.03,
+  "q10": -0.14456457184955554,
+  "q50": 0.014894383800674527,
+  "q90": 0.09191349945804325,
+  "coverage": 0.78,
+  "artifact": "price_h1.joblib"
+ },
+ "2": {
+  "model_version": "rf_h2",
+  "model": "random_forest",
+  "setting": 10,
+  "features": [
+   "gas_europe",
+   "dap",
+   "coal_aus",
+   "aluminum",
+   "brent",
+   "gas_us",
+   "copper"
+  ],
+  "history_start": "2010-01",
+  "trained_until": "2026-07-01",
+  "metric": 0.847,
+  "p_value": 0.24,
+  "q10": -0.1983567581908785,
+  "q50": 0.007228103572862206,
+  "q90": 0.12114638825340926,
+  "coverage": 0.72,
+  "artifact": "price_h2.joblib"
+ },
+ "3": {
+  "model_version": "rf_h3",
+  "model": "random_forest",
+  "setting": 10,
+  "features": [
+   "gas_europe",
+   "dap",
+   "coal_aus",
+   "aluminum",
+   "brent",
+   "gas_us",
+   "copper"
+  ],
+  "history_start": "2010-01",
+  "trained_until": "2026-06-01",
+  "metric": 0.857,
+  "p_value": 0.28,
+  "q10": -0.20430561564676183,
+  "q50": -0.0412967563504114,
+  "q90": 0.15478935882578312,
+  "coverage": 0.67,
+  "artifact": "price_h3.joblib"
+ }
+}
