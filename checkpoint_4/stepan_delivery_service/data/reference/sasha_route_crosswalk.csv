@@ -1,0 +1,27 @@
+sasha_origin,sasha_destination,sasha_distance_nm,stepan_origin_port_id,stepan_dest_port_id,stepan_route_id,stepan_distance_nm,status
+Mesaieed (QA),Paranagua (BR),8499,QAMES,BRPNG,634_76_normal,8513.0,same_port_pair
+Mesaieed (QA),Kandla (IN),1129,QAMES,INIXY,,,not_supported_by_stepan_v5
+Mesaieed (QA),New Orleans (US),9541,QAMES,USMSY,634_842_normal,9637.3,same_port_pair
+Mesaieed (QA),Geelong (AU),6814,QAMES,AUGEX,634_36_normal,6843.6,same_port_pair
+Mesaieed (QA),Antwerp (BE),6437,QAMES,,,,not_supported_by_stepan_v5
+Mesaieed (QA),Laem Chabang (TH),4477,QAMES,THLCH,,,not_supported_by_stepan_v5
+Jubail (SA),Paranagua (BR),8585,SAJUB,BRPNG,682_76_normal,8600.9,same_port_pair
+Jubail (SA),Kandla (IN),1216,SAJUB,INIXY,,,not_supported_by_stepan_v5
+Jubail (SA),New Orleans (US),9628,SAJUB,USMSY,,,not_supported_by_stepan_v5
+Jubail (SA),Geelong (AU),6901,SAJUB,AUGEX,682_36_normal,6931.5,same_port_pair
+Jubail (SA),Antwerp (BE),6524,SAJUB,,,,not_supported_by_stepan_v5
+Jubail (SA),Laem Chabang (TH),4564,SAJUB,THLCH,682_764_normal,4581.2,same_port_pair
+Sur (OM),Paranagua (BR),7891,OM_SUR_PROXY,BRPNG,512_76_normal,7939.5,same_port_pair
+Sur (OM),Kandla (IN),623,OM_SUR_PROXY,INIXY,512_699_normal,680.5,same_port_pair
+Sur (OM),New Orleans (US),8933,OM_SUR_PROXY,USMSY,,,not_supported_by_stepan_v5
+Sur (OM),Geelong (AU),6206,OM_SUR_PROXY,AUGEX,512_36_normal,6270.1,same_port_pair
+Sur (OM),Antwerp (BE),5829,OM_SUR_PROXY,,,,not_supported_by_stepan_v5
+Sur (OM),Laem Chabang (TH),3869,OM_SUR_PROXY,THLCH,,,not_supported_by_stepan_v5
+Damietta (EG),Antwerp (BE),3282,EGDAM,,,,not_supported_by_stepan_v5
+Damietta (EG),New Orleans (US),6385,EGDAM,USMSY,,,not_supported_by_stepan_v5
+Damietta (EG),Paranagua (BR),6513,EGDAM,BRPNG,,,not_supported_by_stepan_v5
+Damietta (EG),Kandla (IN),3147,EGDAM,INIXY,,,not_supported_by_stepan_v5
+Ust-Luga (RU),Antwerp (BE),1284,RUULU,,,,not_supported_by_stepan_v5
+Ust-Luga (RU),New Orleans (US),5613,RUULU,USMSY,643_842_normal,5706.1,same_port_pair
+Ust-Luga (RU),Paranagua (BR),6805,RUULU,BRPNG,643_76_normal,6816.4,same_port_pair
+Ust-Luga (RU),Kandla (IN),7587,RUULU,INIXY,643_699_normal,7608.3,same_port_pair

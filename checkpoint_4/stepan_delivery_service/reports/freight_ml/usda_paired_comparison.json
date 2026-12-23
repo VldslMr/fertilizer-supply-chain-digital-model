@@ -1,0 +1,10 @@
+{
+  "paired_mae_new_minus_base": -0.1406046779825936,
+  "month_cluster_bootstrap_descriptive_95_pct": [
+    -0.3103285900827511,
+    0.020166697243742843
+  ],
+  "rows": 519,
+  "month_blocks": 35,
+  "improved_observations_pct": 52.601156069364166
+}

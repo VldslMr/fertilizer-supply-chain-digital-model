@@ -1,0 +1,19 @@
+{
+  "snapshot_month": "2026-12",
+  "max_monthly_label_month": "2026-10",
+  "macro_asof_months": {
+    "brent_usd_bbl": "2026-09",
+    "coal_australia_usd_t": "2026-09",
+    "crude_avg_usd_bbl": "2026-09",
+    "gas_europe_usd_mmbtu": "2026-09",
+    "gas_us_usd_mmbtu": "2026-09",
+    "gscpi": "2026-10",
+    "urea_usd_t": "2026-09"
+  },
+  "macro_fallback": "Some October commodity values unavailable: use September values, one extra month stale, not validated as a separate fallback policy.",
+  "usda_lag_month": "2026-10",
+  "quote_use": "Only separate dated historical regional benchmarks. No extrapolation to current month, no exact port quote.",
+  "price_estimate_scope": "Current-month retrospective statistical proxy, not actual spot/future quote",
+  "distance_time": "Existing physical calculator; time not learned on observed voyages.",
+  "public_release": "Individual Argus benchmarks withheld; rates and durations unchanged; full research archive kept separately."
+}
