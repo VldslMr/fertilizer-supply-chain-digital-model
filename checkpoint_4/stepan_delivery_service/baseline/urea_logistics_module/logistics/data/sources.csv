@@ -1,0 +1,5 @@
+source_id,description,url
+imsbc,"IMSBC Code, UREA:",https://assets.publishing.service.gov.uk/media/68b0502ace0a11bb78a4f16f/TS_50.2025_Amendments_Solid_Bulk_Cargoes_Convention_Safety_of_Life_at_Sea_Vol_I.pdf#page=423
+oecd_igc,OECD / IGC: методика рейса,https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/06/maritime-transportation-costs-in-the-grains-and-oilseeds-sector_1d1828de/b1cdf6b7-en.pdf#page=10
+suez,Официальные ставки Суэца,https://www.suezcanal.gov.eg/English/Navigation/Tolls/Pages/TollsTable.aspx
+marnet,MARNET / searoute-py,https://github.com/genthalili/searoute-py
