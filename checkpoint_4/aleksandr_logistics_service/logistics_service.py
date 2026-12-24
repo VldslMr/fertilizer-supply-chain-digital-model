@@ -45,6 +45,22 @@ def market_inputs(observation_month: str | date) -> dict:
             "bdi": float(row.bdi_avg), "brent_usd_bbl": float(row.brent),
             "stale_months": month.ordinal - row.date.to_period("M").ordinal}
 
+def updated_market_inputs(observation_month):
+    """As-of market snapshot with separate real BDI and Brent observation dates."""
+    t=pd.Period(observation_month,'M')
+    b=pd.read_csv(DATA/'market/transport_cost_monthly.csv',parse_dates=['date'])
+    br=pd.read_csv(DATA/'market_refresh/brent_monthly_updated.csv',parse_dates=['date'])
+    b=b[b.date<=t.start_time].dropna(subset=['bdi_avg']).sort_values('date')
+    br=br[br.date<=t.start_time].dropna(subset=['brent']).sort_values('date')
+    if b.empty or br.empty:raise ValueError('No valid cost inputs by requested date')
+    x,y=b.iloc[-1],br.iloc[-1]
+    bm,rm=x.date.to_period('M'),y.date.to_period('M')
+    return dict(market_month=min(bm,rm).start_time.date().isoformat(),
+                bdi_month=bm.start_time.date().isoformat(),brent_month=rm.start_time.date().isoformat(),
+                bdi=float(x.bdi_avg),brent_usd_bbl=float(y.brent),
+                stale_months=max(t.ordinal-bm.ordinal,t.ordinal-rm.ordinal),
+                source='Latest separately observed BDI and Brent; held fixed, not a freight forecast')
+
 def quote_route(origin: str, dest: str, *, bdi: float, brent_usd_bbl: float,
                 scenario: str = "normal", war_gulf_pct: float | None = None,
                 war_red_sea_pct: float | None = None, extra_wait_days: float = 0,

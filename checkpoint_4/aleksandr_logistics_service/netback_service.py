@@ -1,7 +1,7 @@
 """Integration entry point for CP4. All prices/costs USD per metric tonne.
 
-No actual data after Sep 2023 are used by the CIF ML model.
-External forecasts can be supplied for a newer month, with declared basis.
+Frozen historical model through September 2023 plus optional updated CIF/FOB snapshot.
+External forecasts may still be supplied with a declared basis.
 """
 from functools import lru_cache
 from pathlib import Path
@@ -44,8 +44,34 @@ def _regional_snapshot(as_of):
     chosen=pd.read_csv(ROOT/'reports/selected_models.csv').set_index('horizon').model.to_dict()
     return ai.forecast_at(cm.features(),history,chosen,t)
 
+def live_snapshot():
+    path=ROOT/'reports/refresh/live_cif_forecast.csv'
+    if not path.is_file():
+        raise ValueError('Updated forecast not generated; run integrated_cif.py first.')
+    p=pd.read_csv(path)
+    if p.empty or p.as_of.nunique()!=1:
+        raise ValueError('Invalid operational snapshot')
+    return p
+
+def _live_regional_cif(route,t):
+    p=live_snapshot()
+    if pd.Period(p.as_of.iloc[0],'M')!=t:
+        raise ValueError('Updated CIF forecast is available only for its last verified observation month.')
+    p=p[(p.origin==route['origin'])&(p.dest==route['dest'])&p.horizon.le(3)].sort_values('horizon')
+    if len(p)!=3:
+        raise ValueError('Insufficient fresh CIF history for this route.')
+    return [dict(as_of=_iso(r.as_of),target_month=_iso(r.target_month),horizon=int(r.horizon),
+                 p10=float(r.p10),p50=float(r.p50),p90=float(r.p90),point_cif=float(r.point_cif),
+                 model=r.method,last_cif_month=_iso(r.last_month),
+                 spread_multiplier=float(r.spread_multiplier),lisa_fob_p10=float(r.foB_p10),
+                 lisa_fob_p50=float(r.foB_p50),lisa_fob_p90=float(r.foB_p90),
+                 lisa_model=r.lisa_model,fit_target_end=r.fit_target_end)
+            for r in p.itertuples(index=False)]
+
 def regional_cif(origin,destination,as_of):
     route=resolve_route(origin,destination)
+    t=pd.Period(as_of,'M')
+    if t>cm.LIMIT:return _live_regional_cif(route,t)
     p=_regional_snapshot(str(pd.Period(as_of,'M')))
     p=p[(p.origin==route['origin'])&(p.dest==route['dest'])].sort_values('horizon')
     if len(p)!=3: raise ValueError('Insufficient fresh CIF history for this route; use explicitly supplied external forecast')
@@ -96,8 +122,13 @@ def forecast_netback(origin, destination, as_of, *,
         if price_basis not in (None,'CIF') or price_source is not None:
             raise ValueError('Internal model has CIF basis and fixed source')
         prices=regional_cif(origin,destination,t)
-        basis='CIF'; source='UN Comtrade regional unit-value ML (pretest only)'
-        interval_method='adaptive empirical P10/P50/P90; crisis coverage below 80% on h2/h3'
+        basis='CIF'
+        if t>cm.LIMIT:
+            source='Lisa FOB forecast × estimated regional CIF/FOB multiplier'
+            interval_method='Frozen pretest compound forecast errors; see final test coverage'
+        else:
+            source='UN Comtrade regional unit-value ML (pretest only)'
+            interval_method='adaptive empirical P10/P50/P90; crisis coverage below 80% on h2/h3'
     else:
         if price_basis not in ('FOB','CIF') or not isinstance(price_source,str) or not price_source.strip():
             raise ValueError('External price basis and source are required')
@@ -106,9 +137,9 @@ def forecast_netback(origin, destination, as_of, *,
         interval_method='External scenarios; calibration not validated here'
     if (bdi is None)!=(brent_usd_bbl is None):raise ValueError('Supply both BDI and Brent or neither')
     if bdi is None:
-        market=ls.market_inputs(_iso(t))
+        market=ls.updated_market_inputs(_iso(t)) if external_prices is None and t>cm.LIMIT else ls.market_inputs(_iso(t))
         bdi=market['bdi'];brent_usd_bbl=market['brent_usd_bbl']
-        market['source']='last common observed month; assumed published by forecast issue'
+        market.setdefault('source','last common observed month; assumed published by forecast issue')
     else:
         market=dict(market_month=None,bdi=ls._number(bdi,'bdi',positive=True),brent_usd_bbl=ls._number(brent_usd_bbl,'brent_usd_bbl',positive=True),
                     stale_months=None,source='user-supplied scenario inputs')

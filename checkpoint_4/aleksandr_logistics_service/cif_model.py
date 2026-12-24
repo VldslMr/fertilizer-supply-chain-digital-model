@@ -41,8 +41,10 @@ def inputs():
     w=w[w.index<=LIMIT]
     return d,p,w
 
-def features():
-    d,p,w=inputs()
+def features(data=None, limit=LIMIT, horizons=(1,2,3)):
+    """Legacy features; explicit data/limit allow an isolated later evaluation."""
+    d,p,w=inputs() if data is None else data
+    limit=pd.Period(limit,"M")
     routes=freight.load_routes().query("scenario=='normal'")
     vessel=freight.load_vessel('Supramax')
     rows=[]
@@ -51,7 +53,7 @@ def features():
         price=a.cif_usd_t.where(a.valid)
         valid=price.dropna()
         # Price from latest reported trade month no later than origin-2.
-        for t in pd.period_range('2015-07',LIMIT,freq='M'):
+        for t in pd.period_range('2015-07',limit,freq='M'):
             hist=valid.loc[:t-2]
             if len(hist)<12 or (t.ordinal-hist.index[-1].ordinal)>6 or t not in p.index or t-3 not in p.index: continue
             last=hist.index[-1]
@@ -78,7 +80,7 @@ def features():
                       last_age=t.ordinal-last.ordinal,log_last_volume=np.log(a.loc[last,'tonnes']),
                       log_freight=np.log(f),freight_1m=np.log(f/fp),hormuz_change=h,bab_change=b,
                       hormuz_missing=hm,bab_missing=bm)
-            for horizon in (1,2,3):
+            for horizon in horizons:
                 target=t+horizon
                 v=price.get(target,np.nan)
                 rows.append(dict(**data,horizon=horizon,target_month=target,actual=v,

@@ -1,6 +1,6 @@
 """Monthly bilateral CIF observations from the official keyless UN Comtrade API.
 
-The program only requests pre-holdout months (through 2023-09).
+By default requests pre-holdout months (through 2023-09). Explicit post-cutoff refresh uses a separate directory and manifest.
 Cache is per month; successful requests (even empty) are saved separately.
 If interrupted or rate-limited, run again with the same output directory.
 """
@@ -92,7 +92,8 @@ def export_cache(output, months, start, end):
     raw.to_csv(output/'comtrade_cif_raw.csv',index=False)
     panel=prepare(raw,start,end)
     panel['api_month_downloaded']=panel.date.dt.strftime('%Y%m').isin(done)
-    panel.to_csv(output/'route_cif_pretest.csv',index=False)
+    posttest=pd.Period(start,'M')>CUTOFF
+    panel.to_csv(output/('route_cif_posttest.csv' if posttest else 'route_cif_pretest.csv'),index=False)
     coverage=panel.groupby(['origin','dest'],as_index=False).agg(
         planned_months=('date','size'), downloaded_months=('api_month_downloaded','sum'),
         reported_months=('reported','sum'), valid_cif_months=('cif_usd_t','count'),
@@ -101,21 +102,31 @@ def export_cache(output, months, start, end):
     coverage.to_csv(output/'coverage_by_route.csv',index=False)
     manifest={'data_source':URL, 'start':start,'end':end,'query_count':len(months),
               'completed_months':done,'raw_rows':len(raw),'valid_cif_rows':int(panel.cif_usd_t.notna().sum()),
-              'all_downloaded':len(done)==len(months),'holdout_excluded':True}
+              'all_downloaded':len(done)==len(months),'holdout_excluded':not posttest}
     write_atomic(output/'download_status.json',manifest)
     return manifest
 
-def download(output, start='2015-04', end='2023-09', interval=6, max_months=None):
-    if pd.Period(end,'M')>CUTOFF: raise ValueError('Final holdout (2023-10 onward) excluded by design')
+def download(output, start='2015-04', end='2023-09', interval=6, max_months=None, *, allow_holdout=False, refresh_recent=0):
+    start_month,end_month=pd.Period(start,'M'),pd.Period(end,'M')
+    if end_month>CUTOFF:
+        if not allow_holdout or start_month<=CUTOFF:
+            raise ValueError('Post-cutoff data require --allow-holdout and start >= 2023-10; use a separate output directory')
+        if Path(output).resolve()==(ROOT/'data/cif_download').resolve():
+            raise ValueError('Do not overwrite the frozen pretest directory')
+        if (Path(output)/'route_cif_pretest.csv').exists():
+            raise ValueError('Refusing to overwrite an existing pretest directory')
     if pd.Period(start,'M')>pd.Period(end,'M'): raise ValueError('Start after end')
     if interval<5: raise ValueError('Minimum API pause is 5 seconds')
+    if refresh_recent<0 or (refresh_recent and not (allow_holdout and start_month>CUTOFF)):
+        raise ValueError('refresh_recent is allowed only in the separate post-cutoff cache')
     output=Path(output); (output/'cache').mkdir(parents=True,exist_ok=True)
     months=[m.strftime('%Y%m') for m in pd.period_range(start,end,freq='M')]
     new=0
+    refresh=set(months[-refresh_recent:]) if refresh_recent else set()
     try:
         for i,month in enumerate(months,1):
             path=output/'cache'/f'{month}.json'
-            if path.exists():
+            if path.exists() and month not in refresh:
                 validate_response(json.loads(path.read_text(encoding='utf-8')),month)
                 print(f'[{i}/{len(months)}] {month}: cached',flush=True); continue
             if max_months is not None and new>=max_months: break
@@ -132,6 +143,8 @@ if __name__=='__main__':
     p.add_argument('--start',default='2015-04'); p.add_argument('--end',default='2023-09')
     p.add_argument('--output',type=Path,default=ROOT/'data/cif_download')
     p.add_argument('--interval',type=float,default=6)
+    p.add_argument('--refresh-recent',type=int,default=0,help='Re-fetch the last N post-cutoff months; prior cache stays until a valid new response')
+    p.add_argument('--allow-holdout',action='store_true',help='Explicitly download post-cutoff evaluation data into a separate directory')
     p.add_argument('--max-months',type=int,default=None,help='Limit new requests for testing or partial progress')
     a=p.parse_args()
-    download(a.output,a.start,a.end,a.interval,a.max_months)
+    download(a.output,a.start,a.end,a.interval,a.max_months,allow_holdout=a.allow_holdout,refresh_recent=a.refresh_recent)

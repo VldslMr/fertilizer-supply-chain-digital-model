@@ -7,8 +7,10 @@ from pydantic import BaseModel, ConfigDict, Field, StrictBool, StrictInt
 
 try:
     from .netback_service import forecast_netback, supported_routes
+    from .current_service import forecast_current_netback
 except ImportError:
     from netback_service import forecast_netback, supported_routes
+    from current_service import forecast_current_netback
 
 class PriceRow(BaseModel):
     model_config=ConfigDict(extra='forbid',allow_inf_nan=False)
@@ -53,6 +55,25 @@ def netback(request: NetbackRequest):
         if exc.args and str(exc.args[0]).startswith('Unsupported country/port pair:'):
             raise HTTPException(404,detail=str(exc.args[0])) from exc
         raise
+    except (ValueError,TypeError) as exc:
+        raise HTTPException(422,detail=str(exc)) from exc
+
+class CurrentNetbackRequest(BaseModel):
+    model_config=ConfigDict(extra='forbid',allow_inf_nan=False)
+    origin: str
+    destination: str
+    request_month: str | None = None
+    scenario: Literal['normal','no_red_sea'] = 'normal'
+    hormuz_closed: StrictBool = False
+    inland_cost_usd_t: float | None = Field(default=None,ge=0,strict=True)
+    production_variable_cost_usd_t: float | None = Field(default=None,ge=0,strict=True)
+
+@router.post('/current-netback')
+def current_netback(request: CurrentNetbackRequest):
+    try:
+        return forecast_current_netback(**request.model_dump())
+    except KeyError as exc:
+        raise HTTPException(404,detail=str(exc)) from exc
     except (ValueError,TypeError) as exc:
         raise HTTPException(422,detail=str(exc)) from exc
 

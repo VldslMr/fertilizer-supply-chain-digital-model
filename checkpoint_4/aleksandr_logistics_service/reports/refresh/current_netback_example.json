@@ -1,0 +1,203 @@
+{
+  "as_of": "2026-12-01",
+  "route": {
+    "origin_country": "Saudi Arabia",
+    "dest_country": "Brazil",
+    "origin": "Jubail (SA)",
+    "dest": "Paranagua (BR)",
+    "distance_nm": 8585,
+    "via_hormuz": true,
+    "via_suez": false,
+    "via_bab_el_mandeb": false
+  },
+  "scenario": "normal",
+  "unit": "USD/metric tonne",
+  "price_source": "Lisa FOB × regional CIF/FOB spread model (+ separate h4 extension if needed)",
+  "interval_method": "Empirical full-chain error quantiles frozen before final test; not joint freight uncertainty.",
+  "market": {
+    "market_month": "2026-09-01",
+    "bdi_month": "2026-09-01",
+    "brent_month": "2026-11-01",
+    "bdi": 3135.0,
+    "brent_usd_bbl": 95.3,
+    "stale_months": 2,
+    "source": "Latest separately observed BDI and Brent; held fixed, not a freight forecast"
+  },
+  "quote": {
+    "origin": "Jubail (SA)",
+    "dest": "Paranagua (BR)",
+    "scenario": "normal",
+    "distance_nm": 8585,
+    "via_hormuz": true,
+    "via_suez": false,
+    "via_bab_el_mandeb": false,
+    "via_cape": true,
+    "status": "estimated",
+    "parcel_t": 47000.0,
+    "sea_days_one_way": 28.616666666666667,
+    "round_trip_days": 71.22410256410257,
+    "extra_wait_days": 0.0,
+    "hire_usd_t": 34.67575741462083,
+    "fuel_usd_t": 24.419980204255314,
+    "fees_usd_t": 2.765957446808511,
+    "hull_war_risk_usd_t": 37.234042553191486,
+    "freight_usd_t": 99.09573761887614,
+    "cargo_insurance_usd_t": 0.0,
+    "delivery_usd_t": 99.09573761887614,
+    "warnings": [
+      "Estimated CP2 freight formula; not a carrier quote.",
+      "Fixed Supramax parcel and estimated fuel/charter/port parameters.",
+      "Separate cargo insurance not supplied; delivery is partial CIF cost estimate."
+    ],
+    "assumptions": {
+      "bdi": 3135.0,
+      "brent_usd_bbl": 95.3,
+      "war_gulf_pct": 8.75,
+      "war_red_sea_pct": 0.4,
+      "extra_wait_days": 0.0,
+      "hormuz_closed": false,
+      "cargo_insurance_usd_t": null
+    },
+    "delay_policy": "Baseline physical port waiting; no extra future delay is forecast or collected from client.",
+    "baseline_port_wait_days": 3.0,
+    "delivery_days_estimated": 42.6074358974359
+  },
+  "inland_cost_usd_t": 10.0,
+  "production_variable_cost_usd_t": 100.0,
+  "warnings": [
+    "Estimated CP2 freight formula; not a carrier quote.",
+    "Fixed Supramax parcel and estimated fuel/charter/port parameters.",
+    "Separate cargo insurance not supplied; delivery is partial CIF cost estimate.",
+    "Country-level customs unit values mapped to representative ports for CIF ML.",
+    "Freight is a fixed scenario, not a forecast of freight or its uncertainty.",
+    "The CIF forecast itself is not conditioned on route disruptions.",
+    "Marine netback is an export-port equivalent, not verified factory-gate revenue.",
+    "Request month and actual observation month are distinct; forecast lead is reported from both. H4 uses our separately tested Lisa-style RF extension, not her original H1–H3 model.",
+    "War hull risk uses July 2026 benchmark midpoints (Gulf 8.75%, Red Sea 0.4%, only on relevant passages). Not current insurance quotes; separate cargo insurance omitted.",
+    "PortWatch traffic is not observed port delay. Additional future queueing is excluded; baseline port waiting is an engineering assumption.",
+    "Cost inputs: BDI 2026-09-01, Brent 2026-11-01; held fixed across horizons."
+  ],
+  "forecasts": [
+    {
+      "as_of": "2026-12-01",
+      "target_month": "2027-01-01",
+      "horizon": 1,
+      "p10": 371.8409982945684,
+      "p50": 469.3422028994692,
+      "p90": 638.350941755026,
+      "price_basis": "CIF",
+      "status": "estimated",
+      "applied_delivery_usd_t": 99.09573761887614,
+      "marine_netback": {
+        "p10": 272.7452606756923,
+        "p50": 370.24646528059304,
+        "p90": 539.2552041361499
+      },
+      "plant_netback": {
+        "p10": 262.7452606756923,
+        "p50": 360.24646528059304,
+        "p90": 529.2552041361499
+      },
+      "plant_margin": {
+        "p10": 162.7452606756923,
+        "p50": 260.24646528059304,
+        "p90": 429.2552041361499
+      },
+      "point_marine_netback": 388.5087970406353,
+      "point_plant_netback": 378.5087970406353,
+      "point_plant_margin": 278.5087970406353,
+      "point_cif": 487.6045346595114,
+      "spread_multiplier": 1.270796285273681,
+      "lisa_fob_p10": 298.5,
+      "lisa_fob_p50": 383.7,
+      "lisa_fob_p90": 430.9,
+      "fob_model": "random_forest",
+      "observation_horizon": 2,
+      "last_cif_month": "2026-09-01"
+    },
+    {
+      "as_of": "2026-12-01",
+      "target_month": "2027-02-01",
+      "horizon": 2,
+      "p10": 308.8536358211911,
+      "p50": 409.9960970332256,
+      "p90": 553.5124979704174,
+      "price_basis": "CIF",
+      "status": "estimated",
+      "applied_delivery_usd_t": 99.09573761887614,
+      "marine_netback": {
+        "p10": 209.75789820231498,
+        "p50": 310.9003594143495,
+        "p90": 454.41676035154126
+      },
+      "plant_netback": {
+        "p10": 199.75789820231498,
+        "p50": 300.9003594143495,
+        "p90": 444.41676035154126
+      },
+      "plant_margin": {
+        "p10": 99.75789820231498,
+        "p50": 200.9003594143495,
+        "p90": 344.41676035154126
+      },
+      "point_marine_netback": 326.1440370090629,
+      "point_plant_netback": 316.1440370090629,
+      "point_plant_margin": 216.1440370090629,
+      "point_cif": 425.239774627939,
+      "spread_multiplier": 1.1609057456400191,
+      "lisa_fob_p10": 298.8,
+      "lisa_fob_p50": 366.3,
+      "lisa_fob_p90": 447.6,
+      "fob_model": "random_forest",
+      "observation_horizon": 3,
+      "last_cif_month": "2026-09-01"
+    },
+    {
+      "as_of": "2026-12-01",
+      "target_month": "2027-03-01",
+      "horizon": 3,
+      "p10": 298.0948347367395,
+      "p50": 438.2632941172742,
+      "p90": 584.2935660155309,
+      "price_basis": "CIF",
+      "status": "estimated",
+      "applied_delivery_usd_t": 99.09573761887614,
+      "marine_netback": {
+        "p10": 198.99909711786333,
+        "p50": 339.1675564983981,
+        "p90": 485.1978283966548
+      },
+      "plant_netback": {
+        "p10": 188.99909711786333,
+        "p50": 329.1675564983981,
+        "p90": 475.1978283966548
+      },
+      "plant_margin": {
+        "p10": 88.99909711786333,
+        "p50": 229.16755649839808,
+        "p90": 375.1978283966548
+      },
+      "point_marine_netback": 329.9648806497554,
+      "point_plant_netback": 319.9648806497554,
+      "point_plant_margin": 219.9648806497554,
+      "point_cif": 429.0606182686315,
+      "spread_multiplier": 1.133881126502726,
+      "lisa_fob_p10": 308.1,
+      "lisa_fob_p50": 378.4,
+      "lisa_fob_p90": 488.7,
+      "fob_model": "own_h4_extension_using_lisa_h3_settings",
+      "observation_horizon": 4,
+      "last_cif_month": "2026-09-01"
+    }
+  ],
+  "request_month": "2026-12-01",
+  "effective_observation_month": "2026-11-01",
+  "forecast_mode": "regional_cif_from_lisa",
+  "traffic": {
+    "hormuz": {
+      "month": "2026-11-01",
+      "daily_dry_bulk_mean": 1.233333,
+      "coverage": 1.0
+    }
+  }
+}
