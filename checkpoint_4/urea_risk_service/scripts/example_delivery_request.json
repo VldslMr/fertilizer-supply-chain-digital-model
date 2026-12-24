@@ -1,0 +1,7 @@
+{
+  "origin_port_id": "QAMES",
+  "dest_port_id": "BRPNG",
+  "cargo_t": 40000,
+  "scenario": "normal",
+  "estimate_month": "2026-12"
+}

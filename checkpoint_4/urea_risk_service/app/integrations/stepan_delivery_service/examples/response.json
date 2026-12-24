@@ -1,0 +1,61 @@
+{
+  "route_id": "634_76_normal",
+  "origin_port_id": "QAMES",
+  "dest_port_id": "BRPNG",
+  "origin_port_name": "Mesaieed (Qatar)",
+  "dest_port_name": "Paranagua (Brazil)",
+  "distance_nm": 8513.0,
+  "cargo_t": 40000.0,
+  "scenario": "normal",
+  "delivery_days": 45.257,
+  "time_breakdown": {
+    "pure_sea_days": 29.559,
+    "sea_with_weather_days": 31.924,
+    "loading_days": 5.0,
+    "unloading_days": 5.333,
+    "waiting_days": 3.0,
+    "passage_days": 0.0,
+    "ballast_days": 7.981
+  },
+  "estimated_cost_usd": 2484124.52,
+  "estimated_cost_usd_per_t": 62.1,
+  "cost_basis": "monthly_country_pair_customs_transport_charge_proxy",
+  "cost_reference_month": "2026-12",
+  "statistical_estimate": {
+    "method": "cat_usda_level_trend",
+    "coverage": "monthly_and_annual",
+    "scope": "monthly_country_pair_customs_transport_charge_proxy",
+    "price_reference_month": "2026-12",
+    "usd_per_t": 62.1,
+    "total_usd": 2484124.52,
+    "is_observed_port_quote": false
+  },
+  "physical_estimate": {
+    "total_cost_usd": 1433827.35,
+    "cost_usd_per_t": 35.85,
+    "freight_usd_per_t": 29.85,
+    "rate_snapshot": "historical_q1_2026_v1",
+    "price_period": "2026-01-01 to 2026-03-31",
+    "vessel_class": "Supramax",
+    "cost_breakdown_usd": {
+      "hire": 665475.26,
+      "vlsfo": 354174.05,
+      "mgo": 34486.67,
+      "port_dues": 70000.0,
+      "canals": 0.0,
+      "other_and_extra": 10000.0,
+      "margin_reserve": 59691.37,
+      "freight": 1193827.35,
+      "cargo_handling": 240000.0
+    }
+  },
+  "historical_argus_benchmark": null,
+  "warnings": [
+    "Delivery time is a physical estimate, not a model trained on actual AIS voyage times.",
+    "The engineering cost uses the historical rate snapshot, not today's ship/port quote.",
+    "Does not include inland carriage or cargo purchase price.",
+    "Public release: individual Argus benchmarks withheld; aggregate research metrics retained.",
+    "Statistical total assumes multiplication of the monthly country-pair USD/t rate by the requested cargo. A parcel-size price effect was not learned.",
+    "For December, some October commodity predictors are missing; September values were carried forward one extra month."
+  ]
+}

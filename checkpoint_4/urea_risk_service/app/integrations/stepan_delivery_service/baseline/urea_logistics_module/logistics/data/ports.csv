@@ -1,0 +1,28 @@
+port_id,port_name,region_id,bunker_hub,comtrade_country_code
+AE_RUWAIS,Ruwais (UAE),GULF,Fujairah,784
+AUGEX,Geelong (Australia),OCEANIA,Singapore,36
+BRPNG,Paranagua (Brazil),BRAZIL,Houston,76
+CNTAO,Qingdao (China),CHINA,Zhoushan,156
+DEHAM,Hamburg (Germany),EU_ATLANTIC,Rotterdam,276
+DZAZW,Arzew (Algeria),MAGHREB,Rotterdam,12
+EGDAM,Damietta (Egypt),EGYPT,Rotterdam,818
+ESCAR,Cartagena (Spain),EU_MED,Rotterdam,724
+FRLEH,Le Havre (France),EU_ATLANTIC,Rotterdam,251
+GBIMM,Immingham (UK),EU_ATLANTIC,Rotterdam,826
+IDBXT,Bontang (Indonesia),SE_ASIA,Singapore,360
+INIXY,Kandla (India),S_ASIA,Singapore,699
+MXVER,Veracruz (Mexico),MEXICO,Houston,484
+MYBTU,Bintulu (Malaysia),SE_ASIA,Singapore,458
+NGONN,Onne (Nigeria),WEST_AFRICA,Global,566
+NLRTM,Rotterdam (Netherlands),EU_ATLANTIC,Rotterdam,528
+OM_SUR_PROXY,Sur (Oman),OMAN,Fujairah,512
+PHMNL,Manila (Philippines),SE_ASIA,Singapore,608
+QAMES,Mesaieed (Qatar),GULF,Fujairah,634
+ROCND,Constanta (Romania),BLACK_SEA,Rotterdam,642
+RUULU,Ust-Luga (Russia),RU,Rotterdam,643
+SAJUB,Jubail (Saudi Arabia),GULF,Fujairah,682
+THLCH,Laem Chabang (Thailand),SE_ASIA,Singapore,764
+TRMER,Mersin (Türkiye),TURKEY,Rotterdam,792
+USMSY,New Orleans (USA),US_CANADA,Houston,842
+VEPBL,Puerto Cabello (Venezuela),LATAM_CARIBBEAN,Houston,862
+ZARCB,Richards Bay (South Africa),SOUTH_AFRICA,Global,710

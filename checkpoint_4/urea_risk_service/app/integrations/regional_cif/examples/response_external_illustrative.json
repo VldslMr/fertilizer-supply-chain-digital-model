@@ -1,0 +1,136 @@
+{
+  "as_of": "2026-09-01",
+  "route": {
+    "origin_country": "Saudi Arabia",
+    "dest_country": "India",
+    "origin": "Jubail (SA)",
+    "dest": "Kandla (IN)",
+    "distance_nm": 1216,
+    "via_hormuz": true,
+    "via_suez": false,
+    "via_bab_el_mandeb": false
+  },
+  "scenario": "normal",
+  "unit": "USD/metric tonne",
+  "price_source": "Synthetic interface example only; NOT Lisa forecast",
+  "interval_method": "External scenarios; calibration not validated here",
+  "market": {
+    "market_month": "2026-09-01",
+    "bdi": 3135.0,
+    "brent_usd_bbl": 116.8,
+    "stale_months": 0,
+    "source": "last common observed month; assumed published by forecast issue"
+  },
+  "quote": {
+    "origin": "Jubail (SA)",
+    "dest": "Kandla (IN)",
+    "scenario": "normal",
+    "distance_nm": 1216,
+    "via_hormuz": true,
+    "via_suez": false,
+    "via_bab_el_mandeb": false,
+    "via_cape": false,
+    "status": "estimated",
+    "parcel_t": 47000.0,
+    "sea_days_one_way": 4.053333333333334,
+    "round_trip_days": 22.0974358974359,
+    "extra_wait_days": 0.0,
+    "hire_usd_t": 10.758230698308784,
+    "fuel_usd_t": 5.170373174468086,
+    "fees_usd_t": 2.765957446808511,
+    "hull_war_risk_usd_t": 0.425531914893617,
+    "freight_usd_t": 19.120093234478997,
+    "cargo_insurance_usd_t": 1.0,
+    "delivery_usd_t": 20.120093234478997,
+    "warnings": [
+      "Estimated CP2 freight formula; not a carrier quote.",
+      "Fixed Supramax parcel and estimated fuel/charter/port parameters."
+    ],
+    "assumptions": {
+      "bdi": 3135.0,
+      "brent_usd_bbl": 116.8,
+      "war_gulf_pct": 0.1,
+      "war_red_sea_pct": null,
+      "extra_wait_days": 0.0,
+      "hormuz_closed": false,
+      "cargo_insurance_usd_t": 1.0
+    }
+  },
+  "inland_cost_usd_t": null,
+  "production_variable_cost_usd_t": null,
+  "warnings": [
+    "Estimated CP2 freight formula; not a carrier quote.",
+    "Fixed Supramax parcel and estimated fuel/charter/port parameters.",
+    "Country-level customs unit values mapped to representative ports for CIF ML.",
+    "Freight is a fixed scenario, not a forecast of freight or its uncertainty.",
+    "The CIF forecast itself is not conditioned on route disruptions.",
+    "Marine netback is an export-port equivalent, not verified factory-gate revenue.",
+    "FOB proxy: no ocean freight is deducted; global FOB is not a plant-specific realized price.",
+    "Factory-gate netback and margin omitted: inland cost not supplied."
+  ],
+  "forecasts": [
+    {
+      "as_of": "2026-09-01",
+      "target_month": "2026-10-01",
+      "horizon": 1,
+      "p10": 300.0,
+      "p50": 400.0,
+      "p90": 500.0,
+      "price_basis": "FOB",
+      "status": "estimated",
+      "applied_delivery_usd_t": 0.0,
+      "marine_netback": {
+        "p10": 300.0,
+        "p50": 400.0,
+        "p90": 500.0
+      },
+      "plant_netback": null,
+      "plant_margin": null,
+      "point_marine_netback": null,
+      "point_plant_netback": null,
+      "point_plant_margin": null
+    },
+    {
+      "as_of": "2026-09-01",
+      "target_month": "2026-11-01",
+      "horizon": 2,
+      "p10": 300.0,
+      "p50": 400.0,
+      "p90": 500.0,
+      "price_basis": "FOB",
+      "status": "estimated",
+      "applied_delivery_usd_t": 0.0,
+      "marine_netback": {
+        "p10": 300.0,
+        "p50": 400.0,
+        "p90": 500.0
+      },
+      "plant_netback": null,
+      "plant_margin": null,
+      "point_marine_netback": null,
+      "point_plant_netback": null,
+      "point_plant_margin": null
+    },
+    {
+      "as_of": "2026-09-01",
+      "target_month": "2026-12-01",
+      "horizon": 3,
+      "p10": 300.0,
+      "p50": 400.0,
+      "p90": 500.0,
+      "price_basis": "FOB",
+      "status": "estimated",
+      "applied_delivery_usd_t": 0.0,
+      "marine_netback": {
+        "p10": 300.0,
+        "p50": 400.0,
+        "p90": 500.0
+      },
+      "plant_netback": null,
+      "plant_margin": null,
+      "point_marine_netback": null,
+      "point_plant_netback": null,
+      "point_plant_margin": null
+    }
+  ]
+}

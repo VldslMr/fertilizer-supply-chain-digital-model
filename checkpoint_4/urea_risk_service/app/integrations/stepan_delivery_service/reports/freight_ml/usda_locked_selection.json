@@ -1,0 +1,10 @@
+{
+  "selected_ml": "cat_usda_level_trend",
+  "selection": "Lowest mean of 3 chronological fold MAEs, 2018\u201323, among unchanged base CatBoost and two USDA variants; no 2024\u201326 data used for selection",
+  "retrospective_not_blind": true,
+  "asof_month": "2026-12",
+  "latest_allowed_label_month": "2026-10",
+  "lag_months": 2,
+  "feature_source": "USDA US-Japan grain dry bulk rate proxy; not urea or a global benchmark",
+  "publication_vintage_verified": false
+}
