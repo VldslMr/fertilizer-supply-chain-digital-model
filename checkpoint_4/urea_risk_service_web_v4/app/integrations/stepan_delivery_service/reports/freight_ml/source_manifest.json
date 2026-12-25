@@ -1,0 +1,17 @@
+[
+  {
+    "project_path": "data/raw/usda/Vessel_Rates_20261223.csv",
+    "bytes": 19422,
+    "sha256": "5d2f0d836622bed1b546924ba2d7d5831820676c4540ad7b9c6db5dc1d9ad89d"
+  },
+  {
+    "project_path": "data/raw/argus/argus_urea_freight_quotes_2023_2026.csv",
+    "bytes": 75768,
+    "sha256": "0f766f72c01542b201b571b1b6dc0b9854a42cb79a61db02c80cda34f5014b18"
+  },
+  {
+    "project_path": "data/processed/usda_grain_freight_monthly_checked.csv",
+    "bytes": 65979,
+    "sha256": "f7df8c452df59e0af39317a81c21bc2f882dd0c0bc1bc2fdb5d4485a391a3990"
+  }
+]

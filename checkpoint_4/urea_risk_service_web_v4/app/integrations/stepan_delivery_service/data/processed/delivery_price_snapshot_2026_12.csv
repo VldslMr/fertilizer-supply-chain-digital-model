@@ -1,0 +1,34 @@
+route_id,origin_port_id,dest_port_id,origin_country,dest_country,snapshot_month,distance_nm,coverage,method,statistical_rate_usd_t,historical_argus_date,historical_argus_low_usd_t,historical_argus_high_usd_t,historical_argus_parcel_t,historical_argus_url,historical_argus_market,statistical_scope
+784_36_normal,AE_RUWAIS,AUGEX,United Arab Emirates,Australia,2026-12,6793.6,monthly_and_annual,cat_usda_level_trend,42.679274044953665,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+634_76_normal,QAMES,BRPNG,Qatar,Brazil,2026-12,8513.0,monthly_and_annual,cat_usda_level_trend,62.10311290790837,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+512_699_normal,OM_SUR_PROXY,INIXY,Oman,India,2026-12,680.5,annual_reference_only,annual_assisted_blend_median_25,34.16843483779297,,,,,,,experimental_annual_hs3102_adjusted_country_pair_proxy
+566_76_normal,NGONN,BRPNG,Nigeria,Brazil,2026-12,3984.9,monthly_and_annual,cat_usda_level_trend,24.147184171046984,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+512_76_normal,OM_SUR_PROXY,BRPNG,Oman,Brazil,2026-12,7939.5,monthly_and_annual,cat_usda_level_trend,38.33821294882635,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+512_792_normal,OM_SUR_PROXY,TRMER,Oman,Turkiye,2026-12,2962.7,monthly_and_annual,cat_usda_level_trend,51.728489579498714,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+643_76_normal,RUULU,BRPNG,Russian Federation,Brazil,2026-12,6816.4,monthly_and_annual,cat_usda_level_trend,58.13229715228122,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+458_36_normal,MYBTU,AUGEX,Malaysia,Australia,2026-12,4261.1,monthly_and_annual,cat_usda_level_trend,48.24052511762451,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+818_251_normal,EGDAM,FRLEH,Egypt,France,2026-12,3112.9,annual_reference_only,annual_assisted_blend_median_25,38.13771033439917,,,,,,,experimental_annual_hs3102_adjusted_country_pair_proxy
+818_792_normal,EGDAM,TRMER,Egypt,Turkiye,2026-12,375.5,monthly_and_annual,cat_usda_level_trend,21.58161939402316,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+818_724_normal,EGDAM,ESCAR,Egypt,Spain,2026-12,1714.9,annual_reference_only,annual_assisted_blend_median_25,37.47616441829814,,,,,,,experimental_annual_hs3102_adjusted_country_pair_proxy
+360_608_normal,IDBXT,PHMNL,Indonesia,Philippines,2026-12,1002.5,annual_reference_only,annual_assisted_blend_median_25,37.47616441829814,,,,,,,experimental_annual_hs3102_adjusted_country_pair_proxy
+643_484_normal,RUULU,MXVER,Russian Federation,Mexico,2026-12,5988.1,uncovered,physical_cost_only,,,,,,,,no_current_statistical_estimate
+12_76_normal,DZAZW,BRPNG,Algeria,Brazil,2026-12,4876.6,monthly_and_annual,cat_usda_level_trend,25.331313100870823,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+862_76_normal,VEPBL,BRPNG,Venezuela (Bolivarian Rep. of),Brazil,2026-12,3918.8,monthly_and_annual,cat_usda_level_trend,37.45896554699225,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+643_276_normal,RUULU,DEHAM,Russian Federation,Germany,2026-12,1145.3,annual_reference_only,annual_assisted_blend_median_25,38.13771033439917,,,,,,,experimental_annual_hs3102_adjusted_country_pair_proxy
+12_251_normal,DZAZW,FRLEH,Algeria,France,2026-12,1467.0,annual_reference_only,annual_assisted_blend_median_25,36.59410319683009,,,,,,,experimental_annual_hs3102_adjusted_country_pair_proxy
+682_710_normal,SAJUB,ZARCB,Saudi Arabia,South Africa,2026-12,4238.1,uncovered,physical_cost_only,,,,,,,,no_current_statistical_estimate
+528_826_normal,NLRTM,GBIMM,Netherlands (Kingdom of the),United Kingdom,2026-12,200.7,annual_reference_only,annual_assisted_blend_median_25,38.57874094513319,,,,,,,experimental_annual_hs3102_adjusted_country_pair_proxy
+818_642_normal,EGDAM,ROCND,Egypt,Romania,2026-12,993.1,monthly_and_annual,cat_usda_level_trend,21.532034092144823,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+360_699_normal,IDBXT,INIXY,Indonesia,India,2026-12,4083.3,annual_reference_only,annual_assisted_blend_median_25,39.46080216660124,,,,,,,experimental_annual_hs3102_adjusted_country_pair_proxy
+634_484_normal,QAMES,MXVER,Qatar,Mexico,2026-12,9919.2,uncovered,physical_cost_only,,,,,,,,no_current_statistical_estimate
+643_792_normal,RUULU,TRMER,Russian Federation,Turkiye,2026-12,4558.6,monthly_and_annual,cat_usda_level_trend,52.205884688192434,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+512_36_normal,OM_SUR_PROXY,AUGEX,Oman,Australia,2026-12,6270.1,monthly_and_annual,cat_usda_level_trend,96.86788922707831,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+634_36_normal,QAMES,AUGEX,Qatar,Australia,2026-12,6843.6,monthly_and_annual,cat_usda_level_trend,57.362789148569505,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+682_36_normal,SAJUB,AUGEX,Saudi Arabia,Australia,2026-12,6931.5,monthly_and_annual,cat_usda_level_trend,79.87601734927757,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+682_76_normal,SAJUB,BRPNG,Saudi Arabia,Brazil,2026-12,8600.9,monthly_only,cat_usda_level_trend,82.31195635349108,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+360_36_normal,IDBXT,AUGEX,Indonesia,Australia,2026-12,3678.5,monthly_and_annual,cat_usda_level_trend,46.28393107074809,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+643_842_normal,RUULU,USMSY,Russian Federation,United States of America,2026-12,5706.1,monthly_and_annual,cat_usda_level_trend,58.28525700610478,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+156_699_normal,CNTAO,INIXY,China,India,2026-12,5379.9,annual_reference_only,annual_assisted_blend_median_25,38.57874094513319,,,,,,,experimental_annual_hs3102_adjusted_country_pair_proxy
+643_699_normal,RUULU,INIXY,Russian Federation,India,2026-12,7608.3,annual_reference_only,annual_assisted_blend_median_25,41.886470525638366,,,,,,,experimental_annual_hs3102_adjusted_country_pair_proxy
+634_842_normal,QAMES,USMSY,Qatar,United States of America,2026-12,9637.3,monthly_and_annual,cat_usda_level_trend,29.417515008219794,,,,,,,monthly_country_pair_customs_transport_charge_proxy
+682_764_normal,SAJUB,THLCH,Saudi Arabia,Thailand,2026-12,4581.2,annual_reference_only,annual_assisted_blend_median_25,41.44543991490434,,,,,,,experimental_annual_hs3102_adjusted_country_pair_proxy

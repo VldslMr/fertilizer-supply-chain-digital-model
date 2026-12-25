@@ -1,0 +1,21 @@
+name,title_pink_sheet,unit,first_month,last_month
+urea,Urea,$/mt,2009-01-01,2026-09-01
+gas_europe,"Natural gas, Europe",$/mmbtu,2009-01-01,2026-09-01
+dap,DAP,$/mt,2009-01-01,2026-09-01
+coal_aus,"Coal, Australian",$/mt,2009-01-01,2026-09-01
+aluminum,Aluminum,$/mt,2009-01-01,2026-09-01
+brent,"Crude oil, Brent",$/bbl,2009-01-01,2026-09-01
+gas_us,"Natural gas, US",$/mmbtu,2009-01-01,2026-09-01
+copper,Copper,$/mt,2009-01-01,2026-09-01
+tsp,TSP,$/mt,2009-01-01,2026-09-01
+potash,Potassium chloride,$/mt,2009-01-01,2026-09-01
+coal_safr,"Coal, South African",$/mt,2009-01-01,2026-09-01
+lng_japan,"Liquefied natural gas, Japan",$/mmbtu,2009-01-01,2026-09-01
+phosphate_rock,Phosphate rock,$/mt,2009-01-01,2026-09-01
+maize,Maize,$/mt,2009-01-01,2026-09-01
+wheat,"Wheat, US HRW",$/mt,2009-01-01,2026-09-01
+soybeans,Soybeans,$/mt,2009-01-01,2026-09-01
+rice,"Rice, Thai 5%",$/mt,2009-01-01,2026-09-01
+sugar,"Sugar, world",$/kg,2009-01-01,2026-09-01
+palm_oil,Palm oil,$/mt,2009-01-01,2026-09-01
+iron_ore,"Iron ore, cfr spot",$/dmtu,2009-01-01,2026-09-01

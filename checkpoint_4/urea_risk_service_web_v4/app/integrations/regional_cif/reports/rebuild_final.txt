@@ -1,0 +1,158 @@
+Cache verified: {'raw_months': 102, 'raw_rows': 1610, 'route_months': 2652, 'valid_prices': 1557, 'usable_prices': 1525, 'last_label_month': '2023-09', 'raw_cache_matches_processed': True}
+> cif_model.py
+finished selection
+finished calibration
+finished validation
+     split  horizon           model   n          mse        mae  baseline_mse  mse_ratio
+validation        1           ridge 287 34266.204320  86.874131  77828.157301   0.440280
+validation        1 ridge_logistics 287 35012.283011  90.298955  77828.157301   0.449867
+validation        1    rf_logistics 287 39644.756570 105.324719  77828.157301   0.509388
+validation        1              rf 287 40064.474844 107.385674  77828.157301   0.514781
+validation        1          spread 287 75698.814772 155.898525  77828.157301   0.972640
+validation        1           naive 287 77828.157301 171.481467  77828.157301   1.000000
+validation        2           ridge 286 39257.852934 107.249482  60249.365460   0.651589
+validation        2 ridge_logistics 286 40069.333213 109.440234  60249.365460   0.665058
+validation        2              rf 286 44143.485443 123.489473  60249.365460   0.732680
+validation        2    rf_logistics 286 44409.434006 124.108454  60249.365460   0.737094
+validation        2          spread 286 50524.972079 145.980524  60249.365460   0.838598
+validation        2           naive 286 60249.365460 167.953917  60249.365460   1.000000
+validation        3    rf_logistics 285 52222.147742 148.018686  86840.122118   0.601360
+validation        3              rf 285 54223.295966 152.628538  86840.122118   0.624404
+validation        3           ridge 285 60445.834308 152.788489  86840.122118   0.696059
+validation        3 ridge_logistics 285 62322.918159 154.329885  86840.122118   0.717674
+validation        3          spread 285 77524.715323 170.330619  86840.122118   0.892729
+validation        3           naive 285 86840.122118 197.884868  86840.122118   1.000000
+ horizon        model
+       1 rf_logistics
+       2           rf
+       3 rf_logistics
+ horizon   n  coverage  actual_mean        model
+       1 287  0.658537   620.533701 rf_logistics
+       2 286  0.384615   594.909559           rf
+       3 285  0.308772   573.677599 rf_logistics
+> report_cif.py
+1525 1557 2652
+ horizon        model   n  routes  point_mse_ratio  p50_mse_ratio    p50_mae  spread_mse_ratio  interval_coverage  below_p10  above_p90
+       1 rf_logistics 287      21         0.509388       0.508867 105.129629          0.972640           0.658537   0.195122   0.146341
+       2           rf 286      21         0.732680       0.889868 149.965650          0.838598           0.384615   0.545455   0.069930
+       3 rf_logistics 285      21         0.601360       0.831514 192.617043          0.892729           0.308772   0.656140   0.035088
+> adaptive_intervals.py
+ horizon   method   n  coverage  lower_miss  upper_miss  mean_width_usd_t  interval_score  central_mae  central_mse
+       1    fixed 287  0.658537    0.195122    0.146341        187.439476      599.570512   105.129629 39604.164549
+       1 adaptive 287  0.797909    0.073171    0.128920        317.534742      594.424690   105.308116 39966.659967
+       2    fixed 286  0.384615    0.545455    0.069930        200.383601      851.055610   149.965650 53614.000006
+       2 adaptive 286  0.660839    0.244755    0.094406        366.933810      714.224132   148.342362 60423.288094
+       3    fixed 285  0.308772    0.656140    0.035088        266.504260     1143.973063   192.617043 72208.784509
+       3 adaptive 285  0.561404    0.354386    0.084211        524.072063     1019.822721   189.066598 87928.260806
+> report_netback.py
+ horizon   method   n  coverage  lower_miss  upper_miss  mean_width_usd_t  interval_score  central_mae  central_mse  baseline_mse  central_mse_ratio
+       1    fixed 287  0.658537    0.195122    0.146341        187.439476      599.570512   105.129629 39604.164549  77828.157301           0.508867
+       1 adaptive 287  0.797909    0.073171    0.128920        317.534742      594.424690   105.308116 39966.659967  77828.157301           0.513524
+       2    fixed 286  0.384615    0.545455    0.069930        200.383601      851.055610   149.965650 53614.000006  60249.365460           0.889868
+       2 adaptive 286  0.660839    0.244755    0.094406        366.933810      714.224132   148.342362 60423.288094  60249.365460           1.002887
+       3    fixed 285  0.308772    0.656140    0.035088        266.504260     1143.973063   192.617043 72208.784509  86840.122118           0.831514
+       3 adaptive 285  0.561404    0.354386    0.084211        524.072063     1019.822721   189.066598 87928.260806  86840.122118           1.012530
+logistics_scenario  status   
+base                estimated    63
+higher_risk_wait    estimated    63
+hormuz_closed       blocked      30
+                    estimated    33
+red_sea_bypass      estimated    63
+> -m unittest discover -s tests -v
+test_no_holdout_targets (test_cif_model.ModelDataTests.test_no_holdout_targets) ... ok
+test_trade_lag (test_cif_model.ModelDataTests.test_trade_lag) ... ok
+test_holdout (test_download_cif.DownloadTests.test_holdout) ... ok
+test_resume_and_partial (test_download_cif.DownloadTests.test_resume_and_partial) ... [1/2] 202301: 1 rows
+{
+  "data_source": "https://comtradeapi.un.org/public/v1/preview/C/M/HS",
+  "start": "2023-01",
+  "end": "2023-02",
+  "query_count": 2,
+  "completed_months": [
+    "202301"
+  ],
+  "raw_rows": 1,
+  "valid_cif_rows": 1,
+  "all_downloaded": false,
+  "holdout_excluded": true
+}
+[1/2] 202301: cached
+[2/2] 202302: 0 rows
+{
+  "data_source": "https://comtradeapi.un.org/public/v1/preview/C/M/HS",
+  "start": "2023-01",
+  "end": "2023-02",
+  "query_count": 2,
+  "completed_months": [
+    "202301",
+    "202302"
+  ],
+  "raw_rows": 1,
+  "valid_cif_rows": 1,
+  "all_downloaded": true,
+  "holdout_excluded": true
+}
+ok
+test_validate (test_download_cif.DownloadTests.test_validate) ... ok
+test_all_supported_external_routes (test_final_integration.EndToEnd.test_all_supported_external_routes) ... ok
+test_db_actual_roundtrip (test_final_integration.EndToEnd.test_db_actual_roundtrip) ... ok
+test_direct_bad_inputs (test_final_integration.EndToEnd.test_direct_bad_inputs) ... ok
+test_http_actual (test_final_integration.EndToEnd.test_http_actual) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+ok
+test_bypass (test_logistics_service.LogisticsTests.test_bypass) ... ok
+test_closed_hormuz (test_logistics_service.LogisticsTests.test_closed_hormuz) ... ok
+test_invalid (test_logistics_service.LogisticsTests.test_invalid) ... ok
+test_market_no_future (test_logistics_service.LogisticsTests.test_market_no_future) ... ok
+test_monthly (test_logistics_service.LogisticsTests.test_monthly) ... ok
+test_netback (test_logistics_service.LogisticsTests.test_netback) ... ok
+test_routes (test_logistics_service.LogisticsTests.test_routes) ... ok
+test_api_internal (test_netback_service.NetbackTests.test_api_internal) ... ok
+test_blocked (test_netback_service.NetbackTests.test_blocked) ... ok
+test_calibration_no_leakage (test_netback_service.NetbackTests.test_calibration_no_leakage) ... ok
+test_external_only_explicit (test_netback_service.NetbackTests.test_external_only_explicit) ... ok
+test_factory_margin (test_netback_service.NetbackTests.test_factory_margin) ... ok
+test_incomplete_and_invalid (test_netback_service.NetbackTests.test_incomplete_and_invalid) ... ok
+test_report_and_schema (test_netback_service.NetbackTests.test_report_and_schema) ... ok
+test_conflicting_duplicates (test_prepare_cif.CIFTests.test_conflicting_duplicates) ... ok
+test_correct_units_and_missing (test_prepare_cif.CIFTests.test_correct_units_and_missing) ... ok
+test_no_primary_value_fallback (test_prepare_cif.CIFTests.test_no_primary_value_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 2.026s
+
+OK
+{
+  "raw_months": 102,
+  "raw_rows": 1610,
+  "route_months": 2652,
+  "valid_prices": 1557,
+  "usable_prices": 1525,
+  "last_label_month": "2023-09",
+  "raw_cache_matches_processed": true,
+  "validation_rows_by_horizon": {
+    "1": 287,
+    "2": 286,
+    "3": 285
+  },
+  "point_mse_ratio": {
+    "1": 0.5093883492184145,
+    "2": 0.7326796739829123,
+    "3": 0.6013596764748195
+  },
+  "adaptive_coverage": {
+    "1": 0.7979094076655052,
+    "2": 0.6608391608391608,
+    "3": 0.5614035087719298
+  },
+  "adaptive_p50_mse_ratio": {
+    "1": 0.5135244280934365,
+    "2": 1.0028867131184025,
+    "3": 1.012530368005168
+  },
+  "demonstration_routes": 21,
+  "scenario_rows": 252,
+  "blocked_rows": 30,
+  "holdout_labels_used": false,
+  "full_rebuild": true
+}

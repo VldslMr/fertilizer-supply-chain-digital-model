@@ -1,0 +1,2 @@
+snapshot_id,description,hire_period_start,hire_period_end,pricing_mode
+historical_q1_2026_v1,Историческая модель: средние ставки найма за Q1 2026; топливо 03-05.02.2026; портовые и канальные допущения,2026-01-01,2026-03-31,historical_snapshot

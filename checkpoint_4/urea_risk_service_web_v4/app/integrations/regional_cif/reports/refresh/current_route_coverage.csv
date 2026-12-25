@@ -1,0 +1,27 @@
+origin_country,dest_country,origin,dest,distance_nm,via_hormuz,via_suez,via_bab_el_mandeb,forecast_mode
+Qatar,Brazil,Mesaieed (QA),Paranagua (BR),8499,True,False,False,regional_cif_from_lisa
+Qatar,India,Mesaieed (QA),Kandla (IN),1129,True,False,False,regional_cif_from_lisa
+Qatar,USA,Mesaieed (QA),New Orleans (US),9541,True,True,True,global_fob_proxy
+Qatar,Australia,Mesaieed (QA),Geelong (AU),6814,True,False,False,regional_cif_from_lisa
+Qatar,Belgium,Mesaieed (QA),Antwerp (BE),6437,True,True,True,global_fob_proxy
+Qatar,Thailand,Mesaieed (QA),Laem Chabang (TH),4477,True,False,False,global_fob_proxy
+Saudi Arabia,Brazil,Jubail (SA),Paranagua (BR),8585,True,False,False,regional_cif_from_lisa
+Saudi Arabia,India,Jubail (SA),Kandla (IN),1216,True,False,False,regional_cif_from_lisa
+Saudi Arabia,USA,Jubail (SA),New Orleans (US),9628,True,True,True,regional_cif_from_lisa
+Saudi Arabia,Australia,Jubail (SA),Geelong (AU),6901,True,False,False,regional_cif_from_lisa
+Saudi Arabia,Belgium,Jubail (SA),Antwerp (BE),6524,True,True,True,global_fob_proxy
+Saudi Arabia,Thailand,Jubail (SA),Laem Chabang (TH),4564,True,False,False,global_fob_proxy
+Oman,Brazil,Sur (OM),Paranagua (BR),7891,False,False,False,regional_cif_from_lisa
+Oman,India,Sur (OM),Kandla (IN),623,False,False,False,regional_cif_from_lisa
+Oman,USA,Sur (OM),New Orleans (US),8933,False,True,True,regional_cif_from_lisa
+Oman,Australia,Sur (OM),Geelong (AU),6206,False,False,False,regional_cif_from_lisa
+Oman,Belgium,Sur (OM),Antwerp (BE),5829,False,True,True,global_fob_proxy
+Oman,Thailand,Sur (OM),Laem Chabang (TH),3869,False,False,False,regional_cif_from_lisa
+Egypt,Belgium,Damietta (EG),Antwerp (BE),3282,False,False,False,regional_cif_from_lisa
+Egypt,USA,Damietta (EG),New Orleans (US),6385,False,False,False,regional_cif_from_lisa
+Egypt,Brazil,Damietta (EG),Paranagua (BR),6513,False,False,False,global_fob_proxy
+Egypt,India,Damietta (EG),Kandla (IN),3147,False,True,True,regional_cif_from_lisa
+Russia,Belgium,Ust-Luga (RU),Antwerp (BE),1284,False,False,False,regional_cif_from_lisa
+Russia,USA,Ust-Luga (RU),New Orleans (US),5613,False,False,False,regional_cif_from_lisa
+Russia,Brazil,Ust-Luga (RU),Paranagua (BR),6805,False,False,False,regional_cif_from_lisa
+Russia,India,Ust-Luga (RU),Kandla (IN),7587,False,True,True,regional_cif_from_lisa

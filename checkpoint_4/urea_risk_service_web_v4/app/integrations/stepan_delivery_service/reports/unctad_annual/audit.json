@@ -1,0 +1,52 @@
+{
+  "source_sha256": "55045e0bcb006f24e741a523a9f4ad6f1885669863cd5a46a37a73f9b1a9dcc0",
+  "raw_rows": 4631,
+  "raw_columns": 182,
+  "unique_origin_labels": 171,
+  "unique_destination_labels": 168,
+  "annual_grid_rows": 27786,
+  "non_null_published_rates": 16274,
+  "positive_published_rates": 16260,
+  "usable_positive_annual_references": 16215,
+  "usable_source_flags": {
+    "Experimental": 14584,
+    "Estimated": 1631
+  },
+  "route_count": 33,
+  "route_year_grid_rows": 198,
+  "project_annual_reference_routes": 29,
+  "project_annual_reference_route_years": 167,
+  "monthly_ml_covered_routes": 19,
+  "new_annual_only_routes": 11,
+  "new_annual_only_route_years": 63,
+  "new_annual_only_flags": {
+    "Experimental": 63
+  },
+  "combined_any_reference_routes": 30,
+  "still_uncovered": [
+    {
+      "route_id": "643_484_normal",
+      "origin_label": "Russian Federation",
+      "destination_label": "Mexico"
+    },
+    {
+      "route_id": "682_710_normal",
+      "origin_label": "Saudi Arabia",
+      "destination_label": "South Africa"
+    },
+    {
+      "route_id": "634_484_normal",
+      "origin_label": "Qatar",
+      "destination_label": "Mexico"
+    }
+  ],
+  "overlap_diagnostic": {
+    "matched_route_years": 92,
+    "matched_routes": 17,
+    "median_absolute_difference_usd_per_t": 0.3958539018713516,
+    "rows_with_at_least_six_months": 70,
+    "interpretation": "Descriptive agreement only; shared underlying sources and different scope, not independent validation."
+  },
+  "monthly_ml_dataset_changed": false,
+  "purpose": "annual reference, not a monthly label or a verified actual voyage; no API integration"
+}

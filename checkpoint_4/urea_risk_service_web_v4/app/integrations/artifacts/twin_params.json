@@ -1,0 +1,74 @@
+{
+  "model_version": "twin:0.3.0",
+  "time_step_days": 1.0,
+  "description": "Суточная модель доступности завода. Все вероятности и длительности являются синтетическими параметрами первой версии.",
+  "nominal_operating_point": {
+    "catalyst_activity": 1.0,
+    "ammonia_pressure_atm": 217.0,
+    "burner_heat_flux": 6000000.0
+  },
+  "failure_models": {
+    "catalyst_aging": {
+      "annual_event_rate": 0.8,
+      "severity_min": 0.45,
+      "severity_max": 0.60,
+      "degradation_days_min": 10,
+      "degradation_days_max": 20,
+      "default_repair_days": 7.0,
+      "accident_sensor": "NH3_outlet_frac",
+      "accident_threshold": 0.115,
+      "accident_direction": "below"
+    },
+    "heat_loss": {
+      "annual_event_rate": 1.2,
+      "severity_min": 0.30,
+      "severity_max": 0.42,
+      "degradation_days_min": 1,
+      "degradation_days_max": 4,
+      "default_repair_days": 2.0,
+      "accident_sensor": "T_reformer_out",
+      "accident_threshold": 1030.0,
+      "accident_direction": "below"
+    },
+    "pressure_drop": {
+      "annual_event_rate": 1.0,
+      "severity_min": 0.20,
+      "severity_max": 0.30,
+      "degradation_days_min": 1,
+      "degradation_days_max": 3,
+      "default_repair_days": 1.5,
+      "accident_sensor": "Pressure",
+      "accident_threshold": 190.0,
+      "accident_direction": "below"
+    }
+  },
+  "response_grid": {
+    "catalyst_activity": [0.35, 0.45, 0.55, 0.65, 0.75, 0.85, 1.0],
+    "pressure_atm": [140.0, 150.0, 160.0, 170.0, 180.0, 190.0, 200.0, 210.0, 220.0, 230.0, 240.0, 250.0],
+    "burner_heat_flux": [3000000.0, 3500000.0, 4000000.0, 4500000.0, 5000000.0, 5500000.0, 6000000.0, 6500000.0],
+    "outputs": [
+      "urea_potential",
+      "NH3_outlet_frac",
+      "T_reformer_out",
+      "Pressure",
+      "T_bed1",
+      "T_bed2",
+      "T_bed3",
+      "CH4_slip",
+      "Delta_P"
+    ]
+  },
+  "simulation": {
+    "max_events_per_scenario": 20,
+    "accident_path_points": 41,
+    "availability_dtype": "float64"
+  },
+  "warnings": [
+    "Интенсивности сбоев не получены из аварийных журналов завода.",
+    "Длительности развития сбоев и ремонтов являются сценарными допущениями.",
+    "После ремонта модель возвращает завод к исходному режиму.",
+    "Одновременные независимые сбои не моделируются, события внутри сценария не перекрываются.",
+    "Потенциал выпуска из физической сетки нормируется на исходный режим конкретного завода.",
+    "Суточная доступность не является прогнозом модели распознавания сбоев."
+  ]
+}

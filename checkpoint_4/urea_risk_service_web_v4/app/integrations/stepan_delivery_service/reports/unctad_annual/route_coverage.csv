@@ -1,0 +1,34 @@
+route_id,origin_port_id,dest_port_id,origin_label,destination_label,monthly_ml_rows,monthly_ml_covered,annual_reference_years,available_years,missing_years,median_annual_reference_usd_per_t,min_annual_reference_usd_per_t,max_annual_reference_usd_per_t,annual_flags,coverage_type
+784_36_normal,AE_RUWAIS,AUGEX,United Arab Emirates,Australia,85,True,6,2016;2017;2018;2019;2020;2021,,28.5,24.0,46.0,Estimated;Experimental,monthly_and_annual
+634_76_normal,QAMES,BRPNG,Qatar,Brazil,196,True,6,2016;2017;2018;2019;2020;2021,,17.0,14.0,29.0,Estimated,monthly_and_annual
+512_699_normal,OM_SUR_PROXY,INIXY,Oman,India,0,False,6,2016;2017;2018;2019;2020;2021,,18.0,15.0,64.0,Experimental,annual_reference_only
+566_76_normal,NGONN,BRPNG,Nigeria,Brazil,122,True,6,2016;2017;2018;2019;2020;2021,,16.0,14.0,29.0,Estimated,monthly_and_annual
+512_76_normal,OM_SUR_PROXY,BRPNG,Oman,Brazil,123,True,6,2016;2017;2018;2019;2020;2021,,18.5,12.0,22.0,Estimated,monthly_and_annual
+512_792_normal,OM_SUR_PROXY,TRMER,Oman,Turkiye,88,True,4,2016;2019;2020;2021,2017;2018,16.5,12.0,28.0,Estimated;Experimental,monthly_and_annual
+643_76_normal,RUULU,BRPNG,Russian Federation,Brazil,320,True,6,2016;2017;2018;2019;2020;2021,,21.5,17.0,33.0,Estimated,monthly_and_annual
+458_36_normal,MYBTU,AUGEX,Malaysia,Australia,79,True,6,2016;2017;2018;2019;2020;2021,,24.0,21.0,48.0,Estimated;Experimental,monthly_and_annual
+818_251_normal,EGDAM,FRLEH,Egypt,France,0,False,6,2016;2017;2018;2019;2020;2021,,27.0,19.0,49.0,Experimental,annual_reference_only
+818_792_normal,EGDAM,TRMER,Egypt,Turkiye,134,True,6,2016;2017;2018;2019;2020;2021,,8.0,6.0,26.0,Estimated;Experimental,monthly_and_annual
+818_724_normal,EGDAM,ESCAR,Egypt,Spain,0,False,6,2016;2017;2018;2019;2020;2021,,25.5,23.0,61.0,Experimental,annual_reference_only
+360_608_normal,IDBXT,PHMNL,Indonesia,Philippines,0,False,6,2016;2017;2018;2019;2020;2021,,25.5,22.0,44.0,Experimental,annual_reference_only
+643_484_normal,RUULU,MXVER,Russian Federation,Mexico,0,False,0,,2016;2017;2018;2019;2020;2021,,,,,uncovered
+12_76_normal,DZAZW,BRPNG,Algeria,Brazil,118,True,6,2016;2017;2018;2019;2020;2021,,19.0,12.0,33.0,Estimated,monthly_and_annual
+862_76_normal,VEPBL,BRPNG,Venezuela (Bolivarian Rep. of),Brazil,160,True,5,2016;2017;2018;2020;2021,2019,24.0,15.0,43.0,Estimated,monthly_and_annual
+643_276_normal,RUULU,DEHAM,Russian Federation,Germany,0,False,6,2016;2017;2018;2019;2020;2021,,27.0,25.0,59.0,Experimental,annual_reference_only
+12_251_normal,DZAZW,FRLEH,Algeria,France,0,False,6,2016;2017;2018;2019;2020;2021,,23.5,18.0,43.0,Experimental,annual_reference_only
+682_710_normal,SAJUB,ZARCB,Saudi Arabia,South Africa,0,False,0,,2016;2017;2018;2019;2020;2021,,,,,uncovered
+528_826_normal,NLRTM,GBIMM,Netherlands (Kingdom of the),United Kingdom,0,False,3,2016;2018;2021,2017;2019;2020,28.0,19.0,40.0,Experimental,annual_reference_only
+818_642_normal,EGDAM,ROCND,Egypt,Romania,41,True,6,2016;2017;2018;2019;2020;2021,,23.0,20.0,51.0,Experimental,monthly_and_annual
+360_699_normal,IDBXT,INIXY,Indonesia,India,0,False,6,2016;2017;2018;2019;2020;2021,,30.0,27.0,61.0,Experimental,annual_reference_only
+634_484_normal,QAMES,MXVER,Qatar,Mexico,0,False,0,,2016;2017;2018;2019;2020;2021,,,,,uncovered
+643_792_normal,RUULU,TRMER,Russian Federation,Turkiye,127,True,6,2016;2017;2018;2019;2020;2021,,15.0,11.0,26.0,Estimated;Experimental,monthly_and_annual
+512_36_normal,OM_SUR_PROXY,AUGEX,Oman,Australia,27,True,5,2016;2017;2018;2020;2021,2019,33.0,23.0,69.0,Estimated;Experimental,monthly_and_annual
+634_36_normal,QAMES,AUGEX,Qatar,Australia,93,True,6,2016;2017;2018;2019;2020;2021,,27.5,24.0,49.0,Estimated;Experimental,monthly_and_annual
+682_36_normal,SAJUB,AUGEX,Saudi Arabia,Australia,85,True,6,2016;2017;2018;2019;2020;2021,,30.0,24.0,58.0,Estimated;Experimental,monthly_and_annual
+682_76_normal,SAJUB,BRPNG,Saudi Arabia,Brazil,103,True,0,,2016;2017;2018;2019;2020;2021,,,,,monthly_only
+360_36_normal,IDBXT,AUGEX,Indonesia,Australia,61,True,6,2016;2017;2018;2019;2020;2021,,37.0,23.0,54.0,Estimated;Experimental,monthly_and_annual
+643_842_normal,RUULU,USMSY,Russian Federation,United States of America,156,True,6,2016;2017;2018;2019;2020;2021,,28.5,26.0,58.0,Experimental,monthly_and_annual
+156_699_normal,CNTAO,INIXY,China,India,0,False,6,2016;2017;2018;2019;2020;2021,,28.0,23.0,68.0,Experimental,annual_reference_only
+643_699_normal,RUULU,INIXY,Russian Federation,India,0,False,6,2016;2017;2018;2019;2020;2021,,35.5,33.0,68.0,Experimental,annual_reference_only
+634_842_normal,QAMES,USMSY,Qatar,United States of America,151,True,6,2016;2017;2018;2019;2020;2021,,34.0,24.0,67.0,Experimental,monthly_and_annual
+682_764_normal,SAJUB,THLCH,Saudi Arabia,Thailand,0,False,6,2016;2017;2018;2019;2020;2021,,34.5,28.0,57.0,Experimental,annual_reference_only
