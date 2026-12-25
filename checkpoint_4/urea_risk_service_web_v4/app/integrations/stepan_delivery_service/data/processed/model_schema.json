@@ -1,0 +1,53 @@
+{
+  "target": "cost_usd_per_t",
+  "unit": "USD per metric tonne; combined import transport charge proxy",
+  "feature_columns": [
+    "origin_code",
+    "dest_code",
+    "origin_region",
+    "dest_region",
+    "distance_nm",
+    "month_of_year",
+    "brent_usd_bbl_lag2",
+    "crude_avg_usd_bbl_lag2",
+    "coal_australia_usd_t_lag2",
+    "gas_us_usd_mmbtu_lag2",
+    "gas_europe_usd_mmbtu_lag2",
+    "urea_usd_t_lag2",
+    "gscpi_lag2"
+  ],
+  "categorical_features": [
+    "origin_code",
+    "dest_code",
+    "origin_region",
+    "dest_region"
+  ],
+  "metadata_not_predictors": [
+    "observation_id",
+    "month",
+    "source",
+    "target_type",
+    "route_match_type",
+    "reference_route_id",
+    "origin_country",
+    "dest_country",
+    "weight_t",
+    "un_is_reported",
+    "un_is_aggregate",
+    "rate_review_flag"
+  ],
+  "time_split_column": "month",
+  "forbidden_predictors": [
+    "cost_usd_per_t",
+    "charges_usd",
+    "freight_usd",
+    "insurance_usd",
+    "cif_usd",
+    "fob_usd",
+    "customs_value_usd",
+    "weight_t",
+    "freight_only_usd_per_t",
+    "insurance_usd_per_t"
+  ],
+  "warning": "Reference distance is not observed port-to-port distance; lags use latest available historical revisions, not point-in-time vintage data."
+}

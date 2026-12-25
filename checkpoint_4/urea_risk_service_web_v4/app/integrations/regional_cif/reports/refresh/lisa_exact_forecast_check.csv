@@ -1,0 +1,4 @@
+as_of,target_month,horizon,p10,p50,p90,model_version,integrated_p10,integrated_p50,integrated_p90,all_exact
+2026-11-01,2026-12-01,1,333.5,399.5,431.5,ridge_h1,333.5,399.5,431.5,True
+2026-11-01,2027-01-01,2,298.5,383.7,430.9,rf_h2,298.5,383.7,430.9,True
+2026-11-01,2027-02-01,3,298.8,366.3,447.6,rf_h3,298.8,366.3,447.6,True

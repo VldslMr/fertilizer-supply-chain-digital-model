@@ -1,0 +1,989 @@
+origin,dest,date,netWgt,cifvalue,tonnes,cif_usd_t,reported,isNetWgtEstimated,isReported,isAggregate,low_volume_flag,api_month_downloaded
+Damietta (EG),Antwerp (BE),2023-10-01,12151363.0,5254738.178,12151.363,432.4402273226469,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2023-10-01,47250000.0,19186344.205,47250.0,406.0601948148148,True,False,False,True,False,True
+Damietta (EG),New Orleans (US),2023-10-01,47993000.0,22452378.0,47993.0,467.82609963953075,True,False,True,False,False,True
+Damietta (EG),Paranagua (BR),2023-10-01,,,,,False,,,,False,True
+Jubail (SA),Antwerp (BE),2023-10-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2023-10-01,31121520.0,12826068.352,31121.52,412.1285962896414,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2023-10-01,37630000.0,15310309.597,37630.0,406.864459128355,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2023-10-01,40448800.0,18187031.406,40448.8,449.63092615850155,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2023-10-01,73820000.0,28641894.0,73820.0,387.99639664047686,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2023-10-01,49825416.0,18513110.0,49825.416,371.55956710928416,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2023-10-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2023-10-01,32479620.0,13698418.349,32479.62,421.754267722344,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2023-10-01,55050000.0,22952740.346,55050.0,416.94351218891916,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2023-10-01,24597700.0,10343773.826,24597.7,420.51792752980964,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2023-10-01,49500000.0,20703657.0,49500.0,418.25569696969694,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2023-10-01,213595156.0,87826702.0,213595.156,411.1830232704341,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2023-10-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2023-10-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2023-10-01,216508000.0,88034592.716,216508.0,406.6112694034401,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2023-10-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2023-10-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2023-10-01,98645112.0,36818449.0,98645.112,373.2414942161554,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2023-10-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2023-10-01,141870000.0,57294549.552,141870.0,403.8524674138296,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2023-10-01,113440000.0,42414796.0,113440.0,373.8962976022567,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2023-10-01,63837193.0,23871683.0,63837.193,373.94631371088013,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2023-11-01,16740975.78,7565359.0,16740.97578,451.9066928606476,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2023-11-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2023-11-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2023-11-01,,,,,False,,,,False,True
+Jubail (SA),Antwerp (BE),2023-11-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2023-11-01,935063.0,392266.82,935.063,419.5084395382985,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2023-11-01,68004000.0,27562242.973,68004.0,405.3032611758132,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2023-11-01,40532100.0,18312723.316,40532.1,451.80790820115413,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2023-11-01,41173000.0,18695700.0,41173.0,454.07670075049185,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2023-11-01,32246032.0,13125765.0,32246.032,407.0505481108497,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2023-11-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2023-11-01,,,,,False,,,,False,True
+Mesaieed (QA),Kandla (IN),2023-11-01,99000000.0,40205453.695,99000.0,406.11569388888887,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2023-11-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2023-11-01,99115000.0,39128264.0,99115.0,394.7764112394693,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2023-11-01,152703843.0,62875822.0,152703.843,411.75009590295645,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2023-11-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2023-11-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2023-11-01,242272200.0,97683408.768,242272.2,403.1969362064653,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2023-11-01,30104600.0,13276196.954,30104.6,441.0022705500156,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2023-11-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2023-11-01,177176627.0,68113622.0,177176.627,384.4390942152883,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2023-11-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2023-11-01,148672200.0,59653408.718,148672.2,401.24117836421334,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2023-11-01,113567000.0,43927959.0,113567.0,386.8021432282265,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2023-11-01,26117820.0,9981287.0,26117.82,382.16386359964196,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2023-12-01,559572.0,234122.557,559.572,418.39576855167877,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2023-12-01,44800000.0,18139306.196,44800.0,404.8952275892857,True,False,False,True,False,True
+Damietta (EG),New Orleans (US),2023-12-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2023-12-01,,,,,False,,,,False,True
+Jubail (SA),Antwerp (BE),2023-12-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2023-12-01,612000.0,352576.467,612.0,576.1053382352941,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2023-12-01,147115000.0,59963832.208,147115.0,407.59835644223904,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2023-12-01,90000.0,46813.499,90.0,520.149988888889,True,False,False,True,True,True
+Jubail (SA),New Orleans (US),2023-12-01,60500000.0,20950601.0,60500.0,346.2909256198347,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2023-12-01,6831200.0,3131460.0,6831.2,458.40555100128825,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2023-12-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2023-12-01,,,,,False,,,,False,True
+Mesaieed (QA),Kandla (IN),2023-12-01,32411000.0,10937891.595,32411.0,337.4746720249298,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2023-12-01,20551100.0,7176225.247,20551.1,349.189349815825,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2023-12-01,94035000.0,34698087.0,94035.0,368.99119476790554,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2023-12-01,55200306.0,21746835.0,55200.306,393.9622182529206,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2023-12-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2023-12-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2023-12-01,245776000.0,87354943.956,245776.0,355.425037253434,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2023-12-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2023-12-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2023-12-01,369888421.0,134598570.0,369888.421,363.88965525363125,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2023-12-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2023-12-01,369598000.0,149353763.352,369598.0,404.0978667417031,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2023-12-01,65116000.0,24113064.0,65116.0,370.30935561152404,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2023-12-01,57204780.0,22019107.0,57204.78,384.91725691454457,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2024-01-01,,,,,False,,,,False,True
+Damietta (EG),Kandla (IN),2024-01-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2024-01-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2024-01-01,,,,,False,,,,False,True
+Jubail (SA),Antwerp (BE),2024-01-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2024-01-01,22822186.0,9135391.43,22822.186,400.2855567823345,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2024-01-01,27500200.0,9265923.481,27500.2,336.94022156202504,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2024-01-01,137092000.0,54737813.565,137092.0,399.27795615353193,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2024-01-01,180000.0,139400.0,180.0,774.4444444444445,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2024-01-01,43472400.0,14369503.0,43472.4,330.54312621341353,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2024-01-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2024-01-01,31035970.0,11128093.493,31035.97,358.55471870220265,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2024-01-01,,,,,False,,,,False,True
+Mesaieed (QA),Laem Chabang (TH),2024-01-01,14905800.0,5417658.27,14905.8,363.4597451998551,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2024-01-01,140075000.0,43423786.0,140075.0,310.0038265215063,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2024-01-01,163490980.0,62089474.0,163490.98,379.7730859525094,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2024-01-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2024-01-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2024-01-01,109999000.0,36505518.962,109999.0,331.87137121246553,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2024-01-01,16500600.0,6885980.14,16500.6,417.3169545349866,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2024-01-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2024-01-01,101593140.0,31185669.0,101593.14,306.96628729065765,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2024-01-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2024-01-01,251641000.0,101291654.892,251641.0,402.52444908421126,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2024-01-01,116108000.0,43663791.0,116108.0,376.06186481551657,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2024-01-01,36555889.0,14653504.0,36555.889,400.8520761182965,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2024-02-01,2562000.0,1022285.675,2562.0,399.01860850897737,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2024-02-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2024-02-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2024-02-01,,,,,False,,,,False,True
+Jubail (SA),Antwerp (BE),2024-02-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2024-02-01,21623593.0,8559884.016,21623.593,395.85854284253315,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2024-02-01,,228118.284,,,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2024-02-01,91112200.0,31893755.499,91112.2,350.0492304982209,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2024-02-01,107738000.0,36510079.0,107738.0,338.8783808869665,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2024-02-01,1257754.0,518490.0,1257.754,412.2348249339696,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2024-02-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2024-02-01,,,,,False,,,,False,True
+Mesaieed (QA),Kandla (IN),2024-02-01,31190000.0,11295774.701,31190.0,362.16013789676174,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2024-02-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2024-02-01,49500000.0,15741999.0,49500.0,318.0201818181818,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2024-02-01,34086930.0,12389578.0,34086.93,363.47004555705075,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2024-02-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2024-02-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2024-02-01,96144500.0,34717491.071,96144.5,361.0970057673606,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2024-02-01,30050400.0,10472380.782,30050.4,348.4938896653622,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2024-02-01,98965000.0,34874099.0,98965.0,352.38820795230635,True,False,True,False,False,True
+Sur (OM),Paranagua (BR),2024-02-01,63515400.0,23078793.0,63515.4,363.35743772376463,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2024-02-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2024-02-01,,,,,False,,,,False,True
+Ust-Luga (RU),New Orleans (US),2024-02-01,208349000.0,72447744.0,208349.0,347.72302242871336,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2024-02-01,69884790.0,25970614.0,69884.79,371.62040552744025,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2024-03-01,11741100.31,5056504.661,11741.10031,430.66701820896037,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2024-03-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2024-03-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2024-03-01,,,,,False,,,,False,True
+Jubail (SA),Antwerp (BE),2024-03-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2024-03-01,102432260.0,39575225.801,102432.26,386.35509751517736,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2024-03-01,28004000.0,11165217.988,28004.0,398.7008280245679,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2024-03-01,107008000.0,41600090.081,107008.0,388.75682267680924,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2024-03-01,57539000.0,18045822.0,57539.0,313.6276612384643,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2024-03-01,,,,,False,,,,False,True
+Mesaieed (QA),Antwerp (BE),2024-03-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2024-03-01,49500000.0,20205023.741,49500.0,408.1822977979798,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2024-03-01,28001300.0,10765798.507,28001.3,384.4749531986015,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2024-03-01,38538200.0,9258848.131,38538.2,240.2511827485456,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2024-03-01,141958000.0,44864824.0,141958.0,316.0429422787021,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2024-03-01,60613750.0,23662368.0,60613.75,390.37954259553317,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2024-03-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2024-03-01,67673700.0,27545289.494,67673.7,407.03093659723055,True,False,False,True,False,True
+Sur (OM),Kandla (IN),2024-03-01,19990300.0,8276430.157,19990.3,414.0223086697048,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2024-03-01,41124703.0,17320967.393,41124.703,421.1815801563357,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2024-03-01,109611000.0,40119036.0,109611.0,366.01286367244165,True,False,True,False,False,True
+Sur (OM),Paranagua (BR),2024-03-01,63954500.0,22723414.0,63954.5,355.305944069612,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2024-03-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2024-03-01,201150500.0,66051820.172,201150.5,328.37015156313305,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2024-03-01,144078000.0,55892413.0,144078.0,387.93162731298327,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2024-03-01,7426160.0,3136953.0,7426.16,422.41925840542086,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2024-04-01,1678012.01,667526.981,1678.01201,397.8082260567373,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2024-04-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2024-04-01,44400000.0,18136400.0,44400.0,408.47747747747746,True,False,True,False,False,True
+Damietta (EG),Paranagua (BR),2024-04-01,934000.0,494710.0,934.0,529.6680942184154,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2024-04-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2024-04-01,62592879.0,25044540.818,62592.879,400.1180520550908,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2024-04-01,1008000.0,478691.724,1008.0,474.89258333333333,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2024-04-01,56875000.0,23023385.591,56875.0,404.80677962197797,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2024-04-01,441000.0,314625.0,441.0,713.4353741496599,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2024-04-01,,,,,False,,,,False,True
+Mesaieed (QA),Antwerp (BE),2024-04-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2024-04-01,31016440.0,13396553.085,31016.44,431.917817937842,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2024-04-01,36000000.0,12598995.031,36000.0,349.97208419444445,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2024-04-01,66479200.0,27462362.036,66479.2,413.0970594712331,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2024-04-01,227652000.0,88618675.0,227652.0,389.27255196528034,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2024-04-01,90911400.0,33889516.0,90911.4,372.7752075097293,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2024-04-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2024-04-01,200024650.0,82944509.661,200024.65,414.6714400500138,True,False,False,True,False,True
+Sur (OM),Kandla (IN),2024-04-01,208977000.0,72855405.567,208977.0,348.6288231097202,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2024-04-01,5655180.0,2252497.013,5655.18,398.30686432615755,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2024-04-01,54135000.0,18808664.0,54135.0,347.43999261106495,True,False,True,False,False,True
+Sur (OM),Paranagua (BR),2024-04-01,72297650.0,23499185.0,72297.65,325.0338703955108,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2024-04-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2024-04-01,139700000.0,45814649.093,139700.0,327.95024404438084,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2024-04-01,292367000.0,106311762.0,292367.0,363.62435568993766,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2024-04-01,43112920.0,17360619.0,43112.92,402.6778747530903,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2024-05-01,11104219.16,4055988.297,11104.21916,365.26551201462416,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2024-05-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2024-05-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2024-05-01,600000.0,324000.0,600.0,540.0,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2024-05-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2024-05-01,87026201.0,34227846.323,87026.201,393.30507283662763,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2024-05-01,,,,,False,,,,False,True
+Jubail (SA),Laem Chabang (TH),2024-05-01,69409600.0,27311530.145,69409.6,393.4834683530808,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2024-05-01,38109000.0,15696395.0,38109.0,411.88157653047836,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2024-05-01,,,,,False,,,,False,True
+Mesaieed (QA),Antwerp (BE),2024-05-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2024-05-01,122650100.0,48551323.351,122650.1,395.85229323905975,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2024-05-01,29078000.0,9004858.375,29078.0,309.6794268863058,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2024-05-01,11500000.0,3783788.476,11500.0,329.0250848695652,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2024-05-01,95623000.0,37474105.0,95623.0,391.8942618407705,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2024-05-01,111042244.0,35983282.0,111042.244,324.05038572527405,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2024-05-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2024-05-01,84532920.0,35750350.144,84532.92,422.91630460653676,True,False,False,True,False,True
+Sur (OM),Kandla (IN),2024-05-01,221572000.0,71861875.179,221572.0,324.32742033740726,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2024-05-01,62575800.0,23737071.925,62575.8,379.3330956216301,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2024-05-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2024-05-01,128569760.0,37354049.0,128569.76,290.5352627242985,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2024-05-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2024-05-01,99170000.0,32983045.812,99170.0,332.5909631138449,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2024-05-01,166635000.0,58720854.0,166635.0,352.392078494914,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2024-05-01,53942340.0,22015314.0,53942.34,408.1267887155062,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2024-06-01,15606883.5,4896939.312,15606.8835,313.76791606088426,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2024-06-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2024-06-01,77312000.0,34222917.0,77312.0,442.6598328849338,True,False,True,False,False,True
+Damietta (EG),Paranagua (BR),2024-06-01,1552000.0,707185.0,1552.0,455.6604381443299,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2024-06-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2024-06-01,197535798.1,64361423.325,197535.79809999999,325.8215672503971,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2024-06-01,27847000.0,8854327.759,27847.0,317.96343444536217,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2024-06-01,108156000.0,35891192.391,108156.0,331.8465216076778,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2024-06-01,91338000.0,29264102.0,91338.0,320.3935054413278,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2024-06-01,42004500.0,13076408.0,42004.5,311.30969300908237,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2024-06-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2024-06-01,186386340.0,62187425.107,186386.34,333.6479760641257,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2024-06-01,31500000.0,10869806.306,31500.0,345.07321606349205,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2024-06-01,68674600.0,23041024.536,68674.6,335.510138187918,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2024-06-01,49663000.0,17913554.0,49663.0,360.7022129150474,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2024-06-01,87948960.0,28797887.0,87948.96,327.4386303146734,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2024-06-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2024-06-01,68863700.0,23392669.838,68863.7,339.6952216915443,True,False,False,True,False,True
+Sur (OM),Kandla (IN),2024-06-01,197388900.0,65455496.311,197388.9,331.6067737902182,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2024-06-01,58263200.0,21831782.574,58263.2,374.7096378846339,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2024-06-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2024-06-01,143797840.0,45895020.0,143797.84,319.16348673943924,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2024-06-01,6308035.0,2050396.425,6308.035,325.04518839860594,True,False,True,False,False,True
+Ust-Luga (RU),Kandla (IN),2024-06-01,102620000.0,35212279.073,102620.0,343.1327136328201,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2024-06-01,20775000.0,6370446.0,20775.0,306.64,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2024-06-01,120771180.0,40827564.0,120771.18,338.05717556125563,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2024-07-01,4293992.0,1598145.814,4293.992,372.18183312870633,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2024-07-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2024-07-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2024-07-01,77063710.0,26699205.0,77063.71,346.4562632658095,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2024-07-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2024-07-01,68884640.0,25172533.299,68884.64,365.4302802337357,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2024-07-01,,,,,False,,,,False,True
+Jubail (SA),Laem Chabang (TH),2024-07-01,248031000.0,80648665.978,248031.0,325.15558933359137,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2024-07-01,180000.0,135800.0,180.0,754.4444444444445,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2024-07-01,26264800.0,8230694.0,26264.8,313.3735646188054,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2024-07-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2024-07-01,36409760.0,13733675.296,36409.76,377.1976331620972,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2024-07-01,40355900.0,15487293.756,40355.9,383.76777016495726,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2024-07-01,33969400.0,12362285.872,33969.4,363.9241750516641,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2024-07-01,,,,,False,,,,False,True
+Mesaieed (QA),Paranagua (BR),2024-07-01,87443400.0,31299132.0,87443.4,357.9358991073083,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2024-07-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2024-07-01,42031000.0,16398466.803,42031.0,390.1517166615117,True,False,False,True,False,True
+Sur (OM),Kandla (IN),2024-07-01,123842800.0,43596871.314,123842.8,352.0339601010313,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2024-07-01,79330600.0,26780616.59,79330.6,337.58242834416984,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2024-07-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2024-07-01,53500800.0,17998703.0,53500.8,336.4193245708475,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2024-07-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2024-07-01,,,,,False,,,,False,True
+Ust-Luga (RU),New Orleans (US),2024-07-01,108686000.0,32648597.0,108686.0,300.39376736654214,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2024-07-01,148944850.0,50375615.0,148944.85,338.2165613648273,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2024-08-01,10441540.0,4286500.289,10441.54,410.5237626825161,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2024-08-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2024-08-01,20000.0,10240.0,20.0,512.0,True,False,True,False,True,True
+Damietta (EG),Paranagua (BR),2024-08-01,4218000.0,1933945.0,4218.0,458.49810336652445,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2024-08-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2024-08-01,33693150.0,13174585.118,33693.15,391.0167235179851,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2024-08-01,35268000.0,13232120.49,35268.0,375.1877194624022,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2024-08-01,100740000.0,37436531.299,100740.0,371.615359330951,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2024-08-01,55642000.0,17415946.0,55642.0,313.0,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2024-08-01,46713100.0,15233426.0,46713.1,326.10608159167344,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2024-08-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2024-08-01,40361310.0,15775113.318,40361.31,390.84740604306455,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2024-08-01,47250000.0,17486459.524,47250.0,370.08379944973547,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2024-08-01,47401200.0,18067794.615,47401.2,381.1674517733728,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2024-08-01,84551000.0,27931017.0,84551.0,330.34519993849864,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2024-08-01,131901180.0,47308016.0,131901.18,358.66256844707533,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2024-08-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2024-08-01,30334000.0,9455369.189,30334.0,311.7086170303949,True,False,False,True,False,True
+Sur (OM),Kandla (IN),2024-08-01,279040000.0,101336268.395,279040.0,363.1603655210722,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2024-08-01,63739000.0,22207563.98,63739.0,348.4140632893519,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2024-08-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2024-08-01,194082379.0,64773703.0,194082.379,333.7433482304955,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2024-08-01,6601685.0,2384525.737,6601.685,361.1995629903578,True,False,True,False,False,True
+Ust-Luga (RU),Kandla (IN),2024-08-01,416000.0,174349.616,416.0,419.1096538461539,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2024-08-01,5289000.0,1986684.0,5289.0,375.6256381168463,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2024-08-01,176530660.0,63105096.0,176530.66,357.47385751574257,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2024-09-01,18244885.92,6936190.384,18244.88592,380.17175960506086,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2024-09-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2024-09-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2024-09-01,41145900.0,13475571.0,41145.9,327.5070177101485,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2024-09-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2024-09-01,1646413.0,732393.944,1646.413,444.8421775095313,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2024-09-01,1116000.0,567017.862,1116.0,508.08052150537634,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2024-09-01,152085008.0,60022075.935,152085.008,394.6613589618248,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2024-09-01,42157000.0,15068255.0,42157.0,357.4318618497521,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2024-09-01,38016800.0,13379176.0,38016.8,351.9279897308558,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2024-09-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2024-09-01,14012840.0,5502378.088,14012.84,392.66687466637745,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2024-09-01,9000000.0,3347338.484,9000.0,371.9264982222222,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2024-09-01,23977700.0,8750990.605,23977.7,364.96372066545166,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2024-09-01,,,,,False,,,,False,True
+Mesaieed (QA),Paranagua (BR),2024-09-01,127747260.0,46443179.0,127747.26,363.55518701536147,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2024-09-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2024-09-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2024-09-01,334372300.0,119093700.844,334372.3,356.17095328769756,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2024-09-01,17734200.0,6620979.317,17734.2,373.3452491231631,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2024-09-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2024-09-01,162743400.0,56824110.0,162743.4,349.16383705883004,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2024-09-01,4390000.0,1519703.948,4390.0,346.1740200455581,True,False,True,False,False,True
+Ust-Luga (RU),Kandla (IN),2024-09-01,,,,,False,,,,False,True
+Ust-Luga (RU),New Orleans (US),2024-09-01,34656000.0,12074061.0,34656.0,348.3974203601108,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2024-09-01,166030370.0,59749301.0,166030.37,359.86970937907324,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2024-10-01,56000.0,24120.417,56.0,430.72173214285715,True,False,True,False,True,True
+Damietta (EG),Kandla (IN),2024-10-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2024-10-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2024-10-01,11478000.0,5659255.0,11478.0,493.0523610385084,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2024-10-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2024-10-01,1870129.0,960828.599,1870.129,513.7766426807991,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2024-10-01,99870000.0,35356368.471,99870.0,354.0239158005407,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2024-10-01,40144400.0,15621088.944,40144.4,389.12249140602427,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2024-10-01,90413000.0,28533513.0,90413.0,315.59082211628856,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2024-10-01,51799600.0,18108063.0,51799.6,349.57920524482813,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2024-10-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2024-10-01,50945400.0,19395439.678,50945.4,380.7103227769337,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2024-10-01,98829000.0,36706632.433,98829.0,371.4156010179198,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2024-10-01,9549370.0,3470376.11,9549.37,363.4141425036416,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2024-10-01,147192000.0,50665653.0,147192.0,344.21471954997554,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2024-10-01,83370600.0,30508787.0,83370.6,365.94179482935226,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2024-10-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2024-10-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2024-10-01,313016000.0,110609138.17,313016.0,353.36576459350323,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2024-10-01,30763500.0,12226687.638,30763.5,397.44137169047735,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2024-10-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2024-10-01,188006850.0,65414477.0,188006.85,347.93666826501266,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2024-10-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2024-10-01,146737200.0,51962069.304,146737.2,354.11653830112607,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2024-10-01,50289000.0,18630867.0,50289.0,370.4759887848237,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2024-10-01,301002290.0,109513917.0,301002.29,363.8308432802953,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2024-11-01,13491557.84,5400293.763,13491.55784,400.2720684329809,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2024-11-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2024-11-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2024-11-01,8152000.0,4224984.0,8152.0,518.2757605495584,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2024-11-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2024-11-01,936000.0,502362.793,936.0,536.7123856837607,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2024-11-01,153827000.0,56487793.652,153827.0,367.21637717695853,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2024-11-01,33060300.0,11664295.295,33060.3,352.81879762131615,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2024-11-01,,,,,False,,,,False,True
+Jubail (SA),Paranagua (BR),2024-11-01,302400.0,148600.0,302.4,491.40211640211646,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2024-11-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2024-11-01,,,,,False,,,,False,True
+Mesaieed (QA),Kandla (IN),2024-11-01,54500000.0,21460260.159,54500.0,393.7662414495413,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2024-11-01,1650000.0,613980.911,1650.0,372.109643030303,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2024-11-01,,,,,False,,,,False,True
+Mesaieed (QA),Paranagua (BR),2024-11-01,94083020.0,34047455.0,94083.02,361.8873522554867,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2024-11-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2024-11-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2024-11-01,248209000.0,91503239.273,248209.0,368.6539943072169,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2024-11-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2024-11-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2024-11-01,294743780.0,104560272.0,294743.78,354.74971515938347,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2024-11-01,4372700.0,1360494.119,4372.7,311.1336517483477,True,False,True,False,False,True
+Ust-Luga (RU),Kandla (IN),2024-11-01,83347200.0,28998148.703,83347.2,347.9198905662098,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2024-11-01,21024000.0,7064765.0,21024.0,336.03334284627095,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2024-11-01,186256300.0,69791202.0,186256.3,374.7051884956375,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2024-12-01,,,,,False,,,,False,True
+Damietta (EG),Kandla (IN),2024-12-01,47250000.0,17302135.721,47250.0,366.1827665820106,True,False,False,True,False,True
+Damietta (EG),New Orleans (US),2024-12-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2024-12-01,8325000.0,4372284.0,8325.0,525.1992792792793,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2024-12-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2024-12-01,360000.0,199240.171,360.0,553.4449194444444,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2024-12-01,149175000.0,55857091.454,149175.0,374.44002985754986,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2024-12-01,5427959.0,2265143.437,5427.959,417.31034390642964,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2024-12-01,,,,,False,,,,False,True
+Jubail (SA),Paranagua (BR),2024-12-01,504000.0,294384.0,504.0,584.0952380952381,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2024-12-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2024-12-01,32953490.0,12410531.57,32953.49,376.60750257408245,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2024-12-01,550000000.0,46202589.785,550000.0,84.0047087,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2024-12-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2024-12-01,99000000.0,35468728.0,99000.0,358.2699797979798,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2024-12-01,111722490.0,39976732.0,111722.49,357.8217062652291,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2024-12-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2024-12-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2024-12-01,423654000.0,153269916.498,423654.0,361.78087896727044,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2024-12-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2024-12-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2024-12-01,140597200.0,47066808.0,140597.2,334.76348035380505,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2024-12-01,14819585.0,4482091.351,14819.585,302.44378307489717,True,False,True,False,False,True
+Ust-Luga (RU),Kandla (IN),2024-12-01,206827000.0,77104765.552,206827.0,372.798355881969,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2024-12-01,117444000.0,41737516.0,117444.0,355.3822758080447,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2024-12-01,195957620.0,73560288.0,195957.62,375.3887600798581,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2025-01-01,18345000.0,7020002.185,18345.0,382.66569555737254,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2025-01-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2025-01-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2025-01-01,8282000.0,4553183.0,8282.0,549.7685341704902,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2025-01-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2025-01-01,1691385.0,828708.783,1691.385,489.95869243253316,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2025-01-01,53907000.0,20280648.148,53907.0,376.21548496484684,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2025-01-01,155592655.0,60062328.001,155592.655,386.02290063756544,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2025-01-01,31853000.0,14154252.0,31853.0,444.3616613819734,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2025-01-01,1713600.0,891309.0,1713.6,520.1383053221289,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2025-01-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2025-01-01,21543800.0,8603052.247,21543.8,399.32844934505516,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2025-01-01,82500000.0,30181643.222,82500.0,365.8380996606061,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2025-01-01,3193966.0,1339603.026,3193.966,419.41680844442305,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2025-01-01,148875000.0,52731163.0,148875.0,354.19756842989085,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2025-01-01,125760110.0,47256005.0,125760.11,375.7630698637271,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2025-01-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2025-01-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2025-01-01,180582600.0,65881524.565,180582.6,364.82764433007384,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2025-01-01,16369459.0,6272036.921,16369.459,383.1548080483295,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2025-01-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2025-01-01,130162400.0,44871778.0,130162.4,344.73686717515966,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2025-01-01,22190300.0,6737131.069,22190.3,303.6070296030248,True,False,True,False,False,True
+Ust-Luga (RU),Kandla (IN),2025-01-01,50656000.0,18284744.076,50656.0,360.9590981522426,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2025-01-01,124217000.0,43726341.0,124217.0,352.0157546873616,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2025-01-01,47677490.0,18831711.0,47677.49,394.98117455428127,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2025-02-01,,,,,False,,,,False,True
+Damietta (EG),Kandla (IN),2025-02-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2025-02-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2025-02-01,7768000.0,4048138.0,7768.0,521.1300205973223,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2025-02-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2025-02-01,1170000.0,658122.612,1170.0,562.497958974359,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2025-02-01,52500000.0,19428228.022,52500.0,370.06148613333335,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2025-02-01,49592067.0,19123419.659,49592.067,385.6144907007002,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2025-02-01,61255000.0,21161375.0,61255.0,345.4636356215819,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2025-02-01,1713600.0,925893.0,1713.6,540.3203781512606,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2025-02-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2025-02-01,11494910.0,4644403.371,11494.91,404.0399943105253,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2025-02-01,32707900.0,13819807.663,32707.9,422.52201037058325,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2025-02-01,47521645.0,20148029.535,47521.645,423.9758437444664,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2025-02-01,147953000.0,53894112.0,147953.0,364.26508418213893,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2025-02-01,39405470.0,15241878.0,39405.47,386.7959955813241,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2025-02-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2025-02-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2025-02-01,149026000.0,60184537.616,149026.0,403.8526003247755,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2025-02-01,719303.0,300668.655,719.303,418.00000139023473,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2025-02-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2025-02-01,78558700.0,31692082.0,78558.7,403.4191248073097,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2025-02-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2025-02-01,50100000.0,18433184.649,50100.0,367.92783730538923,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2025-02-01,134838000.0,47282206.0,134838.0,350.6593541879885,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2025-02-01,73437520.0,29318526.0,73437.52,399.2308836137168,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2025-03-01,22424100.0,10383943.821,22424.1,463.07070611529565,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2025-03-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2025-03-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2025-03-01,4116000.0,2204948.0,4116.0,535.7016520894072,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2025-03-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2025-03-01,630000.0,384295.239,630.0,609.9924428571428,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2025-03-01,23202000.0,9960087.001,23202.0,429.277088225153,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2025-03-01,49651620.0,21158913.699,49651.62,426.1474992960955,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2025-03-01,116057000.0,38113476.0,116057.0,328.4030777979786,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2025-03-01,504000.0,274235.0,504.0,544.1170634920635,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2025-03-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2025-03-01,,,,,False,,,,False,True
+Mesaieed (QA),Kandla (IN),2025-03-01,49500000.0,21424453.485,49500.0,432.81724212121213,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2025-03-01,42895350.0,19426471.618,42895.35,452.8805947031555,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2025-03-01,174420000.0,70683500.0,174420.0,405.24882467606926,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2025-03-01,12800000.0,5814496.0,12800.0,454.2575,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2025-03-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2025-03-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2025-03-01,195318200.0,83454249.287,195318.2,427.2732868058378,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2025-03-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2025-03-01,52440000.0,20844935.0,52440.0,397.5006674294432,True,False,True,False,False,True
+Sur (OM),Paranagua (BR),2025-03-01,3100000.0,1306250.0,3100.0,421.3709677419355,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2025-03-01,4199450.0,1459778.521,4199.45,347.61183512126587,True,False,True,False,False,True
+Ust-Luga (RU),Kandla (IN),2025-03-01,45000000.0,19492847.491,45000.0,433.1743886888889,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2025-03-01,312867000.0,125050646.0,312867.0,399.6926681305475,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2025-03-01,28341200.0,14559449.0,28341.2,513.7202729595077,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2025-04-01,7217453.0,3319940.999,7217.453,459.987893097468,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2025-04-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2025-04-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2025-04-01,812000.0,418450.0,812.0,515.332512315271,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2025-04-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2025-04-01,196700312.0,85527808.318,196700.312,434.81277405396287,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2025-04-01,1512000.0,777955.073,1512.0,514.5205509259259,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2025-04-01,151586848.0,67642949.351,151586.848,446.23231001544406,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2025-04-01,38451000.0,17400193.0,38451.0,452.52901094900005,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2025-04-01,504000.0,271217.0,504.0,538.1289682539683,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2025-04-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2025-04-01,34500000.0,14348957.546,34500.0,415.91181292753623,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2025-04-01,30810000.0,12542155.234,30810.0,407.0806632262252,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2025-04-01,1506237.0,680109.155,1506.237,451.52864721820004,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2025-04-01,180811000.0,75019889.0,180811.0,414.90777109799734,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2025-04-01,101323900.0,43247593.0,101323.9,426.8251912924789,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2025-04-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2025-04-01,72012900.0,30400671.416,72012.9,422.1559111770253,True,False,False,True,False,True
+Sur (OM),Kandla (IN),2025-04-01,52478000.0,20405586.918,52478.0,388.8407888639049,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2025-04-01,29997040.0,12801561.176,29997.04,426.7608129335428,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2025-04-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2025-04-01,1394280.0,615356.0,1394.28,441.34320222623865,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2025-04-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2025-04-01,103304000.0,44826661.498,103304.0,433.92958160381016,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2025-04-01,244930000.0,98867978.0,244930.0,403.65809823214795,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2025-04-01,55096340.0,22710410.0,55096.34,412.19453052598413,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2025-05-01,100394.0,44530.627,100.394,443.5586489232424,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2025-05-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2025-05-01,3054000.0,1565390.0,3054.0,512.5703994760969,True,False,True,False,False,True
+Damietta (EG),Paranagua (BR),2025-05-01,2040000.0,1086335.0,2040.0,532.5171568627451,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2025-05-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2025-05-01,121830720.0,50862242.172,121830.72,417.4828989929633,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2025-05-01,29012000.0,12126440.064,29012.0,417.9801483524059,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2025-05-01,193744788.0,82328741.966,193744.788,424.9339701773036,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2025-05-01,794000.0,486378.0,794.0,612.566750629723,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2025-05-01,31781000.0,12164964.0,31781.0,382.77473962430383,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2025-05-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2025-05-01,127155350.0,53436541.597,127155.35,420.2461130970895,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2025-05-01,99000000.0,39600152.381,99000.0,400.0015392020202,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2025-05-01,3.0,63.195,0.003,21065.0,True,False,False,True,True,True
+Mesaieed (QA),New Orleans (US),2025-05-01,49515000.0,24945524.0,49515.0,503.79731394526914,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2025-05-01,12600000.0,5420567.0,12600.0,430.20373015873014,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2025-05-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2025-05-01,45138000.0,19032724.585,45138.0,421.6563557313129,True,False,False,True,False,True
+Sur (OM),Kandla (IN),2025-05-01,104008000.0,39971161.067,104008.0,384.30852498846247,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2025-05-01,44826008.0,19317027.998,44826.008,430.9334883891512,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2025-05-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2025-05-01,,,,,False,,,,False,True
+Ust-Luga (RU),Antwerp (BE),2025-05-01,4182660.0,1705842.492,4182.66,407.8367574701267,True,False,True,False,False,True
+Ust-Luga (RU),Kandla (IN),2025-05-01,54999000.0,23034602.073,54999.0,418.8185616647575,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2025-05-01,368905000.0,155095797.0,368905.0,420.42205174773994,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2025-05-01,45417720.0,19265024.0,45417.72,424.1741769511988,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2025-06-01,12631400.0,5161766.328,12631.4,408.64562344633214,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2025-06-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2025-06-01,26444000.0,11081681.0,26444.0,419.0622069278475,True,False,True,False,False,True
+Damietta (EG),Paranagua (BR),2025-06-01,4020000.0,2092267.0,4020.0,520.4644278606966,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2025-06-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2025-06-01,175893720.0,75003865.523,175893.72,426.41582384521746,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2025-06-01,29360000.0,11809867.018,29360.0,402.2434270435967,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2025-06-01,108912258.0,45756464.297,108912.258,420.12226297796525,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2025-06-01,,,,,False,,,,False,True
+Jubail (SA),Paranagua (BR),2025-06-01,5950000.0,2270799.0,5950.0,381.6468907563025,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2025-06-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2025-06-01,107713870.0,45220298.841,107713.87,419.81871824863407,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2025-06-01,47250000.0,19014722.885,47250.0,402.4279975661376,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2025-06-01,26845842.0,10892426.03,26845.842,405.7397801119443,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2025-06-01,,,,,False,,,,False,True
+Mesaieed (QA),Paranagua (BR),2025-06-01,37029660.0,14058588.0,37029.66,379.65749618008914,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2025-06-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2025-06-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2025-06-01,123088400.0,50087197.62,123088.4,406.92053532258115,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2025-06-01,49036160.0,20920943.731,49036.16,426.6431900662694,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2025-06-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2025-06-01,87839500.0,34723571.0,87839.5,395.30702019023335,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2025-06-01,4367450.0,1810669.887,4367.45,414.5828542971299,True,False,True,False,False,True
+Ust-Luga (RU),Kandla (IN),2025-06-01,33000000.0,13236274.399,33000.0,401.0992242121212,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2025-06-01,180487000.0,72603056.0,180487.0,402.261969006078,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2025-06-01,69065360.0,27550802.0,69065.36,398.90912028837613,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2025-07-01,5749240.0,2710176.469,5749.24,471.39734451857987,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2025-07-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2025-07-01,2875000.0,1422136.0,2875.0,494.656,True,False,True,False,False,True
+Damietta (EG),Paranagua (BR),2025-07-01,1640000.0,836709.0,1640.0,510.18841463414634,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2025-07-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2025-07-01,71326842.0,34340856.436,71326.842,481.45768792062876,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2025-07-01,34782000.0,17426228.521,34782.0,501.01283770340984,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2025-07-01,137628441.0,55877327.983,137628.441,406.00131467739294,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2025-07-01,403000.0,271261.0,403.0,673.1042183622828,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2025-07-01,,,,,False,,,,False,True
+Mesaieed (QA),Antwerp (BE),2025-07-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2025-07-01,118263090.0,51314302.321,118263.09,433.8995566664122,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2025-07-01,43767000.0,21525807.986,43767.0,491.82735819224536,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2025-07-01,71058705.0,28953366.62,71058.705,407.45699798497594,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2025-07-01,38243000.0,16437986.0,38243.0,429.82992966033,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2025-07-01,99131900.0,39955970.0,99131.9,403.05865215939576,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2025-07-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2025-07-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2025-07-01,47599000.0,19149295.643,47599.0,402.3045787306456,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2025-07-01,107759112.0,46632340.603,107759.112,432.74614775036383,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2025-07-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2025-07-01,139552710.0,56764942.0,139552.71,406.76345160190726,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2025-07-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2025-07-01,238982000.0,94676442.958,238982.0,396.1655813324853,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2025-07-01,23489000.0,9899703.0,23489.0,421.4612371748478,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2025-07-01,57453650.0,25868126.0,57453.65,450.2433874958336,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2025-08-01,11442100.0,5689764.059,11442.1,497.26571687015496,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2025-08-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2025-08-01,99000.0,54969.0,99.0,555.2424242424242,True,False,True,False,True,True
+Damietta (EG),Paranagua (BR),2025-08-01,,,,,False,,,,False,True
+Jubail (SA),Antwerp (BE),2025-08-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2025-08-01,1224000.0,738576.093,1224.0,603.4118406862746,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2025-08-01,197066000.0,98096947.047,197066.0,497.78727455268796,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2025-08-01,133489727.0,60505219.711,133489.727,453.25749831670566,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2025-08-01,,,,,False,,,,False,True
+Jubail (SA),Paranagua (BR),2025-08-01,33462900.0,14727709.0,33462.9,440.120521532802,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2025-08-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2025-08-01,42574710.0,21005800.085,42574.71,493.3868036916752,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2025-08-01,65838100.0,31972601.168,65838.1,485.6246028971067,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2025-08-01,38034010.0,18700859.591,38034.01,491.6878233717664,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2025-08-01,,,,,False,,,,False,True
+Mesaieed (QA),Paranagua (BR),2025-08-01,73676100.0,33219050.0,73676.1,450.8795932466566,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2025-08-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2025-08-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2025-08-01,193736800.0,90956521.287,193736.8,469.4849986528115,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2025-08-01,85613145.0,42144680.014,85613.145,492.2687983720257,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2025-08-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2025-08-01,129456620.0,51699183.0,129456.62,399.35526665225774,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2025-08-01,4398240.0,1686417.346,4398.24,383.4300415620794,True,False,True,False,False,True
+Ust-Luga (RU),Kandla (IN),2025-08-01,,,,,False,,,,False,True
+Ust-Luga (RU),New Orleans (US),2025-08-01,249592000.0,116602992.0,249592.0,467.1743966152761,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2025-08-01,77399672.0,33710956.0,77399.672,435.5439128992691,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2025-09-01,13528600.0,6753007.42,13528.6,499.16528096033585,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2025-09-01,47185100.0,25162238.999,47185.1,533.2666244004994,True,False,False,True,False,True
+Damietta (EG),New Orleans (US),2025-09-01,197000.0,101803.0,197.0,516.7664974619289,True,False,True,False,False,True
+Damietta (EG),Paranagua (BR),2025-09-01,140000.0,77000.0,140.0,550.0,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2025-09-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2025-09-01,432000.0,295083.312,432.0,683.0632222222222,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2025-09-01,131926000.0,70399346.123,131926.0,533.6275345496717,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2025-09-01,,,,,False,,,,False,True
+Jubail (SA),New Orleans (US),2025-09-01,403000.0,274204.0,403.0,680.4069478908189,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2025-09-01,17417600.0,8029261.0,17417.6,460.9854974278891,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2025-09-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2025-09-01,,,,,False,,,,False,True
+Mesaieed (QA),Kandla (IN),2025-09-01,168000000.0,85896098.53,168000.0,511.28630077380956,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2025-09-01,36227040.0,17062767.807,36227.04,470.9953616690737,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2025-09-01,49475000.0,23435279.0,49475.0,473.67921172309246,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2025-09-01,159098580.0,71900728.0,159098.58,451.9256425795881,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2025-09-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2025-09-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2025-09-01,267387100.0,127626156.481,267387.1,477.30857801666576,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2025-09-01,30002577.0,13690140.294,30002.577,456.2988137319004,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2025-09-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2025-09-01,50967190.0,23174226.0,50967.19,454.6891048927751,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2025-09-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2025-09-01,210314000.0,93846543.833,210314.0,446.22109718325936,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2025-09-01,108745000.0,51631563.0,108745.0,474.79482275047127,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2025-09-01,181044712.0,86615352.0,181044.712,478.41967347822896,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2025-10-01,25329573.63,11393298.999,25329.57363,449.80224165739344,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2025-10-01,96750000.0,48540119.476,96750.0,501.70666125064605,True,False,False,True,False,True
+Damietta (EG),New Orleans (US),2025-10-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2025-10-01,1960000.0,1219272.0,1960.0,622.0775510204081,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2025-10-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2025-10-01,396000.0,228423.013,396.0,576.8257904040404,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2025-10-01,46704000.0,21883659.752,46704.0,468.5607175402535,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2025-10-01,42936000.0,20619894.336,42936.0,480.2472129681386,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2025-10-01,38309000.0,18544605.0,38309.0,484.07958965256205,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2025-10-01,67979100.0,29340968.0,67979.1,431.6174824321004,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2025-10-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2025-10-01,33732080.0,14966570.038,33732.08,443.68950974858353,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2025-10-01,171107300.0,79385489.441,171107.3,463.95150552314254,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2025-10-01,17968136.0,8647452.437,17968.136,481.26597199620494,True,False,False,True,False,True
+Mesaieed (QA),New Orleans (US),2025-10-01,49014000.0,18880708.0,49014.0,385.2105112824907,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2025-10-01,192963410.0,90306668.0,192963.41,467.99892269731345,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2025-10-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2025-10-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2025-10-01,313358000.0,140639893.447,313358.0,448.81539149152087,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2025-10-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2025-10-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2025-10-01,100694990.0,47670745.0,100694.99,473.41724747179575,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2025-10-01,4374900.0,2030191.352,4374.9,464.054344556447,True,False,True,False,False,True
+Ust-Luga (RU),Kandla (IN),2025-10-01,269954000.0,139408779.118,269954.0,516.4167936685509,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2025-10-01,57069000.0,25254076.0,57069.0,442.51828488321155,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2025-10-01,266673040.0,120350991.0,266673.04,451.30543005022184,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2025-11-01,,,,,False,,,,False,True
+Damietta (EG),Kandla (IN),2025-11-01,48695000.0,22605134.613,48695.0,464.2188030187905,True,False,False,True,False,True
+Damietta (EG),New Orleans (US),2025-11-01,66000.0,33903.0,66.0,513.6818181818181,True,False,True,False,True,True
+Damietta (EG),Paranagua (BR),2025-11-01,1624000.0,909448.0,1624.0,560.0049261083744,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2025-11-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2025-11-01,1638000.0,931371.894,1638.0,568.6031098901099,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2025-11-01,79172000.0,35183402.901,79172.0,444.39199339412926,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2025-11-01,48886100.0,20884199.12,48886.1,427.201170066747,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2025-11-01,504000.0,395704.0,504.0,785.1269841269841,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2025-11-01,26154000.0,11280206.0,26154.0,431.29945706201727,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2025-11-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2025-11-01,16344780.0,7290521.683,16344.78,446.0458741567644,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2025-11-01,82999945.0,37125778.281,82999.945,447.2988299088632,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2025-11-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2025-11-01,49476000.0,19462315.0,49476.0,393.3688050772092,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2025-11-01,117936360.0,52275639.0,117936.36,443.25294591082854,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2025-11-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2025-11-01,6768000.0,3127226.615,6768.0,462.06067006501183,True,False,False,True,False,True
+Sur (OM),Kandla (IN),2025-11-01,97264308.0,42456668.305,97264.308,436.50820303990645,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2025-11-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2025-11-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2025-11-01,135948120.0,56626149.0,135948.12,416.5276356892615,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2025-11-01,5743654.0,3067118.057,5743.654,534.0011875715354,True,False,True,False,False,True
+Ust-Luga (RU),Kandla (IN),2025-11-01,233037675.0,123796031.882,233037.675,531.2275445676327,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2025-11-01,69426000.0,29818763.0,69426.0,429.5042635323942,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2025-11-01,198437920.0,87322512.0,198437.92,440.049522792821,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2025-12-01,37998607.47,24905401.447,37998.607469999995,655.4293197892287,True,False,True,False,False,True
+Damietta (EG),Kandla (IN),2025-12-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2025-12-01,66000.0,32468.0,66.0,491.93939393939394,True,False,True,False,True,True
+Damietta (EG),Paranagua (BR),2025-12-01,7047000.0,4082779.0,7047.0,579.364126578686,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2025-12-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2025-12-01,32869500.0,14886515.646,32869.5,452.89753863003693,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2025-12-01,25082000.0,10286297.05,25082.0,410.1067319193047,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2025-12-01,126000.0,65173.521,126.0,517.2501666666667,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2025-12-01,403000.0,249719.0,403.0,619.6501240694789,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2025-12-01,44126000.0,17982646.0,44126.0,407.52948375107644,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2025-12-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2025-12-01,18887510.0,8593704.235,18887.51,454.99402700514787,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2025-12-01,49499997.0,19769993.206,49499.997,399.39382634710057,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2025-12-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2025-12-01,236747000.0,95200045.0,236747.0,402.1172179584113,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2025-12-01,19352680.0,8541318.0,19352.68,441.35065530975555,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2025-12-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2025-12-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2025-12-01,326673545.0,137977828.166,326673.545,422.37221310957403,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2025-12-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2025-12-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2025-12-01,344280260.0,140090282.0,344280.26,406.9076803880652,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2025-12-01,9899889.0,6492926.264,9899.889,655.8584913426808,True,False,True,False,False,True
+Ust-Luga (RU),Kandla (IN),2025-12-01,159292000.0,73869248.318,159292.0,463.7348286040731,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2025-12-01,10800000.0,4741713.0,10800.0,439.0475,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2025-12-01,186942560.0,81915919.0,186942.56,438.18763902666143,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2026-01-01,,,,,False,,,,False,True
+Damietta (EG),Kandla (IN),2026-01-01,200000.0,120309.242,200.0,601.54621,True,False,False,True,False,True
+Damietta (EG),New Orleans (US),2026-01-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2026-01-01,7000000.0,3868928.0,7000.0,552.704,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2026-01-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2026-01-01,1260000.0,762942.087,1260.0,605.5095928571429,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2026-01-01,75815000.0,31858400.188,75815.0,420.2123615115742,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2026-01-01,48894766.0,20879953.411,48894.766,427.03862026868063,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2026-01-01,,,,,False,,,,False,True
+Jubail (SA),Paranagua (BR),2026-01-01,1008000.0,578236.0,1008.0,573.6468253968254,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2026-01-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2026-01-01,,,,,False,,,,False,True
+Mesaieed (QA),Kandla (IN),2026-01-01,83139966.0,34917117.307,83139.966,419.97993247916406,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2026-01-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2026-01-01,137077000.0,53129207.0,137077.0,387.5865900187486,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2026-01-01,24089404.0,10543770.0,24089.404,437.69326962178064,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2026-01-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2026-01-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2026-01-01,117540787.0,50578509.179,117540.787,430.3060279747829,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2026-01-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2026-01-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2026-01-01,38348564.0,17166411.0,38348.564,447.64155966830987,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2026-01-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2026-01-01,50450000.0,20298723.369,50450.0,402.35328778989094,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2026-01-01,197963000.0,84070298.0,197963.0,424.6768234468057,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2026-01-01,70133413.886,32738745.0,70133.41388600001,466.80666441271427,True,True,False,True,False,True
+Damietta (EG),Antwerp (BE),2026-02-01,1.0,51.115,0.001,51115.0,True,False,False,True,True,True
+Damietta (EG),Kandla (IN),2026-02-01,1000000.0,524997.783,1000.0,524.997783,True,False,False,True,False,True
+Damietta (EG),New Orleans (US),2026-02-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2026-02-01,4340000.0,2473270.0,4340.0,569.8778801843318,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2026-02-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2026-02-01,25713540.0,12147249.388,25713.54,472.40673155077053,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2026-02-01,504000.0,230884.897,504.0,458.1049543650794,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2026-02-01,98425974.0,41059399.285,98425.974,417.16020290538347,True,False,False,True,False,True
+Jubail (SA),New Orleans (US),2026-02-01,,,,,False,,,,False,True
+Jubail (SA),Paranagua (BR),2026-02-01,,,,,False,,,,False,True
+Mesaieed (QA),Antwerp (BE),2026-02-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2026-02-01,,,,,False,,,,False,True
+Mesaieed (QA),Kandla (IN),2026-02-01,153324688.0,66027465.968,153324.688,430.6381889914559,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2026-02-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2026-02-01,325145000.0,127169272.0,325145.0,391.11556997647205,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2026-02-01,6451086.0,2939617.0,6451.086,455.67785021002663,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2026-02-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2026-02-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2026-02-01,111165500.0,47552564.176,111165.5,427.7636872590867,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2026-02-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2026-02-01,94495000.0,41760856.0,94495.0,441.9372030266152,True,False,True,False,False,True
+Sur (OM),Paranagua (BR),2026-02-01,4000000.0,1757000.0,4000.0,439.25,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2026-02-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2026-02-01,56250000.0,24455304.573,56250.0,434.76097018666667,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2026-02-01,199550000.0,81805763.0,199550.0,409.9512052117264,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2026-02-01,100813318.0,44841946.0,100813.318,444.80180684063987,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2026-03-01,24368366.69,11515466.641,24368.366690000003,472.5580006035275,True,False,False,True,False,True
+Damietta (EG),Kandla (IN),2026-03-01,1000000.0,513509.061,1000.0,513.509061,True,False,False,True,False,True
+Damietta (EG),New Orleans (US),2026-03-01,15112000.0,8106260.0,15112.0,536.4121228163049,True,False,True,False,False,True
+Damietta (EG),Paranagua (BR),2026-03-01,249000.0,143031.0,249.0,574.4216867469879,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2026-03-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2026-03-01,60556870.0,32838200.499,60556.87,542.2704393242253,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2026-03-01,504000.0,227192.048,504.0,450.777873015873,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2026-03-01,36000.0,18180.005,36.0,505.0001388888889,True,False,False,True,True,True
+Jubail (SA),New Orleans (US),2026-03-01,97650000.0,40863974.0,97650.0,418.47387608806963,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2026-03-01,705600.0,355553.0,705.6,503.9016439909297,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2026-03-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2026-03-01,20000000.0,11674737.535,20000.0,583.73687675,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2026-03-01,,,,,False,,,,False,True
+Mesaieed (QA),Laem Chabang (TH),2026-03-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2026-03-01,186563000.0,85889923.0,186563.0,460.38026296746943,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2026-03-01,42950000.0,26015323.0,42950.0,605.7118277066356,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2026-03-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2026-03-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2026-03-01,156706348.0,75531369.783,156706.348,481.993044614887,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2026-03-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2026-03-01,192017000.0,85345740.0,192017.0,444.4697084112344,True,False,True,False,False,True
+Sur (OM),Paranagua (BR),2026-03-01,9256640.0,5049758.0,9256.64,545.5281830124106,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2026-03-01,4120050.0,1709588.461,4120.05,414.94361985898223,True,False,False,True,False,True
+Ust-Luga (RU),Kandla (IN),2026-03-01,251087800.0,105856478.071,251087.8,421.5914834213371,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2026-03-01,365822000.0,159926318.0,365822.0,437.16976562371866,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2026-03-01,57184185.0,26846007.0,57184.185,469.46558738224564,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2026-04-01,,,,,False,,,,False,True
+Damietta (EG),Kandla (IN),2026-04-01,164504000.0,84206724.827,164504.0,511.8825367589846,True,False,False,True,False,True
+Damietta (EG),New Orleans (US),2026-04-01,77821000.0,48485365.0,77821.0,623.037033705555,True,False,True,False,False,True
+Damietta (EG),Paranagua (BR),2026-04-01,1764000.0,1032324.0,1764.0,585.2176870748299,True,False,False,True,False,True
+Jubail (SA),Antwerp (BE),2026-04-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2026-04-01,720000.0,490759.034,720.0,681.6097694444444,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2026-04-01,504000.0,243729.494,504.0,483.5902658730159,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2026-04-01,,,,,False,,,,False,True
+Jubail (SA),New Orleans (US),2026-04-01,,,,,False,,,,False,True
+Jubail (SA),Paranagua (BR),2026-04-01,201600.0,112291.0,201.6,556.999007936508,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2026-04-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2026-04-01,73499995.0,55467034.6,73499.995,754.6535833097677,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2026-04-01,,,,,False,,,,False,True
+Mesaieed (QA),Laem Chabang (TH),2026-04-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2026-04-01,49499000.0,33712964.0,49499.0,681.0837390654357,True,False,True,False,False,True
+Mesaieed (QA),Paranagua (BR),2026-04-01,1500000.0,1097750.0,1500.0,731.8333333333334,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2026-04-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2026-04-01,32433000.0,27594610.445,32433.0,850.818932722844,True,False,False,True,False,True
+Sur (OM),Kandla (IN),2026-04-01,54417500.0,27540489.474,54417.5,506.0961910047319,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2026-04-01,7305490.0,5678497.634,7305.49,777.2918221775678,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2026-04-01,69092000.0,40141267.0,69092.0,580.9828489550165,True,False,True,False,False,True
+Sur (OM),Paranagua (BR),2026-04-01,19283000.0,8002445.0,19283.0,415.0,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2026-04-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2026-04-01,50595340.0,25974350.127,50595.34,513.3743567490603,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2026-04-01,480269000.0,250001019.0,480269.0,520.5437348652526,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2026-04-01,54434113.0,28123260.0,54434.113,516.6477131720692,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2026-05-01,200006.0,111276.81,200.006,556.3673589792306,True,False,False,True,False,True
+Damietta (EG),Kandla (IN),2026-05-01,2986000.0,2288767.686,2986.0,766.4995599464166,True,False,False,True,False,True
+Damietta (EG),New Orleans (US),2026-05-01,33429000.0,23558374.0,33429.0,704.7286487780071,True,False,True,False,False,True
+Damietta (EG),Paranagua (BR),2026-05-01,,,,,False,,,,False,True
+Jubail (SA),Antwerp (BE),2026-05-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2026-05-01,144000.0,161782.671,144.0,1123.4907708333333,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2026-05-01,,,,,False,,,,False,True
+Jubail (SA),Laem Chabang (TH),2026-05-01,,,,,False,,,,False,True
+Jubail (SA),New Orleans (US),2026-05-01,,,,,False,,,,False,True
+Jubail (SA),Paranagua (BR),2026-05-01,,,,,False,,,,False,True
+Mesaieed (QA),Antwerp (BE),2026-05-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2026-05-01,,,,,False,,,,False,True
+Mesaieed (QA),Kandla (IN),2026-05-01,,,,,False,,,,False,True
+Mesaieed (QA),Laem Chabang (TH),2026-05-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2026-05-01,,,,,False,,,,False,True
+Mesaieed (QA),Paranagua (BR),2026-05-01,4508758.0,1780959.0,4508.758,394.9999090658669,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2026-05-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2026-05-01,148728017.0,133898960.297,148728.017,900.2941274810381,True,False,False,True,False,True
+Sur (OM),Kandla (IN),2026-05-01,107166000.0,99201105.217,107166.0,925.6770357856036,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2026-05-01,21746931.0,16903774.037,21746.931,777.2946921567922,True,False,False,True,False,True
+Sur (OM),New Orleans (US),2026-05-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2026-05-01,27808528.0,18160708.0,27808.528,653.0625425409069,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2026-05-01,4399973.0,2922484.422,4399.973,664.2050808039049,True,False,False,True,False,True
+Ust-Luga (RU),Kandla (IN),2026-05-01,85500000.0,57857633.518,85500.0,676.6974680467836,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2026-05-01,192594000.0,124882264.0,192594.0,648.4224015286043,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2026-05-01,32843263.0,20177391.0,32843.263,614.3540305358819,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2026-06-01,,,,,False,,,,False,True
+Damietta (EG),Kandla (IN),2026-06-01,375409000.0,361639107.791,375409.0,963.3202927766782,True,False,False,True,False,True
+Damietta (EG),New Orleans (US),2026-06-01,73000.0,57646.0,73.0,789.6712328767123,True,False,True,False,True,True
+Damietta (EG),Paranagua (BR),2026-06-01,,,,,False,,,,False,True
+Jubail (SA),Antwerp (BE),2026-06-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2026-06-01,216000.0,266802.989,216.0,1235.1990231481482,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2026-06-01,33000000.0,30955514.858,33000.0,938.0459047878787,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2026-06-01,,,,,False,,,,False,True
+Jubail (SA),New Orleans (US),2026-06-01,,,,,False,,,,False,True
+Jubail (SA),Paranagua (BR),2026-06-01,10500000.0,5012916.0,10500.0,477.4205714285714,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2026-06-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2026-06-01,50061028.0,40790190.808,50061.028,814.8092925299097,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2026-06-01,30000000.0,28141576.939,30000.0,938.0525646333333,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2026-06-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2026-06-01,,,,,False,,,,False,True
+Mesaieed (QA),Paranagua (BR),2026-06-01,2700000.0,1487270.0,2700.0,550.8407407407408,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2026-06-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2026-06-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2026-06-01,98838000.0,95408617.659,98838.0,965.3029974200206,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2026-06-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2026-06-01,21480000.0,12285787.0,21480.0,571.9640130353818,True,False,True,False,False,True
+Sur (OM),Paranagua (BR),2026-06-01,3101236.0,2040613.0,3101.236,657.9999071338009,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2026-06-01,7621462.0,4626775.302,7621.462,607.0718848955752,True,False,False,True,False,True
+Ust-Luga (RU),Kandla (IN),2026-06-01,249779950.0,240102485.454,249779.95,961.2560393818638,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2026-06-01,23870000.0,10897267.0,23870.0,456.52563887725177,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2026-06-01,27808290.0,22232599.0,27808.29,799.4953663098306,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2026-07-01,12310870.7,6957577.442,12310.8707,565.1572184898343,True,False,False,True,False,True
+Damietta (EG),Kandla (IN),2026-07-01,159015000.0,124760531.804,159015.0,784.5834154262177,True,False,False,True,False,True
+Damietta (EG),New Orleans (US),2026-07-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2026-07-01,,,,,False,,,,False,True
+Jubail (SA),Antwerp (BE),2026-07-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2026-07-01,110119820.0,65615500.512,110119.82,595.855500962497,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2026-07-01,160750000.0,81617460.995,160750.0,507.7291508242613,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2026-07-01,,,,,False,,,,False,True
+Jubail (SA),New Orleans (US),2026-07-01,,,,,False,,,,False,True
+Jubail (SA),Paranagua (BR),2026-07-01,,,,,False,,,,False,True
+Mesaieed (QA),Antwerp (BE),2026-07-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2026-07-01,34258870.0,21076166.527,34258.87,615.2032021780052,True,False,False,True,False,True
+Mesaieed (QA),Kandla (IN),2026-07-01,219859000.0,106345663.492,219859.0,483.699386843386,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2026-07-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2026-07-01,,,,,False,,,,False,True
+Mesaieed (QA),Paranagua (BR),2026-07-01,19987341.0,9415754.0,19987.341,471.08587380382414,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2026-07-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2026-07-01,40567000.0,26449421.424,40567.0,651.9935273498163,True,False,False,True,False,True
+Sur (OM),Kandla (IN),2026-07-01,76970650.0,36874907.563,76970.65,479.0775128311896,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2026-07-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2026-07-01,11008166.992,4945441.0,11008.166992,449.25199659434816,True,True,True,False,False,True
+Sur (OM),Paranagua (BR),2026-07-01,173753440.0,68325437.0,173753.44,393.2321397492907,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2026-07-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2026-07-01,402400000.0,352372452.73,402400.0,875.6770694085487,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2026-07-01,27396436.95,12307904.0,27396.43695,449.25199661775724,True,True,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2026-07-01,139869162.0,63415696.0,139869.162,453.3929787897063,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2026-08-01,10076599.3,5778435.128,10076.5993,573.4509189027691,True,False,False,True,False,True
+Damietta (EG),Kandla (IN),2026-08-01,98700000.0,45285607.441,98700.0,458.82074408308006,True,False,False,True,False,True
+Damietta (EG),New Orleans (US),2026-08-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2026-08-01,,,,,False,,,,False,True
+Jubail (SA),Antwerp (BE),2026-08-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2026-08-01,,,,,False,,,,False,True
+Jubail (SA),Kandla (IN),2026-08-01,90358430.0,41136077.32,90358.43,455.25444964017197,True,False,False,True,False,True
+Jubail (SA),Laem Chabang (TH),2026-08-01,,,,,False,,,,False,True
+Jubail (SA),New Orleans (US),2026-08-01,24774289.45,11129899.0,24774.28945,449.2519966097353,True,True,True,False,False,True
+Jubail (SA),Paranagua (BR),2026-08-01,1411200.0,1191909.0,1411.2,844.6067176870748,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2026-08-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2026-08-01,,,,,False,,,,False,True
+Mesaieed (QA),Kandla (IN),2026-08-01,47249998.0,21668865.684,47249.998,458.60035134816303,True,False,False,True,False,True
+Mesaieed (QA),Laem Chabang (TH),2026-08-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2026-08-01,,,,,False,,,,False,True
+Mesaieed (QA),Paranagua (BR),2026-08-01,65437675.0,28340754.0,65437.675,433.09536899041717,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2026-08-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2026-08-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2026-08-01,61794878.0,28944455.306,61794.878,468.39570273121996,True,False,False,True,False,True
+Sur (OM),Laem Chabang (TH),2026-08-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2026-08-01,61325134.241,27550439.0,61325.134241,449.25199660762695,True,True,True,False,False,True
+Sur (OM),Paranagua (BR),2026-08-01,63788876.0,28907480.0,63788.876,453.1743120853862,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2026-08-01,4588300.0,1862766.758,4588.3,405.98190135780135,True,False,False,True,False,True
+Ust-Luga (RU),Kandla (IN),2026-08-01,415107777.0,265920726.42,415107.777,640.6064669320806,True,False,False,True,False,True
+Ust-Luga (RU),New Orleans (US),2026-08-01,49987782.29,22457111.0,49987.782289999996,449.25199661223064,True,True,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2026-08-01,122201274.0,54662102.0,122201.274,447.3120468449453,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2026-09-01,11621463.61,5632882.432,11621.463609999999,484.69647378605873,True,False,False,True,False,True
+Damietta (EG),Kandla (IN),2026-09-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2026-09-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2026-09-01,,,,,False,,,,False,True
+Jubail (SA),Antwerp (BE),2026-09-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2026-09-01,396000.0,86653.327,396.0,218.82153282828284,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2026-09-01,,,,,False,,,,False,True
+Jubail (SA),Laem Chabang (TH),2026-09-01,,,,,False,,,,False,True
+Jubail (SA),New Orleans (US),2026-09-01,54026000.0,20962088.0,54026.0,388.0,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2026-09-01,403200.0,339836.0,403.2,842.8472222222223,True,False,False,True,False,True
+Mesaieed (QA),Antwerp (BE),2026-09-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2026-09-01,,,,,False,,,,False,True
+Mesaieed (QA),Kandla (IN),2026-09-01,,,,,False,,,,False,True
+Mesaieed (QA),Laem Chabang (TH),2026-09-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2026-09-01,,,,,False,,,,False,True
+Mesaieed (QA),Paranagua (BR),2026-09-01,47399998.0,21225108.0,47399.998,447.78710750156574,True,False,False,True,False,True
+Sur (OM),Antwerp (BE),2026-09-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2026-09-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2026-09-01,,,,,False,,,,False,True
+Sur (OM),Laem Chabang (TH),2026-09-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2026-09-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2026-09-01,83128259.0,37114694.0,83128.259,446.47505489078026,True,False,False,True,False,True
+Ust-Luga (RU),Antwerp (BE),2026-09-01,10060011.0,4403260.235,10060.011,437.69934595498955,True,False,False,True,False,True
+Ust-Luga (RU),Kandla (IN),2026-09-01,,,,,False,,,,False,True
+Ust-Luga (RU),New Orleans (US),2026-09-01,115897000.0,55883728.0,115897.0,482.1844223750399,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2026-09-01,142916957.0,64294830.0,142916.957,449.87544759996536,True,False,False,True,False,True
+Damietta (EG),Antwerp (BE),2026-10-01,,,,,False,,,,False,True
+Damietta (EG),Kandla (IN),2026-10-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2026-10-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2026-10-01,,,,,False,,,,False,True
+Jubail (SA),Antwerp (BE),2026-10-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2026-10-01,612000.0,315169.431,612.0,514.9827303921568,True,False,False,True,False,True
+Jubail (SA),Kandla (IN),2026-10-01,,,,,False,,,,False,True
+Jubail (SA),Laem Chabang (TH),2026-10-01,,,,,False,,,,False,True
+Jubail (SA),New Orleans (US),2026-10-01,54423000.0,21263952.0,54423.0,390.7162780442093,True,False,True,False,False,True
+Jubail (SA),Paranagua (BR),2026-10-01,,,,,False,,,,False,True
+Mesaieed (QA),Antwerp (BE),2026-10-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2026-10-01,,,,,False,,,,False,True
+Mesaieed (QA),Kandla (IN),2026-10-01,,,,,False,,,,False,True
+Mesaieed (QA),Laem Chabang (TH),2026-10-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2026-10-01,,,,,False,,,,False,True
+Mesaieed (QA),Paranagua (BR),2026-10-01,,,,,False,,,,False,True
+Sur (OM),Antwerp (BE),2026-10-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2026-10-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2026-10-01,,,,,False,,,,False,True
+Sur (OM),Laem Chabang (TH),2026-10-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2026-10-01,52500000.0,25487712.0,52500.0,485.4802285714286,True,False,True,False,False,True
+Sur (OM),Paranagua (BR),2026-10-01,,,,,False,,,,False,True
+Ust-Luga (RU),Antwerp (BE),2026-10-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2026-10-01,,,,,False,,,,False,True
+Ust-Luga (RU),New Orleans (US),2026-10-01,77333000.0,36915093.0,77333.0,477.3523980706813,True,False,True,False,False,True
+Ust-Luga (RU),Paranagua (BR),2026-10-01,,,,,False,,,,False,True
+Damietta (EG),Antwerp (BE),2026-11-01,,,,,False,,,,False,True
+Damietta (EG),Kandla (IN),2026-11-01,,,,,False,,,,False,True
+Damietta (EG),New Orleans (US),2026-11-01,,,,,False,,,,False,True
+Damietta (EG),Paranagua (BR),2026-11-01,,,,,False,,,,False,True
+Jubail (SA),Antwerp (BE),2026-11-01,,,,,False,,,,False,True
+Jubail (SA),Geelong (AU),2026-11-01,,,,,False,,,,False,True
+Jubail (SA),Kandla (IN),2026-11-01,,,,,False,,,,False,True
+Jubail (SA),Laem Chabang (TH),2026-11-01,,,,,False,,,,False,True
+Jubail (SA),New Orleans (US),2026-11-01,,,,,False,,,,False,True
+Jubail (SA),Paranagua (BR),2026-11-01,,,,,False,,,,False,True
+Mesaieed (QA),Antwerp (BE),2026-11-01,,,,,False,,,,False,True
+Mesaieed (QA),Geelong (AU),2026-11-01,,,,,False,,,,False,True
+Mesaieed (QA),Kandla (IN),2026-11-01,,,,,False,,,,False,True
+Mesaieed (QA),Laem Chabang (TH),2026-11-01,,,,,False,,,,False,True
+Mesaieed (QA),New Orleans (US),2026-11-01,,,,,False,,,,False,True
+Mesaieed (QA),Paranagua (BR),2026-11-01,,,,,False,,,,False,True
+Sur (OM),Antwerp (BE),2026-11-01,,,,,False,,,,False,True
+Sur (OM),Geelong (AU),2026-11-01,,,,,False,,,,False,True
+Sur (OM),Kandla (IN),2026-11-01,,,,,False,,,,False,True
+Sur (OM),Laem Chabang (TH),2026-11-01,,,,,False,,,,False,True
+Sur (OM),New Orleans (US),2026-11-01,,,,,False,,,,False,True
+Sur (OM),Paranagua (BR),2026-11-01,,,,,False,,,,False,True
+Ust-Luga (RU),Antwerp (BE),2026-11-01,,,,,False,,,,False,True
+Ust-Luga (RU),Kandla (IN),2026-11-01,,,,,False,,,,False,True
+Ust-Luga (RU),New Orleans (US),2026-11-01,,,,,False,,,,False,True
+Ust-Luga (RU),Paranagua (BR),2026-11-01,,,,,False,,,,False,True

@@ -1,0 +1,42 @@
+{
+  "market": {
+    "market_month": "2026-09-01",
+    "bdi": 3135.0,
+    "brent_usd_bbl": 116.8,
+    "stale_months": 0
+  },
+  "quote": {
+    "origin": "Jubail (SA)",
+    "dest": "Kandla (IN)",
+    "scenario": "no_red_sea",
+    "distance_nm": 1216,
+    "via_hormuz": true,
+    "via_suez": false,
+    "via_bab_el_mandeb": false,
+    "via_cape": false,
+    "status": "estimated",
+    "parcel_t": 47000.0,
+    "sea_days_one_way": 4.053333333333334,
+    "round_trip_days": 22.0974358974359,
+    "extra_wait_days": 0.0,
+    "hire_usd_t": 10.758230698308784,
+    "fuel_usd_t": 5.170373174468086,
+    "fees_usd_t": 2.765957446808511,
+    "hull_war_risk_usd_t": 37.234042553191486,
+    "freight_usd_t": 55.92860387277686,
+    "cargo_insurance_usd_t": 0.0,
+    "delivery_usd_t": 55.92860387277686,
+    "warnings": [
+      "Estimated CP2 freight formula; not a carrier quote.",
+      "Fixed Supramax parcel and estimated fuel/charter/port parameters.",
+      "Separate cargo insurance not supplied; delivery is partial CIF cost estimate."
+    ]
+  },
+  "netback_demo": {
+    "basis": "CIF",
+    "p10_usd_t": 344.0713961272231,
+    "p50_usd_t": 404.0713961272231,
+    "p90_usd_t": 464.0713961272231,
+    "delivery_usd_t": 55.92860387277686
+  }
+}

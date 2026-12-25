@@ -1,0 +1,11 @@
+{
+  "origin_port": "Mesaieed (QA)",
+  "destination_port": "Kandla (IN)",
+  "as_of": "2026-09-01",
+  "route_scenario": "normal",
+  "vessel_class": "Supramax",
+  "war_gulf_pct": 0.1,
+  "war_red_sea_pct": 0.0,
+  "extra_wait_days": 0.0,
+  "annual_volume_t": 1000000.0
+}

@@ -1,0 +1,10 @@
+{
+  "origin": "Saudi Arabia",
+  "destination": "India",
+  "as_of": "2023-09",
+  "scenario": "normal",
+  "war_gulf_pct": 0.1,
+  "cargo_insurance_usd_t": 1.0,
+  "inland_cost_usd_t": 10.0,
+  "production_variable_cost_usd_t": 100.0
+}

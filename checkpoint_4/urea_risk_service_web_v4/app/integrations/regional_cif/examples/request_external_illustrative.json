@@ -1,0 +1,14 @@
+{
+  "origin": "Saudi Arabia",
+  "destination": "India",
+  "as_of": "2026-09",
+  "external_prices": [
+    {"as_of":"2026-09","target_month":"2026-10","horizon":1,"p10":300,"p50":400,"p90":500},
+    {"as_of":"2026-09","target_month":"2026-11","horizon":2,"p10":300,"p50":400,"p90":500},
+    {"as_of":"2026-09","target_month":"2026-12","horizon":3,"p10":300,"p50":400,"p90":500}
+  ],
+  "price_basis": "FOB",
+  "price_source": "Synthetic interface example only; NOT Lisa forecast",
+  "war_gulf_pct": 0.1,
+  "cargo_insurance_usd_t": 1
+}

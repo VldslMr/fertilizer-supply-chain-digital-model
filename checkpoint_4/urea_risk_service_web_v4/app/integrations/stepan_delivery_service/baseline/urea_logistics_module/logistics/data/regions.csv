@@ -1,0 +1,20 @@
+region_id,region_name
+BLACK_SEA,Черное море
+BRAZIL,Бразилия
+CHINA,Китай
+EGYPT,Египет
+EU_ATLANTIC,Атлантическая Европа
+EU_MED,Средиземноморская Европа
+GULF,Персидский залив (без Омана)
+LATAM_CARIBBEAN,Латинская Америка и Карибы (без Бразилии и Мексики)
+MAGHREB,Магриб
+MEXICO,Мексика
+OCEANIA,Океания
+OMAN,Оман
+RU,Россия
+SE_ASIA,Юго-Восточная Азия
+SOUTH_AFRICA,Южная Африка
+S_ASIA,Южная Азия
+TURKEY,Турция
+US_CANADA,США и Канада
+WEST_AFRICA,Западная Африка

@@ -1,0 +1,4 @@
+# Optional; calculation core itself has no third-party dependencies.
+fastapi>=0.115,<1
+pydantic>=2.9,<3
+uvicorn>=0.32,<1

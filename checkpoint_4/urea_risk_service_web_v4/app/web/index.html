@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urea — Supply Chain Analytics</title>
+<link rel="stylesheet" href="/ui/style.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <a class="brand" href="#risk"><span class="brand-symbol">U<span>.</span></span><span>UREA<span class="brand-sub">SUPPLY CHAIN</span></span></a>
+  <div class="nav-caption">Модели и расчёты</div>
+  <nav aria-label="Разделы">
+    <button class="nav active" data-page="risk"><span class="nav-icon">◈</span>Оценка риска</button>
+    <button class="nav" data-page="twin"><span class="nav-icon">▥</span>Цифровой двойник</button>
+    <button class="nav" data-page="market"><span class="nav-icon">⌁</span>Рынок и прогноз цен</button>
+    <button class="nav" data-page="delivery"><span class="nav-icon">⤢</span>Морская доставка</button>
+    <button class="nav" data-page="netback"><span class="nav-icon">⇄</span>Региональный CIF / Netback</button>
+    <button class="nav" data-page="freight"><span class="nav-icon">▤</span>Сценарный фрахт</button>
+    <button class="nav" data-page="history"><span class="nav-icon">◷</span>История расчётов</button>
+  </nav>
+  <div class="side-bottom"><a href="/docs" target="_blank" rel="noopener">Документация API ↗</a><a href="/info" target="_blank" rel="noopener">О сервисе ↗</a><div class="research">Исследовательский прототип</div></div>
+</aside>
+<div class="main">
+<header class="topbar"><div class="crumb">Supply Chain Analytics <span>/</span> <strong id="crumb">Оценка риска</strong></div><div class="header-actions"><span class="status" id="server-status"><i></i> Проверка сервера</span><button id="login-button" class="secondary compact">Войти</button></div></header>
+<main id="content" aria-live="polite"></main>
+<footer>UREA · Аналитический сервис цепочек поставок карбамида · Интерфейс v4 <span>Модельные оценки, не коммерческие предложения</span></footer>
+</div>
+</div>
+<dialog id="login-dialog"><form id="login-form"><div class="dialog-header"><div><div class="smallcaps">Доступ к расчётам</div><h2>Вход в систему</h2></div><button type="button" class="icon-button" id="close-login" aria-label="Закрыть">×</button></div><p class="muted">Введите учётные данные, заданные при запуске сервера.</p><label>Имя пользователя<input id="username" name="username" required autocomplete="username" value="admin"></label><label>Пароль<input id="password" name="password" type="password" required autocomplete="current-password"></label><div id="login-error" class="error" hidden></div><button class="primary wide" type="submit">Войти</button></form></dialog>
+<template id="empty-result"><div class="empty"><div class="empty-icon">▱</div><h3>Результаты расчёта</h3><p>Заполните параметры и запустите расчёт. Здесь появятся показатели, графики и подробные данные.</p></div></template>
+<script src="/ui/app.js?v=4" defer></script>
+</body></html>

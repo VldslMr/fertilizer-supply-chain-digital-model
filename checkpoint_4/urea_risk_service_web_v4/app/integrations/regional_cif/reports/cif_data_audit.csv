@@ -1,0 +1,27 @@
+origin,dest,months,reported,valid_cif,usable,missing_cif
+Damietta (EG),Antwerp (BE),102,32,32,29,70
+Damietta (EG),Kandla (IN),102,38,38,38,64
+Damietta (EG),New Orleans (US),102,32,28,23,74
+Damietta (EG),Paranagua (BR),102,42,42,42,60
+Jubail (SA),Antwerp (BE),102,4,4,4,98
+Jubail (SA),Geelong (AU),102,97,97,96,5
+Jubail (SA),Kandla (IN),102,74,74,69,28
+Jubail (SA),Laem Chabang (TH),102,94,94,92,8
+Jubail (SA),New Orleans (US),102,89,80,79,22
+Jubail (SA),Paranagua (BR),102,73,73,73,29
+Mesaieed (QA),Antwerp (BE),102,2,2,0,100
+Mesaieed (QA),Geelong (AU),102,86,86,86,16
+Mesaieed (QA),Kandla (IN),102,69,69,69,33
+Mesaieed (QA),Laem Chabang (TH),102,93,93,93,9
+Mesaieed (QA),New Orleans (US),102,96,87,87,15
+Mesaieed (QA),Paranagua (BR),102,101,101,101,1
+Sur (OM),Antwerp (BE),102,2,2,2,100
+Sur (OM),Geelong (AU),102,21,21,21,81
+Sur (OM),Kandla (IN),102,100,100,100,2
+Sur (OM),Laem Chabang (TH),102,20,20,20,82
+Sur (OM),New Orleans (US),102,55,47,41,55
+Sur (OM),Paranagua (BR),102,67,67,67,35
+Ust-Luga (RU),Antwerp (BE),102,85,85,80,17
+Ust-Luga (RU),Kandla (IN),102,29,29,29,73
+Ust-Luga (RU),New Orleans (US),102,92,84,82,18
+Ust-Luga (RU),Paranagua (BR),102,102,102,102,0
